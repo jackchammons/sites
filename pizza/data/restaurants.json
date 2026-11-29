@@ -2099,7 +2099,9 @@
       "locations": [
         {
           "neighborhood": "Central District",
-          "address": "525 Rainier Avenue South, Seattle, WA 98144"
+          "address": "525 Rainier Avenue South, Seattle, WA 98144",
+          "lat": 47.59763,
+          "lon": -122.31315
         }
       ],
       "locationsVerified": "2026-11-29",
@@ -2256,7 +2258,9 @@
       "locations": [
         {
           "neighborhood": "Downtown (Pike Place Market)",
-          "address": "1123 Post Ave, Seattle, WA 98101"
+          "address": "1123 Post Ave, Seattle, WA 98101",
+          "lat": 47.60572,
+          "lon": -122.33813
         }
       ],
       "locationsVerified": "2026-11-29",

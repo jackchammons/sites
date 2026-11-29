@@ -7700,7 +7700,7 @@
     },
     {
       "weekKey": "2026-W48",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "week": 48,
       "algorithm": "SLICE v2.3",
       "ranks": {
@@ -7737,13 +7737,13 @@
         "dantini-pizza": 31,
         "zeeks-pizza": 32,
         "ananas-pizzeria": 33,
-        "pizzeria-pulcinella": 34,
-        "razzis-pizzeria": 35,
+        "razzis-pizzeria": 34,
+        "pizzeria-pulcinella": 35,
         "ballard-pizza-co": 36,
         "good-luck-bread": 37,
-        "ridge-pizza": 38,
-        "alibi-room": 39,
-        "roccos": 40,
+        "roccos": 38,
+        "ridge-pizza": 39,
+        "alibi-room": 40,
         "sunny-hill": 41,
         "pizzeria-la-rocca": 42,
         "south-town-pie": 43,
@@ -7756,14 +7756,14 @@
         "in-pizza-we-crust": 50,
         "sopranos-antico": 51,
         "belltown-pizza": 52,
-        "pazzos-on-eastlake": 53,
-        "pegasus-pizza": 54,
+        "pegasus-pizza": 53,
+        "pazzos-on-eastlake": 54,
         "capitale-pizzeria": 55,
         "pizza-ritual": 56,
-        "hot-mamas-pizza": 57,
-        "g-h-pasta-pizza": 58,
-        "coltiva-pizzeria-e-barra": 59,
-        "managers-pizza": 60,
+        "g-h-pasta-pizza": 57,
+        "managers-pizza": 58,
+        "hot-mamas-pizza": 59,
+        "coltiva-pizzeria-e-barra": 60,
         "varlamos-pizzeria": 61,
         "pudge-bros-pizza": 62,
         "a-pizza-mart-first-hill": 63,
@@ -7786,24 +7786,24 @@
         "breezy-town-pizza": 80
       },
       "scores": {
-        "a-k-pizza": 88.5,
+        "a-k-pizza": 88.4,
         "delancey": 87.2,
-        "dinos-tomato-pie": 85,
-        "post-alley-pizza": 82.8,
+        "dinos-tomato-pie": 84.9,
+        "post-alley-pizza": 83.2,
         "stevies-famous": 82.5,
         "proletariat-pizza": 82.1,
-        "veraci-pizza": 81.4,
-        "cornelly": 80.3,
+        "veraci-pizza": 81.3,
+        "cornelly": 80.2,
         "windy-city-pie": 80,
-        "pizzeria-22": 79.9,
+        "pizzeria-22": 79.8,
         "mioposto": 79.6,
         "slice-box": 79.1,
-        "humble-pie": 78.6,
+        "humble-pie": 78.9,
         "pizza-by-ruffin": 78.2,
         "good-shape-pizza": 77.5,
         "serious-pie": 77.3,
         "my-friend-dereks": 77,
-        "tutta-bella": 76.8,
+        "tutta-bella": 76.7,
         "west-of-chicago-pizza-company": 76.6,
         "cornuto-pizzeria": 76.3,
         "the-masonry": 76,
@@ -7811,7 +7811,7 @@
         "moto-pizza": 75.4,
         "lupo": 75.2,
         "pi-vegan-pizzeria": 75.2,
-        "pagliacci": 74.4,
+        "pagliacci": 74.3,
         "via-tribunali": 73.8,
         "un-po-tipsy": 73.7,
         "world-pizza": 73.3,
@@ -7819,42 +7819,42 @@
         "dantini-pizza": 72.6,
         "zeeks-pizza": 72.6,
         "ananas-pizzeria": 72.3,
-        "pizzeria-pulcinella": 72,
         "razzis-pizzeria": 72,
+        "pizzeria-pulcinella": 71.9,
         "ballard-pizza-co": 71.5,
         "good-luck-bread": 70.4,
+        "roccos": 69.6,
         "ridge-pizza": 69.6,
         "alibi-room": 69.4,
-        "roccos": 69.2,
         "sunny-hill": 68.9,
         "pizzeria-la-rocca": 68.8,
         "south-town-pie": 68.4,
         "supreme": 68.1,
-        "big-marios": 67.8,
+        "big-marios": 67.7,
         "roma-roma": 67.3,
-        "talaricos": 67.3,
+        "talaricos": 67.2,
         "elemental-pizza": 66.9,
         "oskars-pizza": 66.2,
         "in-pizza-we-crust": 66,
         "sopranos-antico": 65.8,
         "belltown-pizza": 65.4,
+        "pegasus-pizza": 65.3,
         "pazzos-on-eastlake": 65,
-        "pegasus-pizza": 65,
         "capitale-pizzeria": 64.9,
         "pizza-ritual": 63.7,
-        "hot-mamas-pizza": 63.5,
         "g-h-pasta-pizza": 63.4,
-        "coltiva-pizzeria-e-barra": 63.4,
         "managers-pizza": 63.4,
+        "hot-mamas-pizza": 63.4,
+        "coltiva-pizzeria-e-barra": 63.3,
         "varlamos-pizzeria": 62.1,
         "pudge-bros-pizza": 61.7,
         "a-pizza-mart-first-hill": 61.4,
         "eymans-pizza": 61.2,
-        "veras-pizza-and-bar": 60.9,
+        "veras-pizza-and-bar": 60.8,
         "pizza-pasta-bar": 59.7,
         "jet-city-pizza": 59.4,
         "johnny-mos-pizzeria": 58.2,
-        "olympia-pizza-spaghetti-house-ii": 55.9,
+        "olympia-pizza-spaghetti-house-ii": 55.8,
         "georgetown-pizza-arcade": 54.7,
         "seward-park-pizza": 53.6,
         "sinners-pizza": 52.6,
@@ -7862,10 +7862,10 @@
         "jackson-street-pizza-lounge": 48.6,
         "mad-pizza": 36.5,
         "magnolia-pizza-pasta": 29.2,
-        "pizzeria-gabbiano": 84.7,
+        "pizzeria-gabbiano": 84.6,
         "sacro-bosco-pizza-wine": 79.6,
         "independent-pizzeria": 72.4,
-        "breezy-town-pizza": 69.3
+        "breezy-town-pizza": 69.2
       },
       "factors": {
         "a-k-pizza": {
@@ -8132,20 +8132,20 @@
           "value": 6.8,
           "penalty": 0
         },
-        "pizzeria-pulcinella": {
-          "reputation": 1.7,
-          "critical": 7.7,
-          "craft": 7.5,
-          "distinctiveness": 7,
-          "value": 6.9,
-          "penalty": 0
-        },
         "razzis-pizzeria": {
           "reputation": 10,
           "critical": 6.5,
           "craft": 6,
           "distinctiveness": 6.5,
           "value": 6.6,
+          "penalty": 0
+        },
+        "pizzeria-pulcinella": {
+          "reputation": 1.7,
+          "critical": 7.7,
+          "craft": 7.5,
+          "distinctiveness": 7,
+          "value": 6.9,
           "penalty": 0
         },
         "ballard-pizza-co": {
@@ -8164,6 +8164,14 @@
           "value": 7.4,
           "penalty": 0
         },
+        "roccos": {
+          "reputation": 9.3,
+          "critical": 6.8,
+          "craft": 6,
+          "distinctiveness": 5.5,
+          "value": 6.7,
+          "penalty": 0.4
+        },
         "ridge-pizza": {
           "reputation": 9.8,
           "critical": 6,
@@ -8179,14 +8187,6 @@
           "distinctiveness": 6,
           "value": 6,
           "penalty": 0
-        },
-        "roccos": {
-          "reputation": 9.3,
-          "critical": 6.8,
-          "craft": 6,
-          "distinctiveness": 5.5,
-          "value": 6.7,
-          "penalty": 0.4
         },
         "sunny-hill": {
           "reputation": 7,
@@ -8284,20 +8284,20 @@
           "value": 6,
           "penalty": 0
         },
-        "pazzos-on-eastlake": {
-          "reputation": 10,
-          "critical": 6,
-          "craft": 6,
-          "distinctiveness": 3.5,
-          "value": 6,
-          "penalty": 0
-        },
         "pegasus-pizza": {
           "reputation": 10,
           "critical": 5.6,
           "craft": 6,
           "distinctiveness": 4,
           "value": 6.1,
+          "penalty": 0
+        },
+        "pazzos-on-eastlake": {
+          "reputation": 10,
+          "critical": 6,
+          "craft": 6,
+          "distinctiveness": 3.5,
+          "value": 6,
           "penalty": 0
         },
         "capitale-pizzeria": {
@@ -8316,14 +8316,6 @@
           "value": 6.6,
           "penalty": 0
         },
-        "hot-mamas-pizza": {
-          "reputation": 10,
-          "critical": 5.6,
-          "craft": 5,
-          "distinctiveness": 4,
-          "value": 6.4,
-          "penalty": 0.4
-        },
         "g-h-pasta-pizza": {
           "reputation": 1.7,
           "critical": 6.6,
@@ -8332,20 +8324,28 @@
           "value": 6.9,
           "penalty": 0
         },
-        "coltiva-pizzeria-e-barra": {
-          "reputation": 7.9,
-          "critical": 6,
-          "craft": 6,
-          "distinctiveness": 6,
-          "value": 5.4,
-          "penalty": 0
-        },
         "managers-pizza": {
           "reputation": 2.5,
           "critical": 6,
           "craft": 6,
           "distinctiveness": 6.5,
           "value": 7.2,
+          "penalty": 0
+        },
+        "hot-mamas-pizza": {
+          "reputation": 10,
+          "critical": 5.6,
+          "craft": 5,
+          "distinctiveness": 4,
+          "value": 6.4,
+          "penalty": 0.4
+        },
+        "coltiva-pizzeria-e-barra": {
+          "reputation": 7.9,
+          "critical": 6,
+          "craft": 6,
+          "distinctiveness": 6,
+          "value": 5.4,
           "penalty": 0
         },
         "varlamos-pizzeria": {
