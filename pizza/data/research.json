@@ -1,38 +1,88 @@
 {
-  "updated": "2026-11-28T00:00:00.000Z",
-  "news": [],
-  "mentions": [
+  "updated": "2026-11-29T18:00:00.000Z",
+  "locations": [
     {
-      "id": "independent-pizzeria",
-      "title": "As a beloved Seattle pizzeria closes, 2 pros take the keys (and the dough)",
-      "url": "https://www.seattletimes.com/life/food-drink/as-a-beloved-seattle-pizzeria-closes-2-pros-take-the-keys-and-the-dough/",
-      "source": "The Seattle Times",
-      "date": "2026-10-29",
-      "kind": "closing"
+      "id": "humble-pie",
+      "homepage": "https://humblepieseattle.com",
+      "source": "https://humblepieseattle.com/find-us/",
+      "sites": [
+        {
+          "neighborhood": "Central District",
+          "address": "525 Rainier Avenue South, Seattle, WA 98144"
+        }
+      ]
     },
     {
-      "id": "little-gem",
-      "title": "As a beloved Seattle pizzeria closes, 2 pros take the keys (and the dough)",
-      "url": "https://www.seattletimes.com/life/food-drink/as-a-beloved-seattle-pizzeria-closes-2-pros-take-the-keys-and-the-dough/",
-      "source": "The Seattle Times",
-      "date": "2026-10-29",
-      "kind": "mention"
+      "id": "pegasus-pizza",
+      "homepage": "https://pegasuspizzaseattle.com/",
+      "source": "https://pegasuspizzaseattle.com/",
+      "sites": [
+        {
+          "neighborhood": "West Seattle Junction",
+          "address": "4520 California Ave SW, Seattle, WA 98116"
+        }
+      ]
     },
     {
-      "id": "pagliacci",
-      "title": "Seattle pizza chains launch limited-time collabs with Taco Time, Ivar's this October",
-      "url": "https://www.kiro7.com/news/local/seattle-pizza-chains-launch-limited-time-collabs-with-taco-time-ivars-this-october/5BD7O233BVB4TBZE2NOL4EWMM4/",
-      "source": "KIRO 7 News Seattle",
-      "date": "2026-10-02",
-      "kind": "mention"
+      "id": "post-alley-pizza",
+      "homepage": "https://www.postalley.pizza/",
+      "source": "https://www.postalley.pizza/",
+      "sites": [
+        {
+          "neighborhood": "Downtown (Pike Place Market)",
+          "address": "1123 Post Ave, Seattle, WA 98101"
+        }
+      ]
     },
     {
-      "id": "big-marios",
-      "title": "Seattle pizza chains launch limited-time collabs with Taco Time, Ivar's this October",
-      "url": "https://www.kiro7.com/news/local/seattle-pizza-chains-launch-limited-time-collabs-with-taco-time-ivars-this-october/5BD7O233BVB4TBZE2NOL4EWMM4/",
-      "source": "KIRO 7 News Seattle",
-      "date": "2026-10-02",
-      "kind": "mention"
+      "id": "roccos",
+      "homepage": "https://www.roccosseattle.com",
+      "source": "https://www.roccosseattle.com",
+      "sites": [
+        {
+          "neighborhood": "Belltown",
+          "address": "2312 2nd Ave, Seattle, WA 98121"
+        }
+      ]
     }
+  ],
+  "links": [
+    {
+      "id": "pegasus-pizza",
+      "website": "https://pegasuspizzaseattle.com/",
+      "instagram": "https://www.instagram.com/pegasuspizzaseattle",
+      "source": "https://pegasuspizzaseattle.com/"
+    }
+  ],
+  "facts": [
+    {
+      "id": "zeeks-pizza",
+      "opened": 1993,
+      "source": "https://zeekspizza.com"
+    },
+    {
+      "id": "pegasus-pizza",
+      "priceIndex": 3,
+      "source": "https://pegasuspizzaseattle.com/food-menu"
+    },
+    {
+      "id": "post-alley-pizza",
+      "priceIndex": 3,
+      "source": "https://www.postalley.pizza/menu"
+    },
+    {
+      "id": "roccos",
+      "opened": 2014,
+      "source": "https://www.roccosseattle.com"
+    }
+  ],
+  "locationsSkipped": [
+    {
+      "id": "zeeks-pizza",
+      "note": "Homepage's neighborhood map is a broken shortcode showing no addresses, and the dedicated /locations/ page map is JS-rendered and returned 'No results found' on fetch. Homepage text claims 'all 17 locations' and the locations page claims 25 in Seattle plus one in Eagle, ID, but neither page names any branch or address. Only third-party aggregators (MapQuest, OpenTable, CB Insights) had addresses, which are disallowed as sources, so no sites are reported."
+    }
+  ],
+  "rejected": [
+    "links[1]: instagram must be a profile URL like https://www.instagram.com/<handle>, got \"https://www.instagram.com/postalleypizza/?hl=en\""
   ]
 }

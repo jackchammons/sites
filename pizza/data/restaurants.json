@@ -1831,8 +1831,8 @@
       ],
       "locationsVerified": "2026-08-22",
       "locationsSource": "https://zeekspizza.com/locations/",
-      "locationsAttempted": null,
-      "locationsNote": null,
+      "locationsAttempted": "2026-11-29",
+      "locationsNote": "Homepage's neighborhood map is a broken shortcode showing no addresses, and the dedicated /locations/ page map is JS-rendered and returned 'No results found' on fetch. Homepage text claims 'all 17 locations' and the locations page claims 25 in Seattle plus one in Eagle, ID, but neither page names any branch or address. Only third-party aggregators (MapQuest, OpenTable, CB Insights) had addresses, which are disallowed as sources, so no sites are reported.",
       "factors": {
         "craft": {
           "value": 6.5,
@@ -2099,12 +2099,10 @@
       "locations": [
         {
           "neighborhood": "Central District",
-          "address": "525 Rainier Ave S, Seattle, WA 98144",
-          "lat": 47.59763,
-          "lon": -122.31315
+          "address": "525 Rainier Avenue South, Seattle, WA 98144"
         }
       ],
-      "locationsVerified": "2026-08-22",
+      "locationsVerified": "2026-11-29",
       "locationsSource": "https://humblepieseattle.com/find-us/",
       "locationsAttempted": null,
       "locationsNote": null,
@@ -2257,13 +2255,11 @@
       "statusChecked": "2026-11-10",
       "locations": [
         {
-          "neighborhood": "Downtown",
-          "address": "1123 Post Avenue, Seattle, WA 98101",
-          "lat": 47.60572,
-          "lon": -122.33813
+          "neighborhood": "Downtown (Pike Place Market)",
+          "address": "1123 Post Ave, Seattle, WA 98101"
         }
       ],
-      "locationsVerified": "2026-08-23",
+      "locationsVerified": "2026-11-29",
       "locationsSource": "https://www.postalley.pizza/",
       "locationsAttempted": null,
       "locationsNote": null,
@@ -2353,7 +2349,7 @@
           "lon": -122.38656
         }
       ],
-      "locationsVerified": "2026-08-23",
+      "locationsVerified": "2026-11-29",
       "locationsSource": "https://pegasuspizzaseattle.com/",
       "locationsAttempted": null,
       "locationsNote": null,
@@ -2529,7 +2525,7 @@
           "lon": -122.34595
         }
       ],
-      "locationsVerified": "2026-08-24",
+      "locationsVerified": "2026-11-29",
       "locationsSource": "https://www.roccosseattle.com",
       "locationsAttempted": null,
       "locationsNote": null,
