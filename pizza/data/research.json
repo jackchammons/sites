@@ -1,5 +1,35 @@
 {
-  "updated": "2026-12-01T00:00:00Z",
-  "directory": [],
-  "servesPizza": []
+  "updated": "2026-12-02T00:00:00Z",
+  "status": [
+    {
+      "id": "pizza-ritual",
+      "status": "open",
+      "note": "West Seattle Blog reported in January 2026 that the owner was settling into regular walk-up pickup hours at the KBM commissary kitchen, confirming ongoing operation.",
+      "source": "https://westseattleblog.com/2026/01/biznote-its-just-pizza-says-proprietor-of-pizza-ritual-settling-on-days-hours"
+    },
+    {
+      "id": "pizzeria-pulcinella",
+      "status": "open",
+      "note": "An October 2025 South Seattle Emerald feature named it the best pizza in the South End and described a server noting regulars dining there through the week, confirming it is still operating in Rainier Beach.",
+      "source": "https://southseattleemerald.org/community/2025/10/28/which-crust-does-the-south-end-trust"
+    },
+    {
+      "id": "oxbow",
+      "status": "open",
+      "note": "The bakery's own site lists current regular hours (Sun-Thu 7am-5pm, Fri-Sat 7am-7pm) with no closure announcement.",
+      "source": "https://www.oxbowmontlake.com"
+    },
+    {
+      "id": "belltown-pizza",
+      "status": "open",
+      "note": "The restaurant's own site lists regular daily hours (11:30am-2am) with no closure notice.",
+      "source": "https://belltownpizza.net"
+    },
+    {
+      "id": "castello-pizza-pasta",
+      "status": "open",
+      "note": "The restaurant's own site lists current regular hours with no closure notice, consistent with customer reviews from late 2025 and 2026.",
+      "source": "https://www.castellopizzaandpasta.com/"
+    }
+  ]
 }

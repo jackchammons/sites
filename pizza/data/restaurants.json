@@ -1,6 +1,6 @@
 {
   "city": "Seattle, WA",
-  "dataVersion": "2026.11",
+  "dataVersion": "2026.12",
   "notes": "Craft, distinctiveness and the critic base are 0-10 ratings set by the research agent from published coverage and stored with the sources it read and the date. Reputation, critical reception and value are computed at build time and never stored. Locations marked verified were read from the pizzeria's own site on the date recorded.",
   "restaurants": [
     {
@@ -4016,7 +4016,7 @@
       "statusSource": "https://westseattleblog.com/2026/01/biznote-its-just-pizza-says-proprietor-of-pizza-ritual-settling-on-days-hours/",
       "statusDate": null,
       "statusDetected": "2026-08-26",
-      "statusChecked": "2026-08-27",
+      "statusChecked": "2026-12-02",
       "locations": [
         {
           "neighborhood": "Delridge",
@@ -4100,7 +4100,7 @@
       "statusSource": "https://www.theinfatuation.com/seattle/reviews/pizzeria-pulcinella",
       "statusDate": null,
       "statusDetected": "2026-08-26",
-      "statusChecked": "2026-08-27",
+      "statusChecked": "2026-12-02",
       "locations": [
         {
           "neighborhood": "Southeast Seattle",
@@ -4399,7 +4399,7 @@
       "statusSource": "https://www.capitolhillseattle.com/2022/06/oxbow-now-providing-bagels-and-baked-goods-and-a-place-to-get-out-of-the-montlake-flow-on-24th-ave/",
       "statusDate": null,
       "statusDetected": "2026-08-26",
-      "statusChecked": "2026-08-27",
+      "statusChecked": "2026-12-02",
       "locations": [
         {
           "neighborhood": "Montlake",
@@ -4747,7 +4747,7 @@
       "statusSource": "https://belltownpizza.net/",
       "statusDate": null,
       "statusDetected": "2026-08-30",
-      "statusChecked": "2026-08-30",
+      "statusChecked": "2026-12-02",
       "locations": [
         {
           "neighborhood": "Belltown",
@@ -4822,7 +4822,7 @@
       "statusSource": "https://www.castellopizzaandpasta.com/",
       "statusDate": null,
       "statusDetected": "2026-08-30",
-      "statusChecked": "2026-08-30",
+      "statusChecked": "2026-12-02",
       "locations": [
         {
           "neighborhood": "Rainier Valley",
