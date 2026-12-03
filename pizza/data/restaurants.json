@@ -816,6 +816,13 @@
           "source": "WhatNow Seattle",
           "date": "2026-11-12",
           "kind": "mention"
+        },
+        {
+          "url": "https://www.seattlemet.com/eat-and-drink/food-news-and-events/little-gem-opening-revel-closing/",
+          "title": "Nine Restaurant Closures, 20 Openings, and More Food News",
+          "source": "Seattle Met",
+          "date": "2026-11-06",
+          "kind": "mention"
         }
       ],
       "coverageAttempted": null,
@@ -2399,6 +2406,13 @@
           "source": "West Seattle Blog",
           "date": "2026-06-08",
           "kind": "mention"
+        },
+        {
+          "url": "https://whatnow.com/?p=460264",
+          "title": "Pegasus Pizza & Pasta Plans December Opening on Roxbury Street",
+          "source": "WhatNow Seattle",
+          "date": "2026-11-26",
+          "kind": "opening"
         }
       ],
       "coverageAttempted": "2026-11-12",
@@ -8594,6 +8608,13 @@
           "source": "The Seattle Times",
           "date": "2026-10-29",
           "kind": "mention"
+        },
+        {
+          "url": "https://www.seattlemet.com/eat-and-drink/food-news-and-events/little-gem-opening-revel-closing/",
+          "title": "Nine Restaurant Closures, 20 Openings, and More Food News",
+          "source": "Seattle Met",
+          "date": "2026-11-06",
+          "kind": "opening"
         }
       ],
       "coverageAttempted": null,
