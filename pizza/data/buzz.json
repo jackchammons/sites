@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T11:28:37.427Z",
+  "updated": "2026-12-03T15:52:11.520Z",
   "sources": 3,
   "items": [
     {
@@ -112,6 +112,14 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UTnp2c19mZFJaVUdiOGFDYWs1RkxNNk5LaXJtbUJWYXc2bHVmcUxkYWgwT0szdEJreFlvT2U1NU9CNVVLNlJZR1QwcXo0VnNZbkdkV0NUYmI3V1AwZ2gwV1g5V001NWRad0MxcW1RMVZ5VWJUOGc?oc=5",
       "source": "Seattle Met",
       "published": "2026-11-01T01:01:07.000Z",
+      "kind": "mention",
+      "mentions": []
+    },
+    {
+      "title": "Zayda Buddy’s Pizza and Bar",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfLVdLdWRsRkRleHJqQlZTNENybF9RX2JkQ2NYMHFjWlpzVHA1R0xsenhrN2xSd1B4TzBxQW1tN01kbVhSOThaenVMNkZzMmQ1U3pXbjlLdEF4dzdidjUzZzNkdTFHSlZ2MVE?oc=5",
+      "source": "Seattle Met",
+      "published": "2026-10-30T12:12:58.000Z",
       "kind": "mention",
       "mentions": []
     },
