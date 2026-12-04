@@ -132,7 +132,9 @@
       "locations": [
         {
           "neighborhood": "Phinney Ridge",
-          "address": "1415 NW 70th St, Seattle, WA 98117"
+          "address": "1415 NW 70th St, Seattle, WA 98117",
+          "lat": 47.67945,
+          "lon": -122.37481
         }
       ],
       "locationsVerified": "2026-12-04",

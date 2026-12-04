@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:52:11.520Z",
+  "updated": "2026-12-04T21:16:34.972Z",
   "sources": 3,
   "items": [
     {
@@ -112,6 +112,14 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UTnp2c19mZFJaVUdiOGFDYWs1RkxNNk5LaXJtbUJWYXc2bHVmcUxkYWgwT0szdEJreFlvT2U1NU9CNVVLNlJZR1QwcXo0VnNZbkdkV0NUYmI3V1AwZ2gwV1g5V001NWRad0MxcW1RMVZ5VWJUOGc?oc=5",
       "source": "Seattle Met",
       "published": "2026-11-01T01:01:07.000Z",
+      "kind": "mention",
+      "mentions": []
+    },
+    {
+      "title": "The Forgotten Black History of Seattle’s Mrs. Pizza",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSzR3YU9yTF80ajJ4Sk8yUWdxc25iRUlrYVJiY2ZfMEx5bHJrR090dUR3NFJPdGsyaVdDMzczTTZDUFRzVEw5eFl4Y05JM1I1bEdSUks3Q2NVb2Z1dlE3Uy1jYjhwM0dkZDdtUXpuYTBmdlNNYkxfRU5sTGlvMHREV1NRMFk2aE51TWJQRGJkeE9PWjhhd2FDanFBYnBHbndyZ2c?oc=5",
+      "source": "Seattle Met",
+      "published": "2026-10-30T14:19:04.000Z",
       "kind": "mention",
       "mentions": []
     },

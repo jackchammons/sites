@@ -8110,7 +8110,7 @@
     },
     {
       "weekKey": "2026-W49",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "week": 49,
       "algorithm": "SLICE v2.3",
       "ranks": {
@@ -8124,13 +8124,13 @@
         "cornelly": 8,
         "windy-city-pie": 9,
         "pizzeria-22": 10,
-        "mioposto": 11,
-        "slice-box": 12,
+        "slice-box": 11,
+        "mioposto": 12,
         "humble-pie": 13,
         "pizza-by-ruffin": 14,
         "good-shape-pizza": 15,
-        "serious-pie": 16,
-        "my-friend-dereks": 17,
+        "my-friend-dereks": 16,
+        "serious-pie": 17,
         "tutta-bella": 18,
         "west-of-chicago-pizza-company": 19,
         "cornuto-pizzeria": 20,
@@ -8143,8 +8143,8 @@
         "via-tribunali": 27,
         "un-po-tipsy": 28,
         "oxbow": 29,
-        "pizzeria-pulcinella": 30,
-        "world-pizza": 31,
+        "world-pizza": 30,
+        "pizzeria-pulcinella": 31,
         "dantini-pizza": 32,
         "zeeks-pizza": 33,
         "ananas-pizzeria": 34,
@@ -8168,12 +8168,12 @@
         "pegasus-pizza": 52,
         "belltown-pizza": 53,
         "pizza-ritual": 54,
-        "capitale-pizzeria": 55,
-        "pazzos-on-eastlake": 56,
-        "hot-mamas-pizza": 57,
-        "g-h-pasta-pizza": 58,
-        "coltiva-pizzeria-e-barra": 59,
-        "managers-pizza": 60,
+        "pazzos-on-eastlake": 55,
+        "capitale-pizzeria": 56,
+        "g-h-pasta-pizza": 57,
+        "managers-pizza": 58,
+        "hot-mamas-pizza": 59,
+        "coltiva-pizzeria-e-barra": 60,
         "varlamos-pizzeria": 61,
         "pudge-bros-pizza": 62,
         "a-pizza-mart-first-hill": 63,
@@ -8197,23 +8197,23 @@
       },
       "scores": {
         "a-k-pizza": 88.3,
-        "delancey": 87.1,
+        "delancey": 87.6,
         "dinos-tomato-pie": 84.8,
-        "post-alley-pizza": 83.1,
-        "stevies-famous": 82.4,
-        "proletariat-pizza": 82,
-        "veraci-pizza": 81.3,
-        "cornelly": 80.1,
-        "windy-city-pie": 79.9,
-        "pizzeria-22": 79.8,
-        "mioposto": 79.5,
-        "slice-box": 79,
-        "humble-pie": 78.9,
+        "post-alley-pizza": 83,
+        "stevies-famous": 82.3,
+        "proletariat-pizza": 81.9,
+        "veraci-pizza": 81.2,
+        "cornelly": 80.6,
+        "windy-city-pie": 80.4,
+        "pizzeria-22": 79.7,
+        "slice-box": 79.5,
+        "mioposto": 79.4,
+        "humble-pie": 78.8,
         "pizza-by-ruffin": 78.1,
         "good-shape-pizza": 77.4,
+        "my-friend-dereks": 77.3,
         "serious-pie": 77.2,
-        "my-friend-dereks": 76.9,
-        "tutta-bella": 76.7,
+        "tutta-bella": 76.6,
         "west-of-chicago-pizza-company": 76.5,
         "cornuto-pizzeria": 76.2,
         "the-masonry": 75.9,
@@ -8225,8 +8225,8 @@
         "via-tribunali": 73.7,
         "un-po-tipsy": 73.6,
         "oxbow": 73.6,
-        "pizzeria-pulcinella": 73.2,
         "world-pizza": 73.2,
+        "pizzeria-pulcinella": 73.1,
         "dantini-pizza": 72.5,
         "zeeks-pizza": 72.5,
         "ananas-pizzeria": 72.2,
@@ -8240,9 +8240,9 @@
         "pizzeria-la-rocca": 68.7,
         "south-town-pie": 68.3,
         "supreme": 68,
-        "big-marios": 67.7,
+        "big-marios": 67.6,
         "roma-roma": 67.2,
-        "talaricos": 67.2,
+        "talaricos": 67.1,
         "elemental-pizza": 66.8,
         "oskars-pizza": 66.1,
         "in-pizza-we-crust": 65.9,
@@ -8250,17 +8250,17 @@
         "pegasus-pizza": 65.7,
         "belltown-pizza": 65.7,
         "pizza-ritual": 65.4,
-        "capitale-pizzeria": 64.9,
         "pazzos-on-eastlake": 64.9,
-        "hot-mamas-pizza": 63.4,
+        "capitale-pizzeria": 64.8,
         "g-h-pasta-pizza": 63.3,
-        "coltiva-pizzeria-e-barra": 63.3,
         "managers-pizza": 63.3,
+        "hot-mamas-pizza": 63.3,
+        "coltiva-pizzeria-e-barra": 63.2,
         "varlamos-pizzeria": 62,
         "pudge-bros-pizza": 61.6,
         "a-pizza-mart-first-hill": 61.3,
         "eymans-pizza": 61.1,
-        "veras-pizza-and-bar": 60.8,
+        "veras-pizza-and-bar": 60.7,
         "pizza-pasta-bar": 59.6,
         "jet-city-pizza": 59.3,
         "johnny-mos-pizzeria": 58.1,
@@ -8274,8 +8274,8 @@
         "magnolia-pizza-pasta": 29.2,
         "pizzeria-gabbiano": 84.5,
         "sacro-bosco-pizza-wine": 79.5,
-        "independent-pizzeria": 72.9,
-        "breezy-town-pizza": 69.2
+        "independent-pizzeria": 72.8,
+        "breezy-town-pizza": 69.1
       },
       "factors": {
         "a-k-pizza": {
@@ -8358,14 +8358,6 @@
           "value": 7.9,
           "penalty": 0
         },
-        "mioposto": {
-          "reputation": 10,
-          "critical": 7.5,
-          "craft": 7.5,
-          "distinctiveness": 6.5,
-          "value": 7.9,
-          "penalty": 0
-        },
         "slice-box": {
           "reputation": 8.3,
           "critical": 8.5,
@@ -8373,6 +8365,14 @@
           "distinctiveness": 6.5,
           "value": 8.7,
           "penalty": 0.8
+        },
+        "mioposto": {
+          "reputation": 10,
+          "critical": 7.5,
+          "craft": 7.5,
+          "distinctiveness": 6.5,
+          "value": 7.9,
+          "penalty": 0
         },
         "humble-pie": {
           "reputation": 9.5,
@@ -8398,14 +8398,6 @@
           "value": 9.1,
           "penalty": 0
         },
-        "serious-pie": {
-          "reputation": 10,
-          "critical": 7.5,
-          "craft": 7.5,
-          "distinctiveness": 7,
-          "value": 6.8,
-          "penalty": 1.2
-        },
         "my-friend-dereks": {
           "reputation": 3.3,
           "critical": 8.1,
@@ -8413,6 +8405,14 @@
           "distinctiveness": 7,
           "value": 8.2,
           "penalty": 0
+        },
+        "serious-pie": {
+          "reputation": 10,
+          "critical": 7.5,
+          "craft": 7.5,
+          "distinctiveness": 7,
+          "value": 6.8,
+          "penalty": 1.2
         },
         "tutta-bella": {
           "reputation": 10,
@@ -8510,20 +8510,20 @@
           "value": 6.9,
           "penalty": 0
         },
-        "pizzeria-pulcinella": {
-          "reputation": 1.7,
-          "critical": 7.7,
-          "craft": 7.5,
-          "distinctiveness": 7,
-          "value": 6.9,
-          "penalty": 0
-        },
         "world-pizza": {
           "reputation": 10,
           "critical": 6,
           "craft": 6,
           "distinctiveness": 7,
           "value": 7.2,
+          "penalty": 0
+        },
+        "pizzeria-pulcinella": {
+          "reputation": 1.7,
+          "critical": 7.7,
+          "craft": 7.5,
+          "distinctiveness": 7,
+          "value": 6.9,
           "penalty": 0
         },
         "dantini-pizza": {
@@ -8710,6 +8710,14 @@
           "value": 6.6,
           "penalty": 0
         },
+        "pazzos-on-eastlake": {
+          "reputation": 10,
+          "critical": 6,
+          "craft": 6,
+          "distinctiveness": 3.5,
+          "value": 6,
+          "penalty": 0
+        },
         "capitale-pizzeria": {
           "reputation": 4,
           "critical": 6,
@@ -8718,12 +8726,20 @@
           "value": 6.3,
           "penalty": 0
         },
-        "pazzos-on-eastlake": {
-          "reputation": 10,
+        "g-h-pasta-pizza": {
+          "reputation": 1.7,
+          "critical": 6.6,
+          "craft": 6.5,
+          "distinctiveness": 5.5,
+          "value": 6.9,
+          "penalty": 0
+        },
+        "managers-pizza": {
+          "reputation": 2.5,
           "critical": 6,
           "craft": 6,
-          "distinctiveness": 3.5,
-          "value": 6,
+          "distinctiveness": 6.5,
+          "value": 7.2,
           "penalty": 0
         },
         "hot-mamas-pizza": {
@@ -8734,28 +8750,12 @@
           "value": 6.4,
           "penalty": 0.4
         },
-        "g-h-pasta-pizza": {
-          "reputation": 1.7,
-          "critical": 6.6,
-          "craft": 6.5,
-          "distinctiveness": 5.5,
-          "value": 6.9,
-          "penalty": 0
-        },
         "coltiva-pizzeria-e-barra": {
           "reputation": 7.9,
           "critical": 6,
           "craft": 6,
           "distinctiveness": 6,
           "value": 5.4,
-          "penalty": 0
-        },
-        "managers-pizza": {
-          "reputation": 2.5,
-          "critical": 6,
-          "craft": 6,
-          "distinctiveness": 6.5,
-          "value": 7.2,
           "penalty": 0
         },
         "varlamos-pizzeria": {
