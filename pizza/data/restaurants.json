@@ -25,7 +25,7 @@
         "limited-hours": true
       },
       "url": "https://windycitypie.com",
-      "instagram": "https://www.instagram.com/windycitypie/",
+      "instagram": "https://www.instagram.com/windycitypie",
       "status": "open",
       "statusPrev": null,
       "statusNote": null,
@@ -41,7 +41,7 @@
           "lon": -122.35418
         }
       ],
-      "locationsVerified": "2026-08-25",
+      "locationsVerified": "2026-12-04",
       "locationsSource": "https://windycitypie.com",
       "locationsAttempted": null,
       "locationsNote": null,
@@ -131,13 +131,11 @@
       "statusChecked": "2026-11-13",
       "locations": [
         {
-          "neighborhood": "Ballard",
-          "address": "1415 NW 70th Street, Seattle, WA 98117",
-          "lat": 47.67945,
-          "lon": -122.37481
+          "neighborhood": "Phinney Ridge",
+          "address": "1415 NW 70th St, Seattle, WA 98117"
         }
       ],
-      "locationsVerified": "2026-08-25",
+      "locationsVerified": "2026-12-04",
       "locationsSource": "https://www.delanceyseattle.com",
       "locationsAttempted": null,
       "locationsNote": null,
@@ -238,7 +236,7 @@
           "lon": -122.35712
         }
       ],
-      "locationsVerified": "2026-08-25",
+      "locationsVerified": "2026-12-04",
       "locationsSource": "https://www.cornellyseattle.com",
       "locationsAttempted": null,
       "locationsNote": null,
@@ -2453,14 +2451,14 @@
       "statusChecked": "2026-11-10",
       "locations": [
         {
-          "neighborhood": "SoDo",
+          "neighborhood": "SODO",
           "address": "1727 1st Ave S, Seattle, WA 98134",
           "lat": 47.5874,
           "lon": -122.33446
         }
       ],
-      "locationsVerified": "2026-08-24",
-      "locationsSource": "https://www.sliceboxpizza.com/location/slice-box-pizza-1727-1st-ave-s/",
+      "locationsVerified": "2026-12-04",
+      "locationsSource": "https://www.sliceboxpizza.com",
       "locationsAttempted": null,
       "locationsNote": null,
       "factors": {
@@ -2609,7 +2607,7 @@
       "priceSource": "https://myfrienddereks.com/menu",
       "attributes": {},
       "url": "https://myfrienddereks.com/",
-      "instagram": "https://www.instagram.com/myfrienddereks",
+      "instagram": "https://instagram.com/myfrienddereks",
       "status": "open",
       "statusPrev": null,
       "statusNote": "The Detroit-style pop-up converted to a permanent brick-and-mortar in Tangletown and is now operating with regular weekly hours.",
@@ -2625,7 +2623,7 @@
           "lon": -122.33341
         }
       ],
-      "locationsVerified": "2026-08-26",
+      "locationsVerified": "2026-12-04",
       "locationsSource": "https://myfrienddereks.com/",
       "locationsAttempted": null,
       "locationsNote": null,

@@ -1,47 +1,99 @@
 {
-  "updated": "2026-12-03T00:00:00.000Z",
-  "news": [
+  "updated": "2026-12-04T12:00:00Z",
+  "locations": [
     {
-      "title": "Pegasus Pizza & Pasta Plans December Opening on Roxbury Street",
-      "url": "https://whatnow.com/?p=460264",
-      "source": "WhatNow Seattle",
-      "published": "2026-11-26T20:27:00.000Z",
-      "kind": "opening",
-      "mentions": ["pegasus-pizza"]
+      "id": "slice-box",
+      "homepage": "https://www.sliceboxpizza.com",
+      "source": "https://www.sliceboxpizza.com",
+      "sites": [
+        {
+          "neighborhood": "SODO",
+          "address": "1727 1st Ave S, Seattle, WA 98134"
+        }
+      ]
     },
     {
-      "title": "Nine Restaurant Closures, 20 Openings, and More Food News",
-      "url": "https://www.seattlemet.com/eat-and-drink/food-news-and-events/little-gem-opening-revel-closing/",
-      "source": "Seattle Met",
-      "published": "2026-11-06T00:00:00.000Z",
-      "kind": "mention",
-      "mentions": ["little-gem", "independent-pizzeria"]
+      "id": "windy-city-pie",
+      "homepage": "https://windycitypie.com",
+      "source": "https://windycitypie.com",
+      "sites": [
+        {
+          "neighborhood": "Phinney Ridge",
+          "address": "5918 Phinney Ave N, Seattle, WA 98103"
+        }
+      ]
+    },
+    {
+      "id": "cornelly",
+      "homepage": "https://www.cornellyseattle.com",
+      "source": "https://www.cornellyseattle.com",
+      "sites": [
+        {
+          "neighborhood": "Capitol Hill",
+          "address": "601 Summit Ave E, Seattle, WA 98102"
+        },
+        {
+          "neighborhood": "Queen Anne",
+          "address": "2121 Queen Anne Ave N, Seattle, WA 98109"
+        }
+      ]
+    },
+    {
+      "id": "delancey",
+      "homepage": "https://www.delanceyseattle.com",
+      "source": "https://www.delanceyseattle.com",
+      "sites": [
+        {
+          "neighborhood": "Phinney Ridge",
+          "address": "1415 NW 70th St, Seattle, WA 98117"
+        }
+      ]
+    },
+    {
+      "id": "my-friend-dereks",
+      "homepage": "https://myfrienddereks.com/",
+      "source": "https://myfrienddereks.com/",
+      "sites": [
+        {
+          "neighborhood": "Tangletown",
+          "address": "2108 N 55th St, Seattle, WA 98103"
+        }
+      ]
     }
   ],
-  "mentions": [
+  "links": [
     {
-      "id": "pegasus-pizza",
-      "title": "Pegasus Pizza & Pasta Plans December Opening on Roxbury Street",
-      "url": "https://whatnow.com/?p=460264",
-      "source": "WhatNow Seattle",
-      "date": "2026-11-26",
-      "kind": "opening"
+      "id": "windy-city-pie",
+      "website": "https://windycitypie.com",
+      "instagram": "https://www.instagram.com/windycitypie",
+      "source": "https://windycitypie.com"
     },
     {
-      "id": "little-gem",
-      "title": "Nine Restaurant Closures, 20 Openings, and More Food News",
-      "url": "https://www.seattlemet.com/eat-and-drink/food-news-and-events/little-gem-opening-revel-closing/",
-      "source": "Seattle Met",
-      "date": "2026-11-06",
-      "kind": "opening"
+      "id": "delancey",
+      "website": "https://www.delanceyseattle.com",
+      "instagram": "https://www.instagram.com/delanceyseattle/",
+      "source": "https://www.delanceyseattle.com"
     },
     {
-      "id": "independent-pizzeria",
-      "title": "Nine Restaurant Closures, 20 Openings, and More Food News",
-      "url": "https://www.seattlemet.com/eat-and-drink/food-news-and-events/little-gem-opening-revel-closing/",
-      "source": "Seattle Met",
-      "date": "2026-11-06",
-      "kind": "mention"
+      "id": "my-friend-dereks",
+      "website": "https://myfrienddereks.com/",
+      "instagram": "https://instagram.com/myfrienddereks",
+      "source": "https://myfrienddereks.com/"
     }
+  ],
+  "facts": [
+    {
+      "id": "slice-box",
+      "priceIndex": 2,
+      "source": "https://www.sliceboxpizza.com/menu"
+    },
+    {
+      "id": "delancey",
+      "priceIndex": 3,
+      "source": "https://www.delanceyseattle.com"
+    }
+  ],
+  "rejected": [
+    "links[0]: instagram must be a profile URL like https://www.instagram.com/<handle>, got \"https://www.instagram.com/sliceboxpizza_sodo/?igshid=YmMyMTA2M2Y%3D\""
   ]
 }
