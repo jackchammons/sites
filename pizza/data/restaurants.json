@@ -8654,7 +8654,9 @@
       "locations": [
         {
           "neighborhood": "Downtown",
-          "address": "809 Olive Way, Suite C, Seattle, WA 98101"
+          "address": "809 Olive Way, Suite C, Seattle, WA 98101",
+          "lat": 47.61383,
+          "lon": -122.3336
         }
       ],
       "locationsVerified": null,
