@@ -8624,6 +8624,55 @@
       "factsNote": null,
       "socialAttempted": null,
       "socialNote": null
+    },
+    {
+      "id": "slices",
+      "name": "Slices",
+      "neighborhood": "Downtown",
+      "neighborhoodIsPlaceholder": null,
+      "blurb": "Family-owned Sicilian-style pizzeria below The Olivian apartments on Olive Way, selling square slices and whole boxes to go.",
+      "style": "Sicilian-style, square, sold by the slice",
+      "styleSource": null,
+      "styleGroup": null,
+      "styleGroupSource": null,
+      "signature": null,
+      "signatureSource": null,
+      "opened": null,
+      "openedSource": null,
+      "priceIndex": null,
+      "priceSource": null,
+      "attributes": {},
+      "url": null,
+      "instagram": null,
+      "status": "open",
+      "statusPrev": null,
+      "statusNote": null,
+      "statusSource": "https://komonews.com/seattle-refined/family-owned-slices-usa-brings-authentic-sicilian-pizza-to-seattle",
+      "statusDate": null,
+      "statusDetected": "2026-12-05",
+      "statusChecked": "2026-12-05",
+      "locations": [
+        {
+          "neighborhood": "Downtown",
+          "address": "809 Olive Way, Suite C, Seattle, WA 98101"
+        }
+      ],
+      "locationsVerified": null,
+      "locationsSource": null,
+      "locationsAttempted": null,
+      "locationsNote": null,
+      "factors": {},
+      "lastVerified": null,
+      "ratingAttempted": null,
+      "ratingNote": null,
+      "mentions": [],
+      "coverageAttempted": null,
+      "coverageNote": null,
+      "factsAttempted": null,
+      "factsSought": [],
+      "factsNote": null,
+      "socialAttempted": null,
+      "socialNote": null
     }
   ]
 }
