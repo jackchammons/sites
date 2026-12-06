@@ -8633,12 +8633,12 @@
       "blurb": "Family-owned Sicilian-style pizzeria below The Olivian apartments on Olive Way, selling square slices and whole boxes to go.",
       "style": "Sicilian-style, square, sold by the slice",
       "styleSource": null,
-      "styleGroup": null,
-      "styleGroupSource": null,
+      "styleGroup": "Sicilian pan",
+      "styleGroupSource": "https://seattlerefined.com/eat-drink/family-owned-slices-usa-brings-authentic-sicilian-pizza-to-seattle",
       "signature": null,
       "signatureSource": null,
-      "opened": null,
-      "openedSource": null,
+      "opened": 2022,
+      "openedSource": "https://seattlerefined.com/eat-drink/family-owned-slices-usa-brings-authentic-sicilian-pizza-to-seattle",
       "priceIndex": null,
       "priceSource": null,
       "attributes": {},
@@ -8670,9 +8670,12 @@
       "mentions": [],
       "coverageAttempted": null,
       "coverageNote": null,
-      "factsAttempted": null,
-      "factsSought": [],
-      "factsNote": null,
+      "factsAttempted": "2026-12-06",
+      "factsSought": [
+        "priceIndex",
+        "signature"
+      ],
+      "factsNote": "Searched for Slices USA (Seattle, Olive Way) menu and reviews for priceIndex and signature pie. The Seattle Refined/KOMO feature covering its opening confirms opened Feb 2022 and Sicilian square style, but states no whole-pie or slice prices and names no single signature pizza (lists pepperoni, Sicilian cheese, sausage & broccolini, veggie as general menu items, plus meatballs). No official site or delivery-app menu with current prices was found within search budget.",
       "socialAttempted": null,
       "socialNote": null
     }
