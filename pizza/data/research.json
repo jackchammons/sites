@@ -1,18 +1,22 @@
 {
-  "updated": "2026-12-06T00:00:00Z",
-  "facts": [
+  "updated": "2026-12-08T00:00:00Z",
+  "factorRatings": [
     {
       "id": "slices",
+      "craft": 6,
+      "distinctiveness": 5,
+      "criticScore": 5.5,
       "opened": 2022,
-      "style": "Sicilian-style square pizza",
       "styleGroup": "Sicilian pan",
-      "source": "https://seattlerefined.com/eat-drink/family-owned-slices-usa-brings-authentic-sicilian-pizza-to-seattle"
+      "sources": [
+        "https://seattlerefined.com/eat-drink/family-owned-slices-usa-brings-authentic-sicilian-pizza-to-seattle",
+        "https://komonews.com/seattle-refined/family-owned-slices-usa-brings-authentic-sicilian-pizza-to-seattle"
+      ],
+      "note": "Seattle Refined/KOMO's opening feature on this downtown Olive Way shop (below The Olivian apartments, in the former Tribeca space) describes Sicilian-style square slices from dough fermented 72+ hours, with flour, tomatoes and olive oil imported from Italy; the writer calls it 'a delicious, satisfying slice,' but no independent critic review exists."
     }
   ],
-  "factsSkipped": [
-    {
-      "id": "slices",
-      "note": "Searched for Slices USA (Seattle, Olive Way) menu and reviews for priceIndex and signature pie. The Seattle Refined/KOMO feature covering its opening confirms opened Feb 2022 and Sicilian square style, but states no whole-pie or slice prices and names no single signature pizza (lists pepperoni, Sicilian cheese, sausage & broccolini, veggie as general menu items, plus meatballs). No official site or delivery-app menu with current prices was found within search budget."
-    }
+  "rejected": [
+    "mentions[0]: date is older than 730 days",
+    "mentions[1]: date is older than 730 days"
   ]
 }

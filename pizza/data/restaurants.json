@@ -8663,9 +8663,43 @@
       "locationsSource": null,
       "locationsAttempted": null,
       "locationsNote": null,
-      "factors": {},
-      "lastVerified": null,
-      "ratingAttempted": null,
+      "factors": {
+        "craft": {
+          "value": 6,
+          "setBy": "agent",
+          "source": "https://seattlerefined.com/eat-drink/family-owned-slices-usa-brings-authentic-sicilian-pizza-to-seattle",
+          "sources": [
+            "https://seattlerefined.com/eat-drink/family-owned-slices-usa-brings-authentic-sicilian-pizza-to-seattle",
+            "https://komonews.com/seattle-refined/family-owned-slices-usa-brings-authentic-sicilian-pizza-to-seattle"
+          ],
+          "note": "Seattle Refined/KOMO's opening feature on this downtown Olive Way shop (below The Olivian apartments, in the former Tribeca space) describes Sicilian-style square slices from dough fermented 72+ hours, with flour, tomatoes and olive oil imported from Italy; the writer calls it 'a delicious, satisfying slice,' but no independent critic review exists.",
+          "date": "2026-12-08"
+        },
+        "distinctiveness": {
+          "value": 5,
+          "setBy": "agent",
+          "source": "https://seattlerefined.com/eat-drink/family-owned-slices-usa-brings-authentic-sicilian-pizza-to-seattle",
+          "sources": [
+            "https://seattlerefined.com/eat-drink/family-owned-slices-usa-brings-authentic-sicilian-pizza-to-seattle",
+            "https://komonews.com/seattle-refined/family-owned-slices-usa-brings-authentic-sicilian-pizza-to-seattle"
+          ],
+          "note": "Seattle Refined/KOMO's opening feature on this downtown Olive Way shop (below The Olivian apartments, in the former Tribeca space) describes Sicilian-style square slices from dough fermented 72+ hours, with flour, tomatoes and olive oil imported from Italy; the writer calls it 'a delicious, satisfying slice,' but no independent critic review exists.",
+          "date": "2026-12-08"
+        },
+        "critical": {
+          "value": 5.5,
+          "setBy": "agent",
+          "source": "https://seattlerefined.com/eat-drink/family-owned-slices-usa-brings-authentic-sicilian-pizza-to-seattle",
+          "sources": [
+            "https://seattlerefined.com/eat-drink/family-owned-slices-usa-brings-authentic-sicilian-pizza-to-seattle",
+            "https://komonews.com/seattle-refined/family-owned-slices-usa-brings-authentic-sicilian-pizza-to-seattle"
+          ],
+          "note": "Seattle Refined/KOMO's opening feature on this downtown Olive Way shop (below The Olivian apartments, in the former Tribeca space) describes Sicilian-style square slices from dough fermented 72+ hours, with flour, tomatoes and olive oil imported from Italy; the writer calls it 'a delicious, satisfying slice,' but no independent critic review exists.",
+          "date": "2026-12-08"
+        }
+      },
+      "lastVerified": "2026-12-08",
+      "ratingAttempted": "2026-12-08",
       "ratingNote": null,
       "mentions": [],
       "coverageAttempted": null,
