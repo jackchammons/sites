@@ -1,22 +1,41 @@
 {
   "updated": "2026-12-08T00:00:00Z",
-  "factorRatings": [
+  "status": [
     {
-      "id": "slices",
-      "craft": 6,
-      "distinctiveness": 5,
-      "criticScore": 5.5,
-      "opened": 2022,
-      "styleGroup": "Sicilian pan",
-      "sources": [
-        "https://seattlerefined.com/eat-drink/family-owned-slices-usa-brings-authentic-sicilian-pizza-to-seattle",
-        "https://komonews.com/seattle-refined/family-owned-slices-usa-brings-authentic-sicilian-pizza-to-seattle"
-      ],
-      "note": "Seattle Refined/KOMO's opening feature on this downtown Olive Way shop (below The Olivian apartments, in the former Tribeca space) describes Sicilian-style square slices from dough fermented 72+ hours, with flour, tomatoes and olive oil imported from Italy; the writer calls it 'a delicious, satisfying slice,' but no independent critic review exists."
+      "id": "seward-park-pizza",
+      "status": "open",
+      "note": "No closure reports found; a South Seattle Emerald pizza roundup from October 2025 still lists Seward Park Pizza Company at 4920 S Genesee St with a working link to its website, and no later coverage contradicts it.",
+      "source": "https://southseattleemerald.org/community/2025/10/28/which-crust-does-the-south-end-trust"
+    },
+    {
+      "id": "elemental-pizza",
+      "status": "open",
+      "note": "No closure coverage turned up despite searching; the University Village location is still listed with live daily hours and remains referenced across ordering platforms, with no news of any location shutting down.",
+      "source": "https://www.tripexpert.com/seattle/restaurants/elemental-pizza"
+    },
+    {
+      "id": "eymans-pizza",
+      "status": "open",
+      "note": "The pizzeria's own site shows the shop open now with regular daily hours and no closure or temporary-change notice.",
+      "source": "https://www.eymanspizza.com/"
+    },
+    {
+      "id": "georgetown-pizza-arcade",
+      "status": "open",
+      "note": "The pizzeria's own site lists current regular hours and an active promotion with no closure notice.",
+      "source": "https://www.gpaseattle.com/"
+    },
+    {
+      "id": "good-shape-pizza",
+      "status": "open",
+      "note": "The pizzeria's own site confirms it is operating, now located inside Jupiter Bar in Belltown rather than popping up elsewhere; no date is given for the move.",
+      "source": "https://goodshapepizza.com/"
+    },
+    {
+      "id": "in-pizza-we-crust",
+      "status": "open",
+      "note": "The pizzeria's own site shows active online ordering, catering, events, and hiring, with holiday hours listed but no permanent closure notice.",
+      "source": "https://inpizzawecrust.net/"
     }
-  ],
-  "rejected": [
-    "mentions[0]: date is older than 730 days",
-    "mentions[1]: date is older than 730 days"
   ]
 }
