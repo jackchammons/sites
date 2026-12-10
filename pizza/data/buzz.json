@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T23:50:52.972Z",
+  "updated": "2026-12-10T03:45:42.188Z",
   "sources": 3,
   "items": [
     {
@@ -26,6 +26,14 @@
       "source": "The Infatuation",
       "published": "2026-12-01T08:00:00.000Z",
       "kind": "ranking",
+      "mentions": []
+    },
+    {
+      "title": "Pizzeria Down",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YcGdjRXRrTzVWWDVfQ01nMTV4NE1wZU52NE9MUXVQeVJJVlVxOE1TVl9WdEVLOVU5a2J6SURfQ0YyekVKSWVvQWE0cExUU1FwS1R1akVPejR3RVJMQ0ZpVU85azdZdw?oc=5",
+      "source": "Seattle Met",
+      "published": "2026-11-29T09:35:44.000Z",
+      "kind": "mention",
       "mentions": []
     },
     {
