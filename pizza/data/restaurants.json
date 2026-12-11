@@ -2992,7 +2992,9 @@
       "locations": [
         {
           "neighborhood": "Capitol Hill",
-          "address": "1610 12th Avenue, Seattle, WA 98122"
+          "address": "1610 12th Avenue, Seattle, WA 98122",
+          "lat": 47.61562,
+          "lon": -122.31667
         }
       ],
       "locationsVerified": "2026-12-11",
