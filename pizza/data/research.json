@@ -1,5 +1,87 @@
 {
-  "updated": "2026-12-10T18:00:00Z",
-  "news": [],
-  "mentions": []
+  "updated": "2026-12-11T00:00:00Z",
+  "locations": [
+    {
+      "id": "roma-roma",
+      "homepage": "https://romaroma.pizza/",
+      "source": "https://romaroma.pizza/",
+      "sites": [
+        {
+          "neighborhood": "Capitol Hill",
+          "address": "1610 12th Avenue, Seattle, WA 98122"
+        }
+      ]
+    },
+    {
+      "id": "sinners-pizza",
+      "homepage": "https://sinners.pizza/",
+      "source": "https://sinners.pizza/visit",
+      "sites": [
+        {
+          "neighborhood": "University District",
+          "address": "4529 University Way NE, Seattle, WA 98105"
+        }
+      ]
+    },
+    {
+      "id": "stevies-famous",
+      "homepage": "https://www.steviesfamous.com/",
+      "source": "https://www.steviesfamous.com/",
+      "sites": [
+        {
+          "neighborhood": "Burien",
+          "address": "822 SW 152nd St, Burien, WA 98166"
+        },
+        {
+          "neighborhood": "Beacon Hill",
+          "address": "4864 Beacon Ave S, Seattle, WA 98108"
+        },
+        {
+          "neighborhood": "Phinney Ridge",
+          "address": "6000 Phinney Ave N, Seattle, WA 98103"
+        }
+      ]
+    },
+    {
+      "id": "cornuto-pizzeria",
+      "homepage": "https://www.cornutopizzeria.com/",
+      "source": "https://www.cornutopizzeria.com/",
+      "sites": [
+        {
+          "neighborhood": "Greenwood",
+          "address": "7404 Greenwood Ave N, Seattle, WA 98103"
+        }
+      ]
+    }
+  ],
+  "locationsSkipped": [
+    {
+      "id": "slices",
+      "note": "Searched 'Slices pizza Seattle official website' and 'Slices USA Seattle Olive Way pizza website'. Found only local news coverage (Seattle Refined/KOMO) describing a Sicilian-style 'Slices USA' near Olive Way downtown, plus directory/aggregator listings (slicelife.com, cityof.com). No official pizzeria website or site-confirmed address found."
+    }
+  ],
+  "links": [
+    {
+      "id": "roma-roma",
+      "instagram": "https://www.instagram.com/romaroma.pizza/",
+      "source": "https://romaroma.pizza/"
+    },
+    {
+      "id": "sinners-pizza",
+      "instagram": "https://www.instagram.com/sinnerspizzaco/",
+      "source": "https://sinners.pizza/"
+    }
+  ],
+  "facts": [
+    {
+      "id": "stevies-famous",
+      "opened": 2022,
+      "source": "https://www.steviesfamous.com/"
+    },
+    {
+      "id": "sinners-pizza",
+      "priceIndex": 2,
+      "source": "https://sinners.pizza/"
+    }
+  ]
 }

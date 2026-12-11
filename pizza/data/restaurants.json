@@ -2785,7 +2785,7 @@
           "lon": -122.35408
         }
       ],
-      "locationsVerified": "2026-08-26",
+      "locationsVerified": "2026-12-11",
       "locationsSource": "https://www.steviesfamous.com/",
       "locationsAttempted": null,
       "locationsNote": null,
@@ -2916,8 +2916,8 @@
           "lon": -122.31346
         }
       ],
-      "locationsVerified": "2026-08-26",
-      "locationsSource": "https://sinners.pizza/",
+      "locationsVerified": "2026-12-11",
+      "locationsSource": "https://sinners.pizza/visit",
       "locationsAttempted": null,
       "locationsNote": null,
       "factors": {
@@ -2992,12 +2992,10 @@
       "locations": [
         {
           "neighborhood": "Capitol Hill",
-          "address": "1610 12th Ave, Seattle, WA 98122",
-          "lat": 47.61562,
-          "lon": -122.31667
+          "address": "1610 12th Avenue, Seattle, WA 98122"
         }
       ],
-      "locationsVerified": "2026-08-26",
+      "locationsVerified": "2026-12-11",
       "locationsSource": "https://romaroma.pizza/",
       "locationsAttempted": null,
       "locationsNote": null,
@@ -3198,13 +3196,13 @@
       "statusChecked": "2026-11-19",
       "locations": [
         {
-          "neighborhood": "Phinney Ridge",
+          "neighborhood": "Greenwood",
           "address": "7404 Greenwood Ave N, Seattle, WA 98103",
           "lat": 47.68277,
           "lon": -122.35511
         }
       ],
-      "locationsVerified": "2026-08-31",
+      "locationsVerified": "2026-12-11",
       "locationsSource": "https://www.cornutopizzeria.com/",
       "locationsAttempted": null,
       "locationsNote": null,
@@ -8661,8 +8659,8 @@
       ],
       "locationsVerified": null,
       "locationsSource": null,
-      "locationsAttempted": null,
-      "locationsNote": null,
+      "locationsAttempted": "2026-12-11",
+      "locationsNote": "Searched 'Slices pizza Seattle official website' and 'Slices USA Seattle Olive Way pizza website'. Found only local news coverage (Seattle Refined/KOMO) describing a Sicilian-style 'Slices USA' near Olive Way downtown, plus directory/aggregator listings (slicelife.com, cityof.com). No official pizzeria website or site-confirmed address found.",
       "factors": {
         "craft": {
           "value": 6,
