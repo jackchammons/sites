@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-12T05:30:31.005Z",
-  "checked": "2026-11-12T05:30:31.005Z",
+  "updated": "2026-12-12T06:12:22.413Z",
+  "checked": "2026-12-12T06:12:22.413Z",
   "cutoffMonths": 30,
   "servesCursor": 2,
   "candidates": [
     {
       "key": "dominos|714",
-      "name": "Domino'S Pizza #7063",
+      "name": "Domino's Pizza #7063",
       "address": "714 Taylor Ave N, Seattle, WA 98109",
       "sources": [
         "kc-health"
@@ -18,7 +18,7 @@
     },
     {
       "key": "dominos|4717",
-      "name": "Domino'S Pizza #7084",
+      "name": "Domino's Pizza #7084",
       "address": "4717 Brooklyn Ave Ne, Seattle, WA 98105",
       "sources": [
         "kc-health"
@@ -30,7 +30,7 @@
     },
     {
       "key": "dominos|1800",
-      "name": "Domino'S Pizza #7093",
+      "name": "Domino's Pizza #7093",
       "address": "1800 S Jackson St, D, Seattle, WA 98144",
       "sources": [
         "kc-health"
@@ -42,7 +42,7 @@
     },
     {
       "key": "dominos|11025",
-      "name": "Domino'S Pizza #7095",
+      "name": "Domino's Pizza #7095",
       "address": "11025 5th Ave Ne, Seattle, WA 98125",
       "sources": [
         "kc-health"
@@ -54,7 +54,7 @@
     },
     {
       "key": "dominos|6540",
-      "name": "Domino'S Pizza #7142",
+      "name": "Domino's Pizza #7142",
       "address": "6540 California Ave Sw, Seattle, WA 98136",
       "sources": [
         "kc-health"
@@ -66,19 +66,19 @@
     },
     {
       "key": "dominos|1427",
-      "name": "Domino'S Pizza #7144",
+      "name": "Domino's Pizza #7144",
       "address": "1427 Broadway, Seattle, WA 98122",
       "sources": [
         "kc-health"
       ],
-      "lastInspection": "2026-06-10",
+      "lastInspection": "2026-11-25",
       "status": "chain",
       "lat": 47.61369,
       "lon": -122.32097
     },
     {
       "key": "dominos|4436",
-      "name": "Domino'S Pizza #7145",
+      "name": "Domino's Pizza #7145",
       "address": "4436 Rainier Ave S, #A, Seattle, WA 98118",
       "sources": [
         "kc-health"
@@ -90,7 +90,7 @@
     },
     {
       "key": "dominos|8345",
-      "name": "Domino'S Pizza,  #7148",
+      "name": "Domino's Pizza,  #7148",
       "address": "8345 15th Ave Nw, Seattle, WA 98117",
       "sources": [
         "kc-health"
@@ -107,7 +107,7 @@
       "sources": [
         "kc-health"
       ],
-      "lastInspection": "2026-01-02",
+      "lastInspection": "2026-11-12",
       "status": "chain",
       "lat": 47.66163,
       "lon": -122.33057
@@ -143,7 +143,7 @@
       "sources": [
         "kc-health"
       ],
-      "lastInspection": "2026-03-26",
+      "lastInspection": "2026-12-02",
       "status": "chain",
       "lat": 47.52213,
       "lon": -122.36893
@@ -214,19 +214,19 @@
     },
     {
       "key": "papa johns|1500",
-      "name": "Papa John'S Pizza",
+      "name": "Papa John's Pizza",
       "address": "1500 Nw Market St, 106, Seattle, WA 98107",
       "sources": [
         "kc-health"
       ],
-      "lastInspection": "2026-04-21",
+      "lastInspection": "2026-11-19",
       "status": "chain",
       "lat": 47.66888,
       "lon": -122.37748
     },
     {
       "key": "papa johns|5401",
-      "name": "Papa John'S Pizza #2119",
+      "name": "Papa John's Pizza #2119",
       "address": "5401 25th Ave Ne, Seattle, WA 98105",
       "sources": [
         "kc-health"
@@ -247,6 +247,22 @@
       "status": "chain",
       "lat": 47.61828,
       "lon": -122.30421
+    },
+    {
+      "key": "group|510",
+      "name": "Pizza Group LLC",
+      "address": "510 Broadway E, Seattle, WA 98102",
+      "sources": [
+        "kc-health"
+      ],
+      "lastInspection": "2026-02-11",
+      "status": "chain",
+      "verdict": "chain",
+      "note": "The LLC behind Pizza Twist (né Chicago's Pizza With-A-Twist) at 510 Broadway E; the Indian-fusion pizza franchise was founded in Chicago in 2014 and by 2024 had grown to roughly 80 locations across about 19-20 U.S. states plus international units — a national chain, not a regional one.",
+      "resolutionSource": "https://capitolhillseattle.com/2021/08/already-home-to-bombay-burger-capitol-hill-adding-a-new-indian-restaurant-with-a-twist-pizza",
+      "resolvedDate": "2026-11-12",
+      "lat": 47.62349,
+      "lon": -122.32066
     },
     {
       "key": "hut|1517",
@@ -277,265 +293,50 @@
       "lon": -122.31842
     },
     {
-      "key": "alberonas davinci pasta|3624",
-      "name": "Alberona'S Davinci Pizza & Pasta",
-      "address": "3624 Leary Way Nw, Seattle, WA 98107",
+      "key": "la vita e bella|2411",
+      "name": "La Vita E 'Bella Pizzeria",
+      "address": "2411 2nd Ave, Seattle, WA 98121",
       "sources": [
         "kc-health"
       ],
-      "lastInspection": "2026-10-22",
-      "status": "promoted",
-      "matchedId": "alberonas-davinci-pizza-pasta",
-      "resolvedDate": "2026-11-12"
+      "lastInspection": "2026-11-10",
+      "status": "pending",
+      "lat": 47.61492,
+      "lon": -122.34752,
+      "previousVerdict": {
+        "verdict": "not-pizza",
+        "note": "Full-service Sicilian-Italian restaurant built around pasta and seafood; thin pizza is one menu item among many, not the core of the business.",
+        "resolvedDate": "2026-08-31",
+        "source": "https://www.lavitaebellarestaurant.com/"
+      }
     },
     {
-      "key": "capitale|426",
-      "name": "Capitale Pizzeria",
-      "address": "426 Broadway E, Seattle, WA 98102",
+      "key": "oskars kc1118|5600",
+      "name": "Oskar's Pizza - Kc1118",
+      "address": "5600 Delridge Way Sw, Seattle, WA 98106",
       "sources": [
         "kc-health"
       ],
-      "lastInspection": "2026-10-29",
-      "status": "promoted",
-      "matchedId": "capitale-pizzeria",
-      "resolvedDate": "2026-11-12"
+      "lastInspection": "2026-12-09",
+      "status": "pending"
     },
     {
-      "key": "deleo dba deleo bros|202",
-      "name": "Deleo Pizza Company, LLC Dba Deleo Bros Pizza",
-      "address": "202 Occidental Ave S, Seattle, WA 98104-3120",
+      "key": "seattle super slices|1727",
+      "name": "Seattle Super Slices",
+      "address": "1727 1st Ave S, Seattle, WA 98134",
       "sources": [
         "kc-health"
       ],
-      "lastInspection": "2026-10-13",
-      "status": "rejected",
-      "verdict": "duplicate",
-      "note": "Same business as the on-file DeLeo Bros. Pizza; opened August 2025 at 202 Occidental Ave S in Pioneer Square, run by cousins Nathaniel Dahlman and Johnny De Leo as a Minnesota-born New York-style pizzeria.",
-      "matchedId": "deleo-bros-pizza",
-      "resolutionSource": "https://intentionalist.com/b/deleo-bros-pizza/",
-      "resolvedDate": "2026-11-12"
-    },
-    {
-      "key": "desi kitchen|2115",
-      "name": "Desi Pizza Kitchen",
-      "address": "2115 Queen Anne Ave N, Seattle, WA 98109",
-      "sources": [
-        "kc-health"
-      ],
-      "lastInspection": "2026-01-02",
-      "status": "promoted",
-      "matchedId": "desi-pizza-kitchen",
-      "resolvedDate": "2026-11-12"
-    },
-    {
-      "key": "fremont|3510",
-      "name": "Fremont Pizza",
-      "address": "3510 Fremont Ave N, Seattle, WA 98103",
-      "sources": [
-        "kc-health"
-      ],
-      "lastInspection": "2026-02-24",
-      "status": "promoted",
-      "matchedId": "fremont-pizza",
-      "resolvedDate": "2026-11-12"
-    },
-    {
-      "key": "jet city|7500",
-      "name": "Jet City Pizza",
-      "address": "7500 25th Ave Ne, Seattle, WA 98115",
-      "sources": [
-        "kc-health"
-      ],
-      "lastInspection": "2026-11-05",
-      "status": "promoted",
-      "matchedId": "jet-city-pizza",
-      "resolvedDate": "2026-11-12"
-    },
-    {
-      "key": "lodge|501",
-      "name": "Lodge Pizza",
-      "address": "501 2nd Ave W, 100, Seattle, WA 98119",
-      "sources": [
-        "kc-health"
-      ],
-      "lastInspection": "2026-10-02",
-      "status": "rejected",
-      "verdict": "unverifiable",
-      "note": "No trace of a pizzeria called Lodge Pizza found at 501 2nd Ave W or anywhere else in Seattle across multiple searches; likely a stale or misrecorded permit entry.",
-      "resolvedDate": "2026-11-12",
-      "lat": 47.62345,
-      "lon": -122.35971
-    },
-    {
-      "key": "magnolia and pasta|2120",
-      "name": "Magnolia Pizza And Pasta",
-      "address": "2120 W Emerson Pl, Seattle, WA 98199",
-      "sources": [
-        "kc-health"
-      ],
-      "lastInspection": "2026-02-26",
-      "status": "rejected",
-      "verdict": "duplicate",
-      "note": "Same pizza-and-pasta shop at 2120 W Emerson Pl in Magnolia as the on-file Magnolia Pizza & Pasta; this is just the permit-register spelling of the name.",
-      "matchedId": "magnolia-pizza-pasta",
-      "resolutionSource": "https://slicelife.com/restaurants/wa/seattle/98199/magnolia-pizza-pasta-seattle/menu",
-      "resolvedDate": "2026-11-12"
-    },
-    {
-      "key": "numero uno|103",
-      "name": "Numero Uno Pizza",
-      "address": "103 1st Ave S, Seattle, WA 98104",
-      "sources": [
-        "kc-health"
-      ],
-      "lastInspection": "2026-11-03",
-      "status": "promoted",
-      "matchedId": "numero-uno-pizza",
-      "resolvedDate": "2026-11-12"
-    },
-    {
-      "key": "olympia ii spaghetti|4501",
-      "name": "Olympia Ii Pizza & Spaghetti",
-      "address": "4501 Interlake Ave N, Seattle, WA 98103",
-      "sources": [
-        "kc-health"
-      ],
-      "lastInspection": "2026-01-07",
-      "status": "rejected",
-      "verdict": "duplicate",
-      "note": "Same Wallingford restaurant at 4501 Interlake Ave N as the on-file Olympia Pizza & Spaghetti House II, run by the Christofilis family since it passed out of the founding Aliagas family's hands; a permit-register name variant.",
-      "matchedId": "olympia-pizza-spaghetti-house-ii",
-      "resolutionSource": "https://greeksinwa.omeka.net/items/show/801",
-      "resolvedDate": "2026-11-12"
-    },
-    {
-      "key": "olympia|516",
-      "name": "Olympia Pizza #3",
-      "address": "516 15th Ave E, Seattle, WA 98112",
-      "sources": [
-        "kc-health"
-      ],
-      "lastInspection": "2026-03-17",
-      "status": "rejected",
-      "verdict": "duplicate",
-      "note": "This is Olympia Pizza and Spaghetti House III at 516 15th Ave E on Capitol Hill, the third location of the Greek-founded Olympia Pizza & Spaghetti House family (I, II, III) that also runs the on-file Wallingford location (II) — a branch of the same business, not a separate one.",
-      "matchedId": "olympia-pizza-spaghetti-house-ii",
-      "resolutionSource": "https://seattlemag.com/bar-hop-olympia-pizza-and-spaghetti-house-iii/",
-      "resolvedDate": "2026-11-12"
-    },
-    {
-      "key": "pasta bar|1530",
-      "name": "Pizza & Pasta Bar",
-      "address": "1530 Post Aly, Seattle, WA 98101",
-      "sources": [
-        "kc-health"
-      ],
-      "lastInspection": "2026-06-11",
-      "status": "promoted",
-      "matchedId": "pizza-pasta-bar",
-      "resolvedDate": "2026-11-12"
-    },
-    {
-      "key": "colibri kc574|2524",
-      "name": "Pizza Colibri - Kc574",
-      "address": "2524 16th Ave S, Seattle, WA 98144",
-      "sources": [
-        "kc-health"
-      ],
-      "lastInspection": "2025-11-03",
-      "status": "rejected",
-      "verdict": "unverifiable",
-      "note": "No trace of a pizzeria by this name anywhere in Seattle across multiple searches; \"Kc574\" reads like a ghost-kitchen/virtual-brand commissary code and turns up nothing in pizza guides, delivery-app listings or local news coverage.",
-      "resolvedDate": "2026-11-12",
-      "lat": 47.58033,
-      "lon": -122.31129
-    },
-    {
-      "key": "group|510",
-      "name": "Pizza Group LLC",
-      "address": "510 Broadway E, Seattle, WA 98102",
-      "sources": [
-        "kc-health"
-      ],
-      "lastInspection": "2026-02-11",
-      "status": "chain",
-      "verdict": "chain",
-      "note": "The LLC behind Pizza Twist (né Chicago's Pizza With-A-Twist) at 510 Broadway E; the Indian-fusion pizza franchise was founded in Chicago in 2014 and by 2024 had grown to roughly 80 locations across about 19-20 U.S. states plus international units — a national chain, not a regional one.",
-      "resolutionSource": "https://capitolhillseattle.com/2021/08/already-home-to-bombay-burger-capitol-hill-adding-a-new-indian-restaurant-with-a-twist-pizza",
-      "resolvedDate": "2026-11-12",
-      "lat": 47.62349,
-      "lon": -122.32066
-    },
-    {
-      "key": "rasoi|1011",
-      "name": "Pizza Rasoi",
-      "address": "1011 Valley St, Seattle, WA 98109",
-      "sources": [
-        "kc-health"
-      ],
-      "lastInspection": "2026-10-05",
-      "status": "rejected",
-      "verdict": "unverifiable",
-      "note": "Indian-Neapolitan fusion pizza pop-up/food truck tied to Tapster at 1011 Valley St; sources conflict on where it actually operates (one places it in Redmond instead) and none confirm it is still running as of 2026, only an undated pop-up listing and a single lukewarm review.",
-      "resolutionSource": "https://www.zabihah.com/restaurants/7bad84dc-749d-40b2-bc01-c0f887a42a0b/pizza-rasoi-seattle",
-      "resolvedDate": "2026-11-12",
-      "lat": 47.62558,
-      "lon": -122.33662
-    },
-    {
-      "key": "pizzutos italian|5032",
-      "name": "Pizzuto'S Italian Cafe",
-      "address": "5032 Wilson Ave S, Seattle, WA 98118",
-      "sources": [
-        "kc-health"
-      ],
-      "lastInspection": "2026-06-18",
-      "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "Branded and run as an Italian cafe at 5032 Wilson Ave S; its signature dishes are pastas (pasta Siciliana, prawns Pescara, house potato pasta) and chicken entrees, with pizza just one menu category among several rather than the core of the business.",
-      "resolutionSource": "https://www.foodboss.com/seattle-wa/pizzutos-italian-cafe-5032-wilson-ave-s-seattle-delivery",
-      "resolvedDate": "2026-11-12",
-      "lat": 47.55593,
-      "lon": -122.27011
-    },
-    {
-      "key": "santorini pasta|11001",
-      "name": "Santorini Pizza & Pasta",
-      "address": "11001 35th Ave Ne, Seattle, WA 98125",
-      "sources": [
-        "kc-health"
-      ],
-      "lastInspection": "2026-04-29",
-      "status": "promoted",
-      "matchedId": "santorini-pizza-pasta",
-      "resolvedDate": "2026-11-12"
-    },
-    {
-      "key": "sopranos pasta|7729",
-      "name": "Soprano'S Pizza & Pasta",
-      "address": "7729 24th Ave Nw, Seattle, WA 98117",
-      "sources": [
-        "kc-health"
-      ],
-      "lastInspection": "2026-02-24",
-      "status": "rejected",
-      "verdict": "duplicate",
-      "note": "This is the Ballard/Loyal Heights branch at 7729 24th Ave NW, Seattle, WA 98117. Birdeye's listing for this exact address labels it 'Sopranos Pizza & Pasta - Ballard' with the same 'Soprano's Pizza & Pasta' branding and matching menu (calzones, pastas, build-your-own pizza) as the Lake City location already on file, indicating it is another branch of the same chain rather than a separate business.",
-      "matchedId": "sopranos-pizza-pasta-lake-city",
-      "resolutionSource": "https://reviews.birdeye.com/sopranos-pizza-pasta-146915601834635",
-      "resolvedDate": "2026-11-12"
-    },
-    {
-      "key": "varlamos|3617",
-      "name": "Varlamos Pizzeria",
-      "address": "3617 Ne 45th St, Seattle, WA 98105",
-      "sources": [
-        "kc-health"
-      ],
-      "lastInspection": "2026-10-28",
-      "status": "promoted",
-      "matchedId": "varlamos-pizzeria",
-      "resolvedDate": "2026-11-12"
+      "lastInspection": "2026-09-15",
+      "status": "pending",
+      "lat": 47.5874,
+      "lon": -122.33446,
+      "previousVerdict": {
+        "verdict": "unverifiable",
+        "note": "No business currently trades under this exact name beyond an inaccessible Facebook page. The permit address (1727 1st Ave S) is now home to a pizza-by-the-slice shop called Slice Box Pizza, but no source ties the two names together as the same entity.",
+        "resolvedDate": "2026-09-12",
+        "source": "https://www.sliceboxpizza.com/"
+      }
     },
     {
       "key": "a mart|9452",
@@ -558,6 +359,18 @@
       "lastInspection": "2026-08-14",
       "status": "promoted",
       "matchedId": "a-k-pizza"
+    },
+    {
+      "key": "alberonas davinci pasta|3624",
+      "name": "Alberona's Davinci Pizza & Pasta",
+      "address": "3624 Leary Way Nw, Seattle, WA 98107",
+      "sources": [
+        "kc-health"
+      ],
+      "lastInspection": "2026-10-22",
+      "status": "promoted",
+      "matchedId": "alberonas-davinci-pizza-pasta",
+      "resolvedDate": "2026-11-12"
     },
     {
       "key": "ananas|1106",
@@ -606,6 +419,18 @@
       "resolvedDate": "2026-08-30"
     },
     {
+      "key": "capitale|426",
+      "name": "Capitale Pizzeria",
+      "address": "426 Broadway E, Seattle, WA 98102",
+      "sources": [
+        "kc-health"
+      ],
+      "lastInspection": "2026-10-29",
+      "status": "promoted",
+      "matchedId": "capitale-pizzeria",
+      "resolvedDate": "2026-11-12"
+    },
+    {
       "key": "castello pasta|3756",
       "name": "Castello Pizza & Pasta",
       "address": "3756 Rainier Ave S, #B, Seattle, WA 98144",
@@ -638,6 +463,18 @@
       "lastInspection": "2026-02-18",
       "status": "promoted",
       "matchedId": "delancey"
+    },
+    {
+      "key": "desi kitchen|2115",
+      "name": "Desi Pizza Kitchen",
+      "address": "2115 Queen Anne Ave N, Seattle, WA 98109",
+      "sources": [
+        "kc-health"
+      ],
+      "lastInspection": "2026-01-02",
+      "status": "promoted",
+      "matchedId": "desi-pizza-kitchen",
+      "resolvedDate": "2026-11-12"
     },
     {
       "key": "dudez woodfired|2919",
@@ -677,7 +514,7 @@
     },
     {
       "key": "eymans|6711",
-      "name": "Eyman'S Pizza",
+      "name": "Eyman's Pizza",
       "address": "6711 M L King Jr Way S, Seattle, WA 98118",
       "sources": [
         "kc-health"
@@ -688,13 +525,25 @@
       "resolvedDate": "2026-08-31"
     },
     {
+      "key": "fremont|3510",
+      "name": "Fremont Pizza",
+      "address": "3510 Fremont Ave N, Seattle, WA 98103",
+      "sources": [
+        "kc-health"
+      ],
+      "lastInspection": "2026-02-24",
+      "status": "promoted",
+      "matchedId": "fremont-pizza",
+      "resolvedDate": "2026-11-12"
+    },
+    {
       "key": "georgetown arcade|5513",
       "name": "Georgetown Pizza & Arcade",
       "address": "5513 Airport Way S, Seattle, WA 98108",
       "sources": [
         "kc-health"
       ],
-      "lastInspection": "2025-10-01",
+      "lastInspection": "2026-12-10",
       "status": "promoted",
       "matchedId": "georgetown-pizza-arcade",
       "resolvedDate": "2026-08-31"
@@ -713,7 +562,7 @@
     },
     {
       "key": "hot mamas|700",
-      "name": "Hot Mama'S Pizza",
+      "name": "Hot Mama's Pizza",
       "address": "700 E Pine St, Seattle, WA 98122",
       "sources": [
         "kc-health"
@@ -770,8 +619,20 @@
       "resolvedDate": "2026-08-31"
     },
     {
+      "key": "jet city|7500",
+      "name": "Jet City Pizza",
+      "address": "7500 25th Ave Ne, Seattle, WA 98115",
+      "sources": [
+        "kc-health"
+      ],
+      "lastInspection": "2026-11-05",
+      "status": "promoted",
+      "matchedId": "jet-city-pizza",
+      "resolvedDate": "2026-11-12"
+    },
+    {
       "key": "lucianos pasta|2341",
-      "name": "Luciano'S Pizza & Pasta",
+      "name": "Luciano's Pizza & Pasta",
       "address": "2341 California Ave Sw, Seattle, WA 98116",
       "sources": [
         "kc-health"
@@ -794,7 +655,7 @@
     },
     {
       "key": "managers|4741",
-      "name": "Manager'S Pizza",
+      "name": "Manager's Pizza",
       "address": "4741 12th Ave Ne, Seattle, WA 98105",
       "sources": [
         "kc-health"
@@ -826,6 +687,18 @@
       "lastInspection": "2026-08-25",
       "status": "promoted",
       "matchedId": "moto-pizza"
+    },
+    {
+      "key": "numero uno|103",
+      "name": "Numero Uno Pizza",
+      "address": "103 1st Ave S, Seattle, WA 98104",
+      "sources": [
+        "kc-health"
+      ],
+      "lastInspection": "2026-11-03",
+      "status": "promoted",
+      "matchedId": "numero-uno-pizza",
+      "resolvedDate": "2026-11-12"
     },
     {
       "key": "olympic pasta|6413",
@@ -955,7 +828,7 @@
       "sources": [
         "kc-health"
       ],
-      "lastInspection": "2026-07-14",
+      "lastInspection": "2026-11-30",
       "status": "promoted",
       "matchedId": "pagliacci"
     },
@@ -977,7 +850,7 @@
       "sources": [
         "kc-health"
       ],
-      "lastInspection": "2025-07-24",
+      "lastInspection": "2026-06-03",
       "status": "promoted",
       "matchedId": "pagliacci"
     },
@@ -1003,6 +876,18 @@
       "lastInspection": "2026-03-27",
       "status": "promoted",
       "matchedId": "pi-vegan-pizzeria"
+    },
+    {
+      "key": "pasta bar|1530",
+      "name": "Pizza & Pasta Bar",
+      "address": "1530 Post Aly, Seattle, WA 98101",
+      "sources": [
+        "kc-health"
+      ],
+      "lastInspection": "2026-06-11",
+      "status": "promoted",
+      "matchedId": "pizza-pasta-bar",
+      "resolvedDate": "2026-11-12"
     },
     {
       "key": "by ruffin|527",
@@ -1034,7 +919,7 @@
       "sources": [
         "kc-health"
       ],
-      "lastInspection": "2025-11-07",
+      "lastInspection": "2026-11-13",
       "status": "promoted",
       "matchedId": "pizza-ritual"
     },
@@ -1078,7 +963,7 @@
       "sources": [
         "kc-health"
       ],
-      "lastInspection": "2026-06-11",
+      "lastInspection": "2026-11-19",
       "status": "promoted",
       "matchedId": "post-alley-pizza"
     },
@@ -1100,7 +985,7 @@
       "sources": [
         "kc-health"
       ],
-      "lastInspection": "2026-09-01",
+      "lastInspection": "2026-11-18",
       "status": "promoted",
       "matchedId": "pudge-bros-pizza",
       "resolvedDate": "2026-09-09"
@@ -1140,6 +1025,18 @@
       "matchedId": "romano-pizza-pasta"
     },
     {
+      "key": "santorini pasta|11001",
+      "name": "Santorini Pizza & Pasta",
+      "address": "11001 35th Ave Ne, Seattle, WA 98125",
+      "sources": [
+        "kc-health"
+      ],
+      "lastInspection": "2026-04-29",
+      "status": "promoted",
+      "matchedId": "santorini-pizza-pasta",
+      "resolvedDate": "2026-11-12"
+    },
+    {
       "key": "sinners|4529",
       "name": "Sinners Pizza",
       "address": "4529 University Way Ne, Seattle, WA 98105",
@@ -1164,7 +1061,7 @@
     },
     {
       "key": "talaricos|4718",
-      "name": "Talarico'S Pizzeria",
+      "name": "Talarico's Pizzeria",
       "address": "4718 California Ave Sw, Seattle, WA 98116",
       "sources": [
         "kc-health"
@@ -1174,8 +1071,20 @@
       "matchedId": "talaricos"
     },
     {
+      "key": "varlamos|3617",
+      "name": "Varlamos Pizzeria",
+      "address": "3617 Ne 45th St, Seattle, WA 98105",
+      "sources": [
+        "kc-health"
+      ],
+      "lastInspection": "2026-10-28",
+      "status": "promoted",
+      "matchedId": "varlamos-pizzeria",
+      "resolvedDate": "2026-11-12"
+    },
+    {
       "key": "veras and bar|5417",
-      "name": "Vera'S  Pizza And Bar",
+      "name": "Vera's  Pizza And Bar",
       "address": "5417 22nd Ave Nw, Seattle, WA 98107",
       "sources": [
         "kc-health"
@@ -1203,9 +1112,20 @@
       "sources": [
         "kc-health"
       ],
-      "lastInspection": "2026-03-03",
+      "lastInspection": "2026-12-03",
       "status": "promoted",
       "matchedId": "veraci-pizza"
+    },
+    {
+      "key": "west of chicago|3770",
+      "name": "West Of Chicago Pizza Company",
+      "address": "3770 Sw Alaska St, Seattle, WA 98126",
+      "sources": [
+        "kc-health"
+      ],
+      "lastInspection": "2026-12-09",
+      "status": "promoted",
+      "matchedId": "west-of-chicago-pizza-company"
     },
     {
       "key": "world|672",
@@ -1360,8 +1280,24 @@
       "matchedId": "a-pizza-mart-first-hill"
     },
     {
+      "key": "bar cotto|1546",
+      "name": "Bar Cotto",
+      "address": "1546 15th Ave, Seattle, WA 98122",
+      "neighborhood": "Capitol Hill",
+      "sources": [
+        "research"
+      ],
+      "status": "rejected",
+      "verdict": "not-pizza",
+      "note": "A Parma-style salumeria and cocktail bar from chef Ethan Stowell, built around charcuterie and bruschetta, that also serves 13-inch pizzas ($13-$16) alongside spaghetti and calzones.",
+      "resolutionSource": "https://seattleite.com/2013/02/20/the-radar-ethan-stowell-does-it-again",
+      "resolvedDate": "2026-11-13",
+      "lat": 47.61505,
+      "lon": -122.3126
+    },
+    {
       "key": "big marios new york style|1011",
-      "name": "Big Mario'S New York Style Pizza",
+      "name": "Big Mario's New York Style Pizza",
       "address": "1011 E Pike St, Seattle, WA 98122",
       "sources": [
         "kc-health"
@@ -1376,7 +1312,7 @@
     },
     {
       "key": "big marios ny style|4350",
-      "name": "Big Mario'S Ny Style Pizza",
+      "name": "Big Mario's Ny Style Pizza",
       "address": "4350 Leary Way Nw, Seattle, WA 98107",
       "sources": [
         "kc-health"
@@ -1388,6 +1324,117 @@
       "resolutionSource": "https://www.myballard.com/2017/02/07/big-marios-pizza-to-open-in-frelard/",
       "resolvedDate": "2026-08-30",
       "matchedId": "big-marios"
+    },
+    {
+      "key": "big time brewery alehouse|4133",
+      "name": "Big Time Brewery & Alehouse",
+      "address": "4133 University Way NE, Seattle, WA 98105",
+      "neighborhood": "University District",
+      "sources": [
+        "research"
+      ],
+      "status": "rejected",
+      "verdict": "not-pizza",
+      "note": "Seattle's original brewpub, pouring its own beer since 1988; its kitchen menu includes 8-inch and 16-inch pizzas (cheese, pepperoni, Hawaiian, BBQ chicken, and more) alongside sandwiches and burgers.",
+      "resolutionSource": "https://bigtimebrewery.com/menu-2",
+      "resolvedDate": "2026-11-13",
+      "lat": 47.65786,
+      "lon": -122.31357
+    },
+    {
+      "key": "bombo italian kitchen|1600",
+      "name": "Bombo Italian Kitchen",
+      "address": "1600 9th Ave, Seattle, WA 98101",
+      "neighborhood": "Downtown",
+      "sources": [
+        "research"
+      ],
+      "status": "rejected",
+      "verdict": "not-pizza",
+      "note": "An Ethan Stowell Italian restaurant at the Washington State Convention Center whose oven-baked pizzas anchor a menu that also covers pasta, antipasto, and happy hour.",
+      "resolutionSource": "https://onehousehospitality.com/restaurants/bombo-italian-kitchen-convention-center-seattle",
+      "resolvedDate": "2026-11-13",
+      "lat": 47.61363,
+      "lon": -122.332
+    },
+    {
+      "key": "lago|2305",
+      "name": "Cafe Lago",
+      "address": "2305 24th Ave E, Seattle, WA 98112",
+      "neighborhood": "Montlake",
+      "sources": [
+        "research"
+      ],
+      "status": "rejected",
+      "verdict": "not-pizza",
+      "note": "A long-running Montlake Italian restaurant known for handmade pasta that also bakes thin-crust, apple-wood-fired pizzas (such as a goat cheese and caramelized onion pie and a classic marinara and mozzarella pie); it was an early Seattle adopter of wood-fired pizza.",
+      "resolutionSource": "https://www.cafelago.com",
+      "resolvedDate": "2026-11-13",
+      "lat": 47.6397,
+      "lon": -122.30235
+    },
+    {
+      "key": "cinque terre|2001",
+      "name": "Cinque Terre Ristorante",
+      "address": "2001 Westlake Ave, Seattle, WA 98121",
+      "neighborhood": "South Lake Union",
+      "sources": [
+        "research"
+      ],
+      "status": "rejected",
+      "verdict": "not-pizza",
+      "note": "An Italian ristorante in Amazon's Doppler building; its stone-oven Neapolitan pizzas (margherita, calabrese, bianca) are served alongside pastas and entrees.",
+      "resolutionSource": "https://www.theinfatuation.com/seattle/reviews/cinque-terre",
+      "resolvedDate": "2026-11-13",
+      "lat": 47.61508,
+      "lon": -122.33808
+    },
+    {
+      "key": "cora plates|926",
+      "name": "Cora Pizza & Plates",
+      "address": "926 12th Ave, Seattle, WA 98122",
+      "neighborhood": "Capitol Hill",
+      "sources": [
+        "research"
+      ],
+      "status": "rejected",
+      "verdict": "not-pizza",
+      "note": "An Italian restaurant from chef John Sundstrom with starters, pasta (rigatoni bolognese, spaghettini puttanesca), wood-roasted vegetables and dessert, whose 11-inch wood-fired pizzas include cheese, pepperoni, margherita, cacio e pepe, and mushroom pies.",
+      "resolutionSource": "https://seattleite.com/2023/05/01/restaurant-of-the-week-cora-pizza-plates",
+      "resolvedDate": "2026-11-13",
+      "lat": 47.61117,
+      "lon": -122.31647
+    },
+    {
+      "key": "cotto belltown|2318",
+      "name": "Cotto Belltown",
+      "address": "2318 2nd Ave, Seattle, WA 98121",
+      "neighborhood": "Belltown",
+      "sources": [
+        "research"
+      ],
+      "status": "rejected",
+      "verdict": "not-pizza",
+      "note": "An Italian restaurant and bar serving house-made pasta alongside wood-fired pizzas such as the Margherita.",
+      "resolutionSource": "https://www.cottobelltown.com",
+      "resolvedDate": "2026-11-13",
+      "lat": 47.61457,
+      "lon": -122.34619
+    },
+    {
+      "key": "deleo dba deleo bros|202",
+      "name": "Deleo Pizza Company, LLC Dba Deleo Bros Pizza",
+      "address": "202 Occidental Ave S, Seattle, WA 98104-3120",
+      "sources": [
+        "kc-health"
+      ],
+      "lastInspection": "2026-10-13",
+      "status": "rejected",
+      "verdict": "duplicate",
+      "note": "Same business as the on-file DeLeo Bros. Pizza; opened August 2025 at 202 Occidental Ave S in Pioneer Square, run by cousins Nathaniel Dahlman and Johnny De Leo as a Minnesota-born New York-style pizzeria.",
+      "matchedId": "deleo-bros-pizza",
+      "resolutionSource": "https://intentionalist.com/b/deleo-bros-pizza/",
+      "resolvedDate": "2026-11-12"
     },
     {
       "key": "domani|1515",
@@ -1406,6 +1453,22 @@
       "lon": -122.35722
     },
     {
+      "key": "fiddlers inn pub|9219",
+      "name": "Fiddler's Inn Pub & Pizza",
+      "address": "9219 35th Ave NE, Seattle, WA 98115",
+      "neighborhood": "Wedgwood",
+      "sources": [
+        "research"
+      ],
+      "status": "rejected",
+      "verdict": "not-pizza",
+      "note": "A neighborhood pub with a patio and live music; serves 10-inch and 16-inch pub pizzas alongside sandwiches and salads.",
+      "resolutionSource": "https://theinfatuation.com/seattle/reviews/fiddlers-inn",
+      "resolvedDate": "2026-11-13",
+      "lat": 47.69639,
+      "lon": -122.29094
+    },
+    {
       "key": "g h pasta west seattle|7500",
       "name": "G.H Pasta & Pizza West Seattle",
       "address": "7500 35th Ave Sw, Seattle, WA 98126",
@@ -1420,6 +1483,22 @@
       "resolvedDate": "2026-08-31",
       "lat": 47.53536,
       "lon": -122.37619
+    },
+    {
+      "key": "hatback bar grille|1201",
+      "name": "Hatback Bar & Grille",
+      "address": "1201 1st Ave S, Seattle, WA 98134",
+      "neighborhood": "SoDo",
+      "sources": [
+        "research"
+      ],
+      "status": "rejected",
+      "verdict": "not-pizza",
+      "note": "A sports bar and grille near the SoDo stadiums serving burgers, wings, and Pacific Northwest seafood; pizza is one of its game-day menu items alongside those dishes.",
+      "resolutionSource": "https://hatback.getbento.com/hatback-bar-and-grille",
+      "resolvedDate": "2026-11-13",
+      "lat": 47.59201,
+      "lon": -122.33477
     },
     {
       "key": "in we crust kc507|3207",
@@ -1453,20 +1532,36 @@
       "lon": -122.32593
     },
     {
-      "key": "la vita e bella|2411",
-      "name": "La Vita E 'Bella Pizzeria",
-      "address": "2411 2nd Ave, Seattle, WA 98121",
+      "key": "king street bar oven|170",
+      "name": "King Street Bar & Oven",
+      "address": "170 S King St, Seattle, WA 98104",
+      "neighborhood": "Pioneer Square",
       "sources": [
-        "kc-health"
+        "research"
       ],
-      "lastInspection": "2026-11-10",
       "status": "rejected",
       "verdict": "not-pizza",
-      "note": "Full-service Sicilian-Italian restaurant built around pasta and seafood; thin pizza is one menu item among many, not the core of the business.",
-      "resolutionSource": "https://www.lavitaebellarestaurant.com/",
-      "resolvedDate": "2026-08-31",
-      "lat": 47.61492,
-      "lon": -122.34752
+      "note": "A sports bar near Lumen Field with a custom stone oven that turns out house-made pizza alongside calzones and sandwiches.",
+      "resolutionSource": "https://www.kingstreetbar.com",
+      "resolvedDate": "2026-11-13",
+      "lat": 47.59843,
+      "lon": -122.33205
+    },
+    {
+      "key": "la rustica|4100",
+      "name": "La Rustica",
+      "address": "4100 Beach Dr SW, Seattle, WA 98116",
+      "neighborhood": "Alki",
+      "sources": [
+        "research"
+      ],
+      "status": "rejected",
+      "verdict": "not-pizza",
+      "note": "A long-running Italian restaurant on Beach Drive near Alki Point, open since 1996, whose menu of old-country recipes includes antipasti and handmade pasta alongside wood-fired pizzas such as an arugula pizza with prosciutto and olives.",
+      "resolutionSource": "https://www.onlyinyourstate.com/food/washington/dine-at-la-rustica-wa",
+      "resolvedDate": "2026-11-13",
+      "lat": 47.56741,
+      "lon": -122.40932
     },
     {
       "key": "lil annies churrieria locas|7912",
@@ -1485,6 +1580,68 @@
       "lon": -122.32508
     },
     {
+      "key": "limoncello belltown|2326",
+      "name": "Limoncello Belltown",
+      "address": "2326 1st Ave, Seattle, WA 98121",
+      "neighborhood": "Belltown",
+      "sources": [
+        "research"
+      ],
+      "status": "rejected",
+      "verdict": "not-pizza",
+      "note": "An Italian restaurant best known for house-made pasta and a limoncello cocktail that also serves pizza on its dinner menu.",
+      "resolutionSource": "https://limoncellobelltown.com",
+      "resolvedDate": "2026-11-13",
+      "lat": 47.614,
+      "lon": -122.34726
+    },
+    {
+      "key": "lodge|501",
+      "name": "Lodge Pizza",
+      "address": "501 2nd Ave W, 100, Seattle, WA 98119",
+      "sources": [
+        "kc-health"
+      ],
+      "lastInspection": "2026-10-02",
+      "status": "rejected",
+      "verdict": "unverifiable",
+      "note": "No trace of a pizzeria called Lodge Pizza found at 501 2nd Ave W or anywhere else in Seattle across multiple searches; likely a stale or misrecorded permit entry.",
+      "resolvedDate": "2026-11-12",
+      "lat": 47.62345,
+      "lon": -122.35971
+    },
+    {
+      "key": "magnolia and pasta|2120",
+      "name": "Magnolia Pizza And Pasta",
+      "address": "2120 W Emerson Pl, Seattle, WA 98199",
+      "sources": [
+        "kc-health"
+      ],
+      "lastInspection": "2026-02-26",
+      "status": "rejected",
+      "verdict": "duplicate",
+      "note": "Same pizza-and-pasta shop at 2120 W Emerson Pl in Magnolia as the on-file Magnolia Pizza & Pasta; this is just the permit-register spelling of the name.",
+      "matchedId": "magnolia-pizza-pasta",
+      "resolutionSource": "https://slicelife.com/restaurants/wa/seattle/98199/magnolia-pizza-pasta-seattle/menu",
+      "resolvedDate": "2026-11-12"
+    },
+    {
+      "key": "messina modern italian kitchen|23",
+      "name": "Messina Modern Italian Kitchen",
+      "address": "23 Mercer St, Seattle, WA 98109",
+      "neighborhood": "Queen Anne",
+      "sources": [
+        "research"
+      ],
+      "status": "rejected",
+      "verdict": "not-pizza",
+      "note": "A modern Italian restaurant in Lower Queen Anne built around pasta and antipasti; its menu also includes a pizza topped with hot honey, pepperoni, and cheese.",
+      "resolutionSource": "https://theinfatuation.com/seattle/reviews/messina-modern-italian-kitchen",
+      "resolvedDate": "2026-11-13",
+      "lat": 47.62444,
+      "lon": -122.35563
+    },
+    {
       "key": "mohi dba hot slice|41",
       "name": "Mohi Pizza Dba Hot Slice Pizza",
       "address": "41 Dravus St, S10, Seattle, WA 98109",
@@ -1500,8 +1657,38 @@
       "matchedId": "hot-slice-pizza"
     },
     {
+      "key": "olympia ii spaghetti|4501",
+      "name": "Olympia Ii Pizza & Spaghetti",
+      "address": "4501 Interlake Ave N, Seattle, WA 98103",
+      "sources": [
+        "kc-health"
+      ],
+      "lastInspection": "2026-11-19",
+      "status": "rejected",
+      "verdict": "duplicate",
+      "note": "Same Wallingford restaurant at 4501 Interlake Ave N as the on-file Olympia Pizza & Spaghetti House II, run by the Christofilis family since it passed out of the founding Aliagas family's hands; a permit-register name variant.",
+      "matchedId": "olympia-pizza-spaghetti-house-ii",
+      "resolutionSource": "https://greeksinwa.omeka.net/items/show/801",
+      "resolvedDate": "2026-11-12"
+    },
+    {
+      "key": "olympia|516",
+      "name": "Olympia Pizza #3",
+      "address": "516 15th Ave E, Seattle, WA 98112",
+      "sources": [
+        "kc-health"
+      ],
+      "lastInspection": "2026-03-17",
+      "status": "rejected",
+      "verdict": "duplicate",
+      "note": "This is Olympia Pizza and Spaghetti House III at 516 15th Ave E on Capitol Hill, the third location of the Greek-founded Olympia Pizza & Spaghetti House family (I, II, III) that also runs the on-file Wallingford location (II) — a branch of the same business, not a separate one.",
+      "matchedId": "olympia-pizza-spaghetti-house-ii",
+      "resolutionSource": "https://seattlemag.com/bar-hop-olympia-pizza-and-spaghetti-house-iii/",
+      "resolvedDate": "2026-11-12"
+    },
+    {
       "key": "oskars kc721|5604",
-      "name": "Oskar'S Pizza (Kc721)",
+      "name": "Oskar's Pizza (Kc721)",
       "address": "5604 Delridge Way Sw, Seattle, WA 98106",
       "sources": [
         "kc-health"
@@ -1513,6 +1700,37 @@
       "resolutionSource": "https://www.westsideseattle.com/robinson-papers/2018/05/31/oskars-pizza-truck-new-and-hot",
       "resolvedDate": "2026-09-12",
       "matchedId": "oskars-pizza"
+    },
+    {
+      "key": "petoskeys|125",
+      "name": "Petoskey's",
+      "address": "125 N 36th St, Seattle, WA 98103",
+      "neighborhood": "Fremont",
+      "sources": [
+        "research"
+      ],
+      "status": "rejected",
+      "verdict": "not-pizza",
+      "note": "A Fremont neighborhood sports bar with an Upper Midwest-leaning menu of hoagies, cheese curds, and beer that also serves a thin-crust \"Midwest Tavern Style\" pizza, available whole or by the slice.",
+      "resolutionSource": "https://petoskeysbar.com",
+      "resolvedDate": "2026-11-13",
+      "lat": 47.65247,
+      "lon": -122.3566
+    },
+    {
+      "key": "colibri kc574|2524",
+      "name": "Pizza Colibri - Kc574",
+      "address": "2524 16th Ave S, Seattle, WA 98144",
+      "sources": [
+        "kc-health"
+      ],
+      "lastInspection": "2025-11-03",
+      "status": "rejected",
+      "verdict": "unverifiable",
+      "note": "No trace of a pizzeria by this name anywhere in Seattle across multiple searches; \"Kc574\" reads like a ghost-kitchen/virtual-brand commissary code and turns up nothing in pizza guides, delivery-app listings or local news coverage.",
+      "resolvedDate": "2026-11-12",
+      "lat": 47.58033,
+      "lon": -122.31129
     },
     {
       "key": "gallery|1117",
@@ -1530,13 +1748,45 @@
       "geoTried": "2026-11-13"
     },
     {
+      "key": "rasoi|1011",
+      "name": "Pizza Rasoi",
+      "address": "1011 Valley St, Seattle, WA 98109",
+      "sources": [
+        "kc-health"
+      ],
+      "lastInspection": "2026-10-05",
+      "status": "rejected",
+      "verdict": "unverifiable",
+      "note": "Indian-Neapolitan fusion pizza pop-up/food truck tied to Tapster at 1011 Valley St; sources conflict on where it actually operates (one places it in Redmond instead) and none confirm it is still running as of 2026, only an undated pop-up listing and a single lukewarm review.",
+      "resolutionSource": "https://www.zabihah.com/restaurants/7bad84dc-749d-40b2-bc01-c0f887a42a0b/pizza-rasoi-seattle",
+      "resolvedDate": "2026-11-12",
+      "lat": 47.62558,
+      "lon": -122.33662
+    },
+    {
+      "key": "pizzutos italian|5032",
+      "name": "Pizzuto's Italian Cafe",
+      "address": "5032 Wilson Ave S, Seattle, WA 98118",
+      "sources": [
+        "kc-health"
+      ],
+      "lastInspection": "2026-06-18",
+      "status": "rejected",
+      "verdict": "not-pizza",
+      "note": "Branded and run as an Italian cafe at 5032 Wilson Ave S; its signature dishes are pastas (pasta Siciliana, prawns Pescara, house potato pasta) and chicken entrees, with pizza just one menu category among several rather than the core of the business.",
+      "resolutionSource": "https://www.foodboss.com/seattle-wa/pizzutos-italian-cafe-5032-wilson-ave-s-seattle-delivery",
+      "resolvedDate": "2026-11-12",
+      "lat": 47.55593,
+      "lon": -122.27011
+    },
+    {
       "key": "razzis downtown|1314",
-      "name": "Razzi'S Pizzeria Downtown",
+      "name": "Razzi's Pizzeria Downtown",
       "address": "1314 Howell St, Seattle, WA 98101",
       "sources": [
         "kc-health"
       ],
-      "lastInspection": "2026-07-21",
+      "lastInspection": "2026-12-03",
       "status": "rejected",
       "verdict": "duplicate",
       "note": "Downtown/Belltown branch of Razzi's Pizzeria, already on file under its original Greenwood location; permits are issued per-location for the same business.",
@@ -1551,7 +1801,7 @@
       "sources": [
         "kc-health"
       ],
-      "lastInspection": "2025-09-09",
+      "lastInspection": "2026-11-30",
       "status": "rejected",
       "verdict": "duplicate",
       "note": "Expansion location of the on-file 'Ridge Pizza' (originally Phinney Ridge, opened 2012); same ownership, with the Northeast site's contact routing through matt@ridgepizza.com.",
@@ -1561,7 +1811,7 @@
     },
     {
       "key": "romios pasta|1011",
-      "name": "Romio'S Pizza & Pasta",
+      "name": "Romio's Pizza & Pasta",
       "address": "1011 Pike St, C, Seattle, WA 98101",
       "sources": [
         "kc-health"
@@ -1605,20 +1855,35 @@
       "matchedId": "seattle-pizza-bar"
     },
     {
-      "key": "seattle super slices|1727",
-      "name": "Seattle Super Slices",
-      "address": "1727 1st Ave S, Seattle, WA 98134",
+      "key": "single shot|611",
+      "name": "Single Shot",
+      "address": "611 Summit Ave E, Seattle, WA 98102",
+      "neighborhood": "Capitol Hill",
+      "sources": [
+        "research"
+      ],
+      "status": "rejected",
+      "verdict": "not-pizza",
+      "note": "A Capitol Hill bar and restaurant with a stone oven that turns out a Pizza Margherita ($12) and a Tuscan Kale flatbread alongside bites, cocktails and entrees like striped bass and pork chop.",
+      "resolutionSource": "https://www.thestranger.com/food-and-drink/2014/10/14/20799258/single-shot-is-open-on-capitol-hill-and-it-looks-great",
+      "resolvedDate": "2026-11-13",
+      "lat": 47.62467,
+      "lon": -122.32548
+    },
+    {
+      "key": "sopranos pasta|7729",
+      "name": "Soprano's Pizza & Pasta",
+      "address": "7729 24th Ave Nw, Seattle, WA 98117",
       "sources": [
         "kc-health"
       ],
-      "lastInspection": "2026-09-15",
+      "lastInspection": "2026-02-24",
       "status": "rejected",
-      "verdict": "unverifiable",
-      "note": "No business currently trades under this exact name beyond an inaccessible Facebook page. The permit address (1727 1st Ave S) is now home to a pizza-by-the-slice shop called Slice Box Pizza, but no source ties the two names together as the same entity.",
-      "resolutionSource": "https://www.sliceboxpizza.com/",
-      "resolvedDate": "2026-09-12",
-      "lat": 47.5874,
-      "lon": -122.33446
+      "verdict": "duplicate",
+      "note": "This is the Ballard/Loyal Heights branch at 7729 24th Ave NW, Seattle, WA 98117. Birdeye's listing for this exact address labels it 'Sopranos Pizza & Pasta - Ballard' with the same 'Soprano's Pizza & Pasta' branding and matching menu (calzones, pastas, build-your-own pizza) as the Lake City location already on file, indicating it is another branch of the same chain rather than a separate business.",
+      "matchedId": "sopranos-pizza-pasta-lake-city",
+      "resolutionSource": "https://reviews.birdeye.com/sopranos-pizza-pasta-146915601834635",
+      "resolvedDate": "2026-11-12"
     },
     {
       "key": "sopranos lake city|11754",
@@ -1636,6 +1901,38 @@
       "matchedId": "sopranos-pizza-pasta-lake-city"
     },
     {
+      "key": "stoneburner|5214",
+      "name": "Stoneburner",
+      "address": "5214 Ballard Ave NW, Seattle, WA 98107",
+      "neighborhood": "Ballard",
+      "sources": [
+        "research"
+      ],
+      "status": "rejected",
+      "verdict": "not-pizza",
+      "note": "An Italian restaurant and bar on the ground floor of Hotel Ballard whose menu centers on housemade pasta and vegetable dishes, with a rotating seasonal wood-fired pizza (e.g. winter squash, basil, and imported white cheese) alongside it.",
+      "resolutionSource": "https://www.stoneburnerseattle.com/",
+      "resolvedDate": "2026-11-13",
+      "lat": 47.66611,
+      "lon": -122.38262
+    },
+    {
+      "key": "swel|3417",
+      "name": "Swel",
+      "address": "3417 Evanston Ave N, Seattle, WA 98103",
+      "neighborhood": "Fremont",
+      "sources": [
+        "research"
+      ],
+      "status": "rejected",
+      "verdict": "not-pizza",
+      "note": "A slightly upscale Fremont trattoria serving pastas, small plates and steaks, where the wood-fired pizzas, served with a spicy chili oil, are called out by reviewers as the kitchen's strongest dishes.",
+      "resolutionSource": "https://www.theinfatuation.com/seattle/reviews/swel",
+      "resolvedDate": "2026-11-13",
+      "lat": 47.65047,
+      "lon": -122.35148
+    },
+    {
       "key": "swing sandwiches and|223",
       "name": "Swing Sandwiches And Pizza",
       "address": "223 W Galer St, A, Seattle, WA 98119",
@@ -1650,6 +1947,38 @@
       "resolvedDate": "2026-09-12",
       "lat": 47.63216,
       "lon": -122.36012
+    },
+    {
+      "key": "thats amore italian|1425",
+      "name": "That's Amore Italian Cafe",
+      "address": "1425 31st Ave S, Seattle, WA 98144",
+      "neighborhood": "Mount Baker",
+      "sources": [
+        "research"
+      ],
+      "status": "rejected",
+      "verdict": "not-pizza",
+      "note": "An Italian restaurant and cafe on Mount Baker Ridge known for pasta and classic Italian fare; its menu includes a dedicated pizza section with six wood-style pies such as Margherita, Pepperoni, Roma, and Vegetali.",
+      "resolutionSource": "https://thatsamoreseattle.com/thats-amore-italian-cafe-main-menu/",
+      "resolvedDate": "2026-11-13",
+      "lat": 47.58954,
+      "lon": -122.29267
+    },
+    {
+      "key": "trailbend taproom|1118",
+      "name": "Trailbend Taproom",
+      "address": "1118 NW 50th St, Seattle, WA 98107",
+      "neighborhood": "Ballard",
+      "sources": [
+        "research"
+      ],
+      "status": "rejected",
+      "verdict": "not-pizza",
+      "note": "A Ballard craft-beer taproom with dozens of rotating taps whose kitchen runs a Wood Stone oven for wood-fired pizzas and flatbreads alongside sandwiches and salads.",
+      "resolutionSource": "https://www.architectmagazine.com/?p=217333",
+      "resolvedDate": "2026-11-13",
+      "lat": 47.66525,
+      "lon": -122.37162
     },
     {
       "key": "tutta bella neapolitan|4918",
@@ -1712,117 +2041,6 @@
       "matchedId": "veraci-pizza"
     },
     {
-      "key": "zeeks white center|9809",
-      "name": "Zeeks Pizza White Center",
-      "address": "9809 16th Ave Sw, Seattle, WA 98106",
-      "sources": [
-        "kc-health"
-      ],
-      "lastInspection": "2026-01-08",
-      "status": "rejected",
-      "verdict": "duplicate",
-      "note": "White Center location of the on-file 'Zeeks Pizza' chain, per the chain's own location page.",
-      "resolutionSource": "https://zeekspizza.com/location/white-center/",
-      "resolvedDate": "2026-09-12",
-      "matchedId": "zeeks-pizza"
-    },
-    {
-      "key": "stoneburner|5214",
-      "name": "Stoneburner",
-      "address": "5214 Ballard Ave NW, Seattle, WA 98107",
-      "neighborhood": "Ballard",
-      "sources": [
-        "research"
-      ],
-      "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "An Italian restaurant and bar on the ground floor of Hotel Ballard whose menu centers on housemade pasta and vegetable dishes, with a rotating seasonal wood-fired pizza (e.g. winter squash, basil, and imported white cheese) alongside it.",
-      "resolutionSource": "https://www.stoneburnerseattle.com/",
-      "resolvedDate": "2026-11-13",
-      "lat": 47.66611,
-      "lon": -122.38262
-    },
-    {
-      "key": "petoskeys|125",
-      "name": "Petoskey's",
-      "address": "125 N 36th St, Seattle, WA 98103",
-      "neighborhood": "Fremont",
-      "sources": [
-        "research"
-      ],
-      "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "A Fremont neighborhood sports bar with an Upper Midwest-leaning menu of hoagies, cheese curds, and beer that also serves a thin-crust \"Midwest Tavern Style\" pizza, available whole or by the slice.",
-      "resolutionSource": "https://petoskeysbar.com",
-      "resolvedDate": "2026-11-13",
-      "lat": 47.65247,
-      "lon": -122.3566
-    },
-    {
-      "key": "messina modern italian kitchen|23",
-      "name": "Messina Modern Italian Kitchen",
-      "address": "23 Mercer St, Seattle, WA 98109",
-      "neighborhood": "Queen Anne",
-      "sources": [
-        "research"
-      ],
-      "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "A modern Italian restaurant in Lower Queen Anne built around pasta and antipasti; its menu also includes a pizza topped with hot honey, pepperoni, and cheese.",
-      "resolutionSource": "https://theinfatuation.com/seattle/reviews/messina-modern-italian-kitchen",
-      "resolvedDate": "2026-11-13",
-      "lat": 47.62444,
-      "lon": -122.35563
-    },
-    {
-      "key": "cotto belltown|2318",
-      "name": "Cotto Belltown",
-      "address": "2318 2nd Ave, Seattle, WA 98121",
-      "neighborhood": "Belltown",
-      "sources": [
-        "research"
-      ],
-      "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "An Italian restaurant and bar serving house-made pasta alongside wood-fired pizzas such as the Margherita.",
-      "resolutionSource": "https://www.cottobelltown.com",
-      "resolvedDate": "2026-11-13",
-      "lat": 47.61457,
-      "lon": -122.34619
-    },
-    {
-      "key": "limoncello belltown|2326",
-      "name": "Limoncello Belltown",
-      "address": "2326 1st Ave, Seattle, WA 98121",
-      "neighborhood": "Belltown",
-      "sources": [
-        "research"
-      ],
-      "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "An Italian restaurant best known for house-made pasta and a limoncello cocktail that also serves pizza on its dinner menu.",
-      "resolutionSource": "https://limoncellobelltown.com",
-      "resolvedDate": "2026-11-13",
-      "lat": 47.614,
-      "lon": -122.34726
-    },
-    {
-      "key": "bombo italian kitchen|1600",
-      "name": "Bombo Italian Kitchen",
-      "address": "1600 9th Ave, Seattle, WA 98101",
-      "neighborhood": "Downtown",
-      "sources": [
-        "research"
-      ],
-      "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "An Ethan Stowell Italian restaurant at the Washington State Convention Center whose oven-baked pizzas anchor a menu that also covers pasta, antipasto, and happy hour.",
-      "resolutionSource": "https://onehousehospitality.com/restaurants/bombo-italian-kitchen-convention-center-seattle",
-      "resolvedDate": "2026-11-13",
-      "lat": 47.61363,
-      "lon": -122.332
-    },
-    {
       "key": "vons 1000spirits|1225",
       "name": "Von's 1000Spirits",
       "address": "1225 1st Ave, Seattle, WA 98101",
@@ -1837,150 +2055,6 @@
       "resolvedDate": "2026-11-13",
       "lat": 47.60664,
       "lon": -122.3383
-    },
-    {
-      "key": "king street bar oven|170",
-      "name": "King Street Bar & Oven",
-      "address": "170 S King St, Seattle, WA 98104",
-      "neighborhood": "Pioneer Square",
-      "sources": [
-        "research"
-      ],
-      "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "A sports bar near Lumen Field with a custom stone oven that turns out house-made pizza alongside calzones and sandwiches.",
-      "resolutionSource": "https://www.kingstreetbar.com",
-      "resolvedDate": "2026-11-13",
-      "lat": 47.59843,
-      "lon": -122.33205
-    },
-    {
-      "key": "bar cotto|1546",
-      "name": "Bar Cotto",
-      "address": "1546 15th Ave, Seattle, WA 98122",
-      "neighborhood": "Capitol Hill",
-      "sources": [
-        "research"
-      ],
-      "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "A Parma-style salumeria and cocktail bar from chef Ethan Stowell, built around charcuterie and bruschetta, that also serves 13-inch pizzas ($13-$16) alongside spaghetti and calzones.",
-      "resolutionSource": "https://seattleite.com/2013/02/20/the-radar-ethan-stowell-does-it-again",
-      "resolvedDate": "2026-11-13",
-      "lat": 47.61505,
-      "lon": -122.3126
-    },
-    {
-      "key": "cora plates|926",
-      "name": "Cora Pizza & Plates",
-      "address": "926 12th Ave, Seattle, WA 98122",
-      "neighborhood": "Capitol Hill",
-      "sources": [
-        "research"
-      ],
-      "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "An Italian restaurant from chef John Sundstrom with starters, pasta (rigatoni bolognese, spaghettini puttanesca), wood-roasted vegetables and dessert, whose 11-inch wood-fired pizzas include cheese, pepperoni, margherita, cacio e pepe, and mushroom pies.",
-      "resolutionSource": "https://seattleite.com/2023/05/01/restaurant-of-the-week-cora-pizza-plates",
-      "resolvedDate": "2026-11-13",
-      "lat": 47.61117,
-      "lon": -122.31647
-    },
-    {
-      "key": "single shot|611",
-      "name": "Single Shot",
-      "address": "611 Summit Ave E, Seattle, WA 98102",
-      "neighborhood": "Capitol Hill",
-      "sources": [
-        "research"
-      ],
-      "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "A Capitol Hill bar and restaurant with a stone oven that turns out a Pizza Margherita ($12) and a Tuscan Kale flatbread alongside bites, cocktails and entrees like striped bass and pork chop.",
-      "resolutionSource": "https://www.thestranger.com/food-and-drink/2014/10/14/20799258/single-shot-is-open-on-capitol-hill-and-it-looks-great",
-      "resolvedDate": "2026-11-13",
-      "lat": 47.62467,
-      "lon": -122.32548
-    },
-    {
-      "key": "lago|2305",
-      "name": "Cafe Lago",
-      "address": "2305 24th Ave E, Seattle, WA 98112",
-      "neighborhood": "Montlake",
-      "sources": [
-        "research"
-      ],
-      "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "A long-running Montlake Italian restaurant known for handmade pasta that also bakes thin-crust, apple-wood-fired pizzas (such as a goat cheese and caramelized onion pie and a classic marinara and mozzarella pie); it was an early Seattle adopter of wood-fired pizza.",
-      "resolutionSource": "https://www.cafelago.com",
-      "resolvedDate": "2026-11-13",
-      "lat": 47.6397,
-      "lon": -122.30235
-    },
-    {
-      "key": "willmotts ghost|2100",
-      "name": "Willmott's Ghost",
-      "address": "2100 6th Ave, Seattle, WA 98121",
-      "neighborhood": "South Lake Union",
-      "sources": [
-        "research"
-      ],
-      "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "An all-day Italian restaurant on the ground floor of Amazon's Spheres; Roman-style pizza al taglio dominates its lunch menu alongside starters, salads, and secondi like lemon ricotta lasagna.",
-      "resolutionSource": "https://theinfatuation.com/seattle/reviews/willmotts-ghost",
-      "resolvedDate": "2026-11-13",
-      "lat": 47.61539,
-      "lon": -122.33962
-    },
-    {
-      "key": "cinque terre|2001",
-      "name": "Cinque Terre Ristorante",
-      "address": "2001 Westlake Ave, Seattle, WA 98121",
-      "neighborhood": "South Lake Union",
-      "sources": [
-        "research"
-      ],
-      "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "An Italian ristorante in Amazon's Doppler building; its stone-oven Neapolitan pizzas (margherita, calabrese, bianca) are served alongside pastas and entrees.",
-      "resolutionSource": "https://www.theinfatuation.com/seattle/reviews/cinque-terre",
-      "resolvedDate": "2026-11-13",
-      "lat": 47.61508,
-      "lon": -122.33808
-    },
-    {
-      "key": "big time brewery alehouse|4133",
-      "name": "Big Time Brewery & Alehouse",
-      "address": "4133 University Way NE, Seattle, WA 98105",
-      "neighborhood": "University District",
-      "sources": [
-        "research"
-      ],
-      "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "Seattle's original brewpub, pouring its own beer since 1988; its kitchen menu includes 8-inch and 16-inch pizzas (cheese, pepperoni, Hawaiian, BBQ chicken, and more) alongside sandwiches and burgers.",
-      "resolutionSource": "https://bigtimebrewery.com/menu-2",
-      "resolvedDate": "2026-11-13",
-      "lat": 47.65786,
-      "lon": -122.31357
-    },
-    {
-      "key": "fiddlers inn pub|9219",
-      "name": "Fiddler's Inn Pub & Pizza",
-      "address": "9219 35th Ave NE, Seattle, WA 98115",
-      "neighborhood": "Wedgwood",
-      "sources": [
-        "research"
-      ],
-      "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "A neighborhood pub with a patio and live music; serves 10-inch and 16-inch pub pizzas alongside sandwiches and salads.",
-      "resolutionSource": "https://theinfatuation.com/seattle/reviews/fiddlers-inn",
-      "resolvedDate": "2026-11-13",
-      "lat": 47.69639,
-      "lon": -122.29094
     },
     {
       "key": "watershed pub kitchen|10104",
@@ -1999,84 +2073,35 @@
       "lon": -122.32553
     },
     {
-      "key": "thats amore italian|1425",
-      "name": "That's Amore Italian Cafe",
-      "address": "1425 31st Ave S, Seattle, WA 98144",
-      "neighborhood": "Mount Baker",
+      "key": "willmotts ghost|2100",
+      "name": "Willmott's Ghost",
+      "address": "2100 6th Ave, Seattle, WA 98121",
+      "neighborhood": "South Lake Union",
       "sources": [
         "research"
       ],
       "status": "rejected",
       "verdict": "not-pizza",
-      "note": "An Italian restaurant and cafe on Mount Baker Ridge known for pasta and classic Italian fare; its menu includes a dedicated pizza section with six wood-style pies such as Margherita, Pepperoni, Roma, and Vegetali.",
-      "resolutionSource": "https://thatsamoreseattle.com/thats-amore-italian-cafe-main-menu/",
+      "note": "An all-day Italian restaurant on the ground floor of Amazon's Spheres; Roman-style pizza al taglio dominates its lunch menu alongside starters, salads, and secondi like lemon ricotta lasagna.",
+      "resolutionSource": "https://theinfatuation.com/seattle/reviews/willmotts-ghost",
       "resolvedDate": "2026-11-13",
-      "lat": 47.58954,
-      "lon": -122.29267
+      "lat": 47.61539,
+      "lon": -122.33962
     },
     {
-      "key": "hatback bar grille|1201",
-      "name": "Hatback Bar & Grille",
-      "address": "1201 1st Ave S, Seattle, WA 98134",
-      "neighborhood": "SoDo",
+      "key": "zeeks white center|9809",
+      "name": "Zeeks Pizza White Center",
+      "address": "9809 16th Ave Sw, Seattle, WA 98106",
       "sources": [
-        "research"
+        "kc-health"
       ],
+      "lastInspection": "2026-01-08",
       "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "A sports bar and grille near the SoDo stadiums serving burgers, wings, and Pacific Northwest seafood; pizza is one of its game-day menu items alongside those dishes.",
-      "resolutionSource": "https://hatback.getbento.com/hatback-bar-and-grille",
-      "resolvedDate": "2026-11-13",
-      "lat": 47.59201,
-      "lon": -122.33477
-    },
-    {
-      "key": "la rustica|4100",
-      "name": "La Rustica",
-      "address": "4100 Beach Dr SW, Seattle, WA 98116",
-      "neighborhood": "Alki",
-      "sources": [
-        "research"
-      ],
-      "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "A long-running Italian restaurant on Beach Drive near Alki Point, open since 1996, whose menu of old-country recipes includes antipasti and handmade pasta alongside wood-fired pizzas such as an arugula pizza with prosciutto and olives.",
-      "resolutionSource": "https://www.onlyinyourstate.com/food/washington/dine-at-la-rustica-wa",
-      "resolvedDate": "2026-11-13",
-      "lat": 47.56741,
-      "lon": -122.40932
-    },
-    {
-      "key": "swel|3417",
-      "name": "Swel",
-      "address": "3417 Evanston Ave N, Seattle, WA 98103",
-      "neighborhood": "Fremont",
-      "sources": [
-        "research"
-      ],
-      "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "A slightly upscale Fremont trattoria serving pastas, small plates and steaks, where the wood-fired pizzas, served with a spicy chili oil, are called out by reviewers as the kitchen's strongest dishes.",
-      "resolutionSource": "https://www.theinfatuation.com/seattle/reviews/swel",
-      "resolvedDate": "2026-11-13",
-      "lat": 47.65047,
-      "lon": -122.35148
-    },
-    {
-      "key": "trailbend taproom|1118",
-      "name": "Trailbend Taproom",
-      "address": "1118 NW 50th St, Seattle, WA 98107",
-      "neighborhood": "Ballard",
-      "sources": [
-        "research"
-      ],
-      "status": "rejected",
-      "verdict": "not-pizza",
-      "note": "A Ballard craft-beer taproom with dozens of rotating taps whose kitchen runs a Wood Stone oven for wood-fired pizzas and flatbreads alongside sandwiches and salads.",
-      "resolutionSource": "https://www.architectmagazine.com/?p=217333",
-      "resolvedDate": "2026-11-13",
-      "lat": 47.66525,
-      "lon": -122.37162
+      "verdict": "duplicate",
+      "note": "White Center location of the on-file 'Zeeks Pizza' chain, per the chain's own location page.",
+      "resolutionSource": "https://zeekspizza.com/location/white-center/",
+      "resolvedDate": "2026-09-12",
+      "matchedId": "zeeks-pizza"
     }
   ]
 }
