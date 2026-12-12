@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:45:42.188Z",
+  "updated": "2026-12-12T06:12:57.268Z",
   "sources": 3,
   "items": [
     {
@@ -78,6 +78,16 @@
       "published": "2026-11-20T16:15:00.000Z",
       "kind": "ranking",
       "mentions": []
+    },
+    {
+      "title": "Pizza Ritual is a takeout window serving tasty Neapolitan pies - Review - Seattle",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WMkRja3BWd24zZHg2b2tPX1FQaUF5dUlyT0N6M1ByUE4wZG9iUDYtRm52MTEyZlZscUN0ZFVxWF9SNml4MU42WU9IYm1Mbzd1aGhjMGVDeTFNNDc2UThEV3BOdElvZVVMSHlF?oc=5",
+      "source": "The Infatuation",
+      "published": "2026-11-17T08:00:00.000Z",
+      "kind": "mention",
+      "mentions": [
+        "pizza-ritual"
+      ]
     },
     {
       "title": "West Seattle Pizzeria Mioposto Admiral hit by break-In, reopens after cleanup with call for community support",

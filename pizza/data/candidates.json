@@ -318,7 +318,9 @@
         "kc-health"
       ],
       "lastInspection": "2026-12-09",
-      "status": "pending"
+      "status": "pending",
+      "lat": 47.55178,
+      "lon": -122.36272
     },
     {
       "key": "seattle super slices|1727",
