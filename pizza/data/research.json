@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-12T00:00:00Z",
-  "rejected": [
-    "servesPizza[0]: \"Watershed Pub & Kitchen\" is already known: the candidates queue holds it as \"Watershed Pub & Kitchen\""
+  "updated": "2026-12-13T00:00:00Z",
+  "candidateReview": [
+    {
+      "name": "La Vita E 'Bella Pizzeria",
+      "verdict": "not-pizza",
+      "note": "Full-service Sicilian-Italian restaurant at 2411 2nd Ave (Belltown). Menu centers on seafood (cioppino-style seafood stew, gamberoni) and pasta (paglia e fieno); pizza (Margherita, Napoletana) is a small part of the menu, not the core of the business. Still operating under this name at this address.",
+      "source": "https://www.seattlemet.com/restaurants/la-vita-e-bellla-cafe-and-pizzeria"
+    },
+    {
+      "name": "Oskar's Pizza - Kc1118",
+      "verdict": "duplicate",
+      "duplicateOf": "oskars-pizza",
+      "note": "Permit address 5600 Delridge Way SW, Seattle, WA 98106 matches the prep/commissary kitchen that Oskar's Pizza food truck owner Oskar Guerrero has used on Delridge Way SW; this is the commissary registration for the already-listed Oskar's Pizza food truck, not a separate business.",
+      "source": "https://www.westsideseattle.com/node/53194"
+    },
+    {
+      "name": "Seattle Super Slices",
+      "verdict": "unverifiable",
+      "note": "No business trades under this exact name beyond a business-directory listing (Seattle Super Slices LLC, 1727 1st Ave S). No Facebook page, menu, or press coverage found. The permit address is now home to Slice Box Pizza, but no source ties the two names together as the same entity.",
+      "source": "https://naicslist.com/company-profile/seattle-super-slices-llc-seattle-wa-98134"
+    }
   ]
 }

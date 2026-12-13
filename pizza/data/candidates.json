@@ -300,7 +300,7 @@
         "kc-health"
       ],
       "lastInspection": "2026-11-10",
-      "status": "pending",
+      "status": "rejected",
       "lat": 47.61492,
       "lon": -122.34752,
       "previousVerdict": {
@@ -308,7 +308,11 @@
         "note": "Full-service Sicilian-Italian restaurant built around pasta and seafood; thin pizza is one menu item among many, not the core of the business.",
         "resolvedDate": "2026-08-31",
         "source": "https://www.lavitaebellarestaurant.com/"
-      }
+      },
+      "verdict": "not-pizza",
+      "note": "Full-service Sicilian-Italian restaurant at 2411 2nd Ave (Belltown). Menu centers on seafood (cioppino-style seafood stew, gamberoni) and pasta (paglia e fieno); pizza (Margherita, Napoletana) is a small part of the menu, not the core of the business. Still operating under this name at this address.",
+      "resolutionSource": "https://www.seattlemet.com/restaurants/la-vita-e-bellla-cafe-and-pizzeria",
+      "resolvedDate": "2026-12-13"
     },
     {
       "key": "oskars kc1118|5600",
@@ -318,9 +322,14 @@
         "kc-health"
       ],
       "lastInspection": "2026-12-09",
-      "status": "pending",
+      "status": "rejected",
       "lat": 47.55178,
-      "lon": -122.36272
+      "lon": -122.36272,
+      "verdict": "duplicate",
+      "note": "Permit address 5600 Delridge Way SW, Seattle, WA 98106 matches the prep/commissary kitchen that Oskar's Pizza food truck owner Oskar Guerrero has used on Delridge Way SW; this is the commissary registration for the already-listed Oskar's Pizza food truck, not a separate business.",
+      "matchedId": "oskars-pizza",
+      "resolutionSource": "https://www.westsideseattle.com/node/53194",
+      "resolvedDate": "2026-12-13"
     },
     {
       "key": "seattle super slices|1727",
@@ -330,7 +339,7 @@
         "kc-health"
       ],
       "lastInspection": "2026-09-15",
-      "status": "pending",
+      "status": "rejected",
       "lat": 47.5874,
       "lon": -122.33446,
       "previousVerdict": {
@@ -338,7 +347,11 @@
         "note": "No business currently trades under this exact name beyond an inaccessible Facebook page. The permit address (1727 1st Ave S) is now home to a pizza-by-the-slice shop called Slice Box Pizza, but no source ties the two names together as the same entity.",
         "resolvedDate": "2026-09-12",
         "source": "https://www.sliceboxpizza.com/"
-      }
+      },
+      "verdict": "unverifiable",
+      "note": "No business trades under this exact name beyond a business-directory listing (Seattle Super Slices LLC, 1727 1st Ave S). No Facebook page, menu, or press coverage found. The permit address is now home to Slice Box Pizza, but no source ties the two names together as the same entity.",
+      "resolutionSource": "https://naicslist.com/company-profile/seattle-super-slices-llc-seattle-wa-98134",
+      "resolvedDate": "2026-12-13"
     },
     {
       "key": "a mart|9452",
