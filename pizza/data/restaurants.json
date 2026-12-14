@@ -334,7 +334,7 @@
       "statusSource": null,
       "statusDate": null,
       "statusDetected": null,
-      "statusChecked": "2026-09-01",
+      "statusChecked": "2026-12-14",
       "locations": [
         {
           "neighborhood": "Bellevue",
@@ -4320,11 +4320,11 @@
       "instagram": "https://www.instagram.com/sacroboscopizza/",
       "status": "closed",
       "statusPrev": "open",
-      "statusNote": "Seattle Met reported in its May 15, 2026 Friday Feed column that Sacro Bosco Pizza had announced its final week of service, while sibling bakery Temple Pastries continues operating.",
+      "statusNote": "Seattle Met reported Sacro Bosco's pizza service ended its final week in mid-May 2026, with a new concept called Stacked taking its place while sister bakery Temple Pastries continues.",
       "statusSource": "https://www.seattlemet.com/eat-and-drink/2026/05/sacro-bosco-stacked-bush-garden-news",
-      "statusDate": null,
+      "statusDate": "2026-05-15",
       "statusDetected": "2026-11-27",
-      "statusChecked": "2026-11-27",
+      "statusChecked": "2026-12-14",
       "locations": [
         {
           "neighborhood": "Central District",
@@ -5424,7 +5424,7 @@
       "statusSource": "https://www.italiopizzapastawa.com/",
       "statusDate": null,
       "statusDetected": "2026-08-31",
-      "statusChecked": "2026-08-31",
+      "statusChecked": "2026-12-14",
       "locations": [
         {
           "neighborhood": "Greenwood",
@@ -5479,7 +5479,7 @@
       "statusSource": "https://order.toasttab.com/online/jackson-street-pizza-lounge-2901-s-jackson-st",
       "statusDate": null,
       "statusDetected": "2026-08-31",
-      "statusChecked": "2026-08-31",
+      "statusChecked": "2026-12-14",
       "locations": [
         {
           "neighborhood": "Central District",
@@ -5554,7 +5554,7 @@
       "statusSource": "https://www.madpizza.com/location",
       "statusDate": null,
       "statusDetected": "2026-08-31",
-      "statusChecked": "2026-08-31",
+      "statusChecked": "2026-12-14",
       "locations": [
         {
           "neighborhood": "First Hill",
@@ -5704,7 +5704,7 @@
       "statusSource": "https://intentionalist.com/b/un-po-tipsy/",
       "statusDate": null,
       "statusDetected": "2026-09-04",
-      "statusChecked": "2026-09-04",
+      "statusChecked": "2026-12-14",
       "locations": [
         {
           "neighborhood": "Pioneer Square",

@@ -1,24 +1,42 @@
 {
-  "updated": "2026-12-13T00:00:00Z",
-  "candidateReview": [
+  "updated": "2026-12-14T00:00:00Z",
+  "status": [
     {
-      "name": "La Vita E 'Bella Pizzeria",
-      "verdict": "not-pizza",
-      "note": "Full-service Sicilian-Italian restaurant at 2411 2nd Ave (Belltown). Menu centers on seafood (cioppino-style seafood stew, gamberoni) and pasta (paglia e fieno); pizza (Margherita, Napoletana) is a small part of the menu, not the core of the business. Still operating under this name at this address.",
-      "source": "https://www.seattlemet.com/restaurants/la-vita-e-bellla-cafe-and-pizzeria"
+      "id": "sacro-bosco-pizza-wine",
+      "status": "closed",
+      "note": "Seattle Met reported Sacro Bosco's pizza service ended its final week in mid-May 2026, with a new concept called Stacked taking its place while sister bakery Temple Pastries continues.",
+      "source": "https://www.seattlemet.com/eat-and-drink/2026/05/sacro-bosco-stacked-bush-garden-news",
+      "date": "2026-05-15"
     },
     {
-      "name": "Oskar's Pizza - Kc1118",
-      "verdict": "duplicate",
-      "duplicateOf": "oskars-pizza",
-      "note": "Permit address 5600 Delridge Way SW, Seattle, WA 98106 matches the prep/commissary kitchen that Oskar's Pizza food truck owner Oskar Guerrero has used on Delridge Way SW; this is the commissary registration for the already-listed Oskar's Pizza food truck, not a separate business.",
-      "source": "https://www.westsideseattle.com/node/53194"
+      "id": "italio-pizza-pasta",
+      "status": "open",
+      "note": "The restaurant's own site lists current hours and shows a live \"shop is open now\" status with no closure notice.",
+      "source": "https://www.italiopizzapastawa.com/"
     },
     {
-      "name": "Seattle Super Slices",
-      "verdict": "unverifiable",
-      "note": "No business trades under this exact name beyond a business-directory listing (Seattle Super Slices LLC, 1727 1st Ave S). No Facebook page, menu, or press coverage found. The permit address is now home to Slice Box Pizza, but no source ties the two names together as the same entity.",
-      "source": "https://naicslist.com/company-profile/seattle-super-slices-llc-seattle-wa-98134"
+      "id": "jackson-street-pizza-lounge",
+      "status": "open",
+      "note": "The restaurant's own site lists current regular hours, active online ordering links, and no closure notice.",
+      "source": "https://jacksonstreetpizzalounge.com/"
+    },
+    {
+      "id": "mad-pizza",
+      "status": "open",
+      "note": "The restaurant's own site lists its address and current hours with no closure notice.",
+      "source": "https://www.madpizza.com/"
+    },
+    {
+      "id": "moto-pizza",
+      "status": "open",
+      "note": "The chain's own site lists multiple active Washington locations, advertises online ordering, and announces a newly opened Pioneer Square location as up and running.",
+      "source": "https://motopizza.com/"
+    },
+    {
+      "id": "un-po-tipsy",
+      "status": "open",
+      "note": "The restaurant's own site lists current hours and a \"now open\" status with no closure notice.",
+      "source": "https://unpotipsy.com"
     }
   ]
 }
