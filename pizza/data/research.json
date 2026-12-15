@@ -1,42 +1,5 @@
 {
-  "updated": "2026-12-14T00:00:00Z",
-  "status": [
-    {
-      "id": "sacro-bosco-pizza-wine",
-      "status": "closed",
-      "note": "Seattle Met reported Sacro Bosco's pizza service ended its final week in mid-May 2026, with a new concept called Stacked taking its place while sister bakery Temple Pastries continues.",
-      "source": "https://www.seattlemet.com/eat-and-drink/2026/05/sacro-bosco-stacked-bush-garden-news",
-      "date": "2026-05-15"
-    },
-    {
-      "id": "italio-pizza-pasta",
-      "status": "open",
-      "note": "The restaurant's own site lists current hours and shows a live \"shop is open now\" status with no closure notice.",
-      "source": "https://www.italiopizzapastawa.com/"
-    },
-    {
-      "id": "jackson-street-pizza-lounge",
-      "status": "open",
-      "note": "The restaurant's own site lists current regular hours, active online ordering links, and no closure notice.",
-      "source": "https://jacksonstreetpizzalounge.com/"
-    },
-    {
-      "id": "mad-pizza",
-      "status": "open",
-      "note": "The restaurant's own site lists its address and current hours with no closure notice.",
-      "source": "https://www.madpizza.com/"
-    },
-    {
-      "id": "moto-pizza",
-      "status": "open",
-      "note": "The chain's own site lists multiple active Washington locations, advertises online ordering, and announces a newly opened Pioneer Square location as up and running.",
-      "source": "https://motopizza.com/"
-    },
-    {
-      "id": "un-po-tipsy",
-      "status": "open",
-      "note": "The restaurant's own site lists current hours and a \"now open\" status with no closure notice.",
-      "source": "https://unpotipsy.com"
-    }
-  ]
+  "updated": "2026-12-15T00:00:00.000Z",
+  "news": [],
+  "mentions": []
 }
