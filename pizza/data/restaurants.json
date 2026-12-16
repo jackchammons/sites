@@ -8718,6 +8718,55 @@
       "factsNote": "Searched for Slices USA (Seattle, Olive Way) menu and reviews for priceIndex and signature pie. The Seattle Refined/KOMO feature covering its opening confirms opened Feb 2022 and Sicilian square style, but states no whole-pie or slice prices and names no single signature pizza (lists pepperoni, Sicilian cheese, sausage & broccolini, veggie as general menu items, plus meatballs). No official site or delivery-app menu with current prices was found within search budget.",
       "socialAttempted": null,
       "socialNote": null
+    },
+    {
+      "id": "delfinos-chicago-style-pizza",
+      "name": "Delfino's Chicago Style Pizza",
+      "neighborhood": "University Village",
+      "neighborhoodIsPlaceholder": null,
+      "blurb": "Long-running independent Chicago-style deep-dish pizzeria in University Village, baking in a 1947 Faulds oven, operating under this name for nearly 25 years.",
+      "style": "Chicago deep-dish",
+      "styleSource": null,
+      "styleGroup": null,
+      "styleGroupSource": null,
+      "signature": null,
+      "signatureSource": null,
+      "opened": null,
+      "openedSource": null,
+      "priceIndex": null,
+      "priceSource": null,
+      "attributes": {},
+      "url": null,
+      "instagram": null,
+      "status": "open",
+      "statusPrev": null,
+      "statusNote": null,
+      "statusSource": "https://uvillage.com/directory/delfinos-chicago-style-pizza/",
+      "statusDate": null,
+      "statusDetected": "2026-12-16",
+      "statusChecked": "2026-12-16",
+      "locations": [
+        {
+          "neighborhood": "University Village",
+          "address": "2623 NE University Village St, Seattle, WA 98105"
+        }
+      ],
+      "locationsVerified": null,
+      "locationsSource": null,
+      "locationsAttempted": null,
+      "locationsNote": null,
+      "factors": {},
+      "lastVerified": null,
+      "ratingAttempted": null,
+      "ratingNote": null,
+      "mentions": [],
+      "coverageAttempted": null,
+      "coverageNote": null,
+      "factsAttempted": null,
+      "factsSought": [],
+      "factsNote": null,
+      "socialAttempted": null,
+      "socialNote": null
     }
   ]
 }
