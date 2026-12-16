@@ -8748,7 +8748,9 @@
       "locations": [
         {
           "neighborhood": "University Village",
-          "address": "2623 NE University Village St, Seattle, WA 98105"
+          "address": "2623 NE University Village St, Seattle, WA 98105",
+          "lat": 47.66267,
+          "lon": -122.29911
         }
       ],
       "locationsVerified": null,

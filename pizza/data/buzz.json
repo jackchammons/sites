@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:12:57.268Z",
+  "updated": "2026-12-16T21:32:23.719Z",
   "sources": 3,
   "items": [
     {
@@ -150,6 +150,14 @@
         "independent-pizzeria"
       ],
       "via": "research"
+    },
+    {
+      "title": "Best Pizza Joint: Pagliacci",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWbGtUSWRUVjRDYldUVXlOdEpreEdZaF9ZbHdSc1I2YlI5RjY5Z2duMjk0MFdMc0Fsd3ZobzJXQWtkTU9mUDFoWWU4clIwejdRZS1OZUNvNTh2cVUwbHlCcDdnZ20wYVFHZmpaN3l6ZnQtUDd5VlZfZjV3?oc=5",
+      "source": "Seattle magazine",
+      "published": "2026-11-05T08:00:00.000Z",
+      "kind": "ranking",
+      "mentions": []
     },
     {
       "title": "The Great Seattle Pizza Smackdown",
