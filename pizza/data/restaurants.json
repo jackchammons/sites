@@ -6248,7 +6248,9 @@
         },
         {
           "neighborhood": "Northeast",
-          "address": "3338 NE 65th St, Seattle, WA 98115"
+          "address": "3338 NE 65th St, Seattle, WA 98115",
+          "lat": 47.67593,
+          "lon": -122.29183
         }
       ],
       "locationsVerified": "2026-12-16",
