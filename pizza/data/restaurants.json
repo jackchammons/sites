@@ -984,25 +984,25 @@
       "statusChecked": "2026-10-06",
       "locations": [
         {
-          "neighborhood": "Ballard",
+          "neighborhood": "Ballard - 85th Street",
           "address": "851 NW 85th Street, Seattle, WA 98117",
           "lat": 47.69048,
           "lon": -122.36749
         },
         {
-          "neighborhood": "Ballard",
+          "neighborhood": "Ballard Locks - Silsul",
           "address": "3058 NW 54th Street, Seattle, WA 98107",
           "lat": 47.66775,
           "lon": -122.39698
         },
         {
-          "neighborhood": "Capitol Hill",
+          "neighborhood": "Capitol Hill - Miller Street",
           "address": "2400 10th Avenue E, Seattle, WA 98102",
           "lat": 47.64147,
           "lon": -122.31985
         },
         {
-          "neighborhood": "Capitol Hill",
+          "neighborhood": "Capitol Hill - Pike Street",
           "address": "415 E Pike Street, Seattle, WA 98122",
           "lat": 47.61393,
           "lon": -122.32605
@@ -1020,19 +1020,19 @@
           "lon": -122.36998
         },
         {
-          "neighborhood": "Fremont",
+          "neighborhood": "Fremont - Stone Way",
           "address": "4003 Stone Way N, Seattle, WA 98103",
           "lat": 47.65551,
           "lon": -122.34276
         },
         {
-          "neighborhood": "Lake City",
+          "neighborhood": "Lake City Way",
           "address": "8024 15th Avenue NE, Seattle, WA 98115",
           "lat": 47.68738,
           "lon": -122.31194
         },
         {
-          "neighborhood": "Madison Valley",
+          "neighborhood": "Madison",
           "address": "3015 E Madison Street, Seattle, WA 98112",
           "lat": 47.62552,
           "lon": -122.29275
@@ -1044,13 +1044,13 @@
           "lon": -122.37848
         },
         {
-          "neighborhood": "North Seattle",
+          "neighborhood": "North Seattle - 145th Street",
           "address": "315 N 145th Street, Seattle, WA 98133",
           "lat": 47.7339,
           "lon": -122.35474
         },
         {
-          "neighborhood": "Queen Anne",
+          "neighborhood": "Queen Anne - Valley Street",
           "address": "719 Aurora Avenue N, Seattle, WA 98109",
           "lat": 47.62607,
           "lon": -122.34395
@@ -1062,7 +1062,7 @@
           "lon": -122.26482
         },
         {
-          "neighborhood": "Shoreline",
+          "neighborhood": "Shoreline - Ballinger",
           "address": "20059 Ballinger Way NE, Shoreline, WA 98155",
           "lat": 47.77528,
           "lon": -122.31128
@@ -1074,17 +1074,17 @@
           "lon": -122.38696
         },
         {
-          "neighborhood": "Bellevue",
+          "neighborhood": "Bellevue - Crossroads",
           "address": "15238 NE Bel-Red Road, Bellevue, WA 98007"
         },
         {
-          "neighborhood": "Bellevue",
+          "neighborhood": "Bellevue - Eastgate",
           "address": "15210 SE 37th Street, Bellevue, WA 98006",
           "lat": 47.57768,
           "lon": -122.13761
         },
         {
-          "neighborhood": "Bellevue",
+          "neighborhood": "Bellevue - Main Street",
           "address": "10600 Main St, Bellevue, WA 98004",
           "lat": 47.61034,
           "lon": -122.19841
@@ -1096,13 +1096,13 @@
           "lon": -122.25336
         },
         {
-          "neighborhood": "Kirkland",
+          "neighborhood": "Kirkland - Bridle Trails",
           "address": "13005 NE 70th Place, Kirkland, WA 98033",
           "lat": 47.667,
           "lon": -122.16641
         },
         {
-          "neighborhood": "Kirkland",
+          "neighborhood": "Kirkland - Juanita",
           "address": "11640 98th Avenue NE, Kirkland, WA 98034",
           "lat": 47.7054,
           "lon": -122.21001
@@ -1126,10 +1126,10 @@
           "lon": -122.03405
         }
       ],
-      "locationsVerified": "2026-11-12",
-      "locationsSource": "https://www.pagliacci.com/locations/",
-      "locationsAttempted": "2026-11-12",
-      "locationsNote": "The lead, 721 Aurora Ave N, Seattle, WA 98109, does not exactly match any address on the official locations page (https://www.pagliacci.com/locations/), which lists the nearest branch, Queen Anne - Valley Street, at 719 Aurora Avenue N, Seattle, WA 98109. The two-digit discrepancy could not be confirmed as the same address, so the lead itself is not added as a separate site (the existing Queen Anne branch at 719 Aurora Avenue N is reported in locations).",
+      "locationsVerified": "2026-12-16",
+      "locationsSource": "https://www.pagliacci.com/locations",
+      "locationsAttempted": "2026-12-16",
+      "locationsNote": "Checked pagliacci.com/locations for the lead 721 Aurora Ave N, Seattle, WA 98109; not listed. The only Aurora Ave N location is 719 Aurora Avenue N (Queen Anne), one street number off, so the lead could not be confirmed as a distinct location.",
       "factors": {
         "craft": {
           "value": 6.5,
@@ -1402,16 +1402,16 @@
       "statusChecked": "2026-10-21",
       "locations": [
         {
-          "neighborhood": "Capitol Hill",
-          "address": "1009 E Pike St, Seattle, WA 98122",
-          "lat": 47.61398,
-          "lon": -122.31893
-        },
-        {
           "neighborhood": "Queen Anne",
           "address": "815 5th Ave N, Seattle, WA 98109",
           "lat": 47.62681,
           "lon": -122.34772
+        },
+        {
+          "neighborhood": "Capitol Hill",
+          "address": "1009 E Pike St, Seattle, WA 98122",
+          "lat": 47.61398,
+          "lon": -122.31893
         },
         {
           "neighborhood": "Fremont",
@@ -1426,10 +1426,10 @@
           "lon": -122.3554
         }
       ],
-      "locationsVerified": "2026-11-12",
+      "locationsVerified": "2026-12-16",
       "locationsSource": "https://bigmariosnewyorkpizza.com/",
-      "locationsAttempted": "2026-11-12",
-      "locationsNote": "The lead, 1011 E Pike St, Seattle, WA 98122, does not exactly match the Capitol Hill location listed on the official site (https://bigmariosnewyorkpizza.com/ and https://bigmariosnewyorkpizza.com/pizza-in-capitol-hill), which both give the address as 1009 E Pike St. The lead itself is not added as a separate site (the existing Capitol Hill branch at 1009 E Pike St is reported in locations).",
+      "locationsAttempted": "2026-12-16",
+      "locationsNote": "Checked bigmariosnewyorkpizza.com for the lead 1011 E Pike St, Seattle, WA 98122; the site lists its Capitol Hill location at 1009 E Pike St, not 1011, so the lead could not be confirmed as the same address.",
       "factors": {
         "craft": {
           "value": 5.5,
@@ -5979,8 +5979,8 @@
       ],
       "locationsVerified": null,
       "locationsSource": null,
-      "locationsAttempted": "2026-11-12",
-      "locationsNote": "No official website found by search; Oskar's Pizza appears to be a food truck that posts locations via Facebook/Instagram. The worklist's Instagram URL (https://www.instagram.com/oskarspizzas4/) returned HTTP 429 on two fetch attempts, and a search for the handle found no matching profile. Could not verify any address from an official source.",
+      "locationsAttempted": "2026-12-16",
+      "locationsNote": "Searched for an official Oskar's Pizza website; found none. It operates as a food truck with no fixed site, moving per Facebook/Instagram updates. Fetching the listed Instagram profile (instagram.com/oskarspizzas4) returned only Instagram's login wall, so the lead (5600 Delridge Way SW, Seattle, WA 98106) could not be confirmed. A 2018 news profile placed the truck at 28th SW & SW Roxbury St; other listings describe it as closed or relocated.",
       "factors": {
         "craft": {
           "value": 6.5,
@@ -6245,10 +6245,14 @@
           "address": "7217 Greenwood Ave N, Seattle, WA 98103",
           "lat": 47.68128,
           "lon": -122.35549
+        },
+        {
+          "neighborhood": "Northeast",
+          "address": "3338 NE 65th St, Seattle, WA 98115"
         }
       ],
-      "locationsVerified": "2026-11-12",
-      "locationsSource": "https://www.ridgepizza.com/welcome-1",
+      "locationsVerified": "2026-12-16",
+      "locationsSource": "https://www.ridgepizza.com/",
       "locationsAttempted": "2026-11-12",
       "locationsNote": "Lead 3338 Ne 65th St, Seattle, WA 98115 matches the sibling site ridgepizzanortheast.com, but that page labels the location 'COMING SOON!' rather than open, so it is not yet a confirmed operating branch.",
       "factors": {
@@ -6599,8 +6603,8 @@
       ],
       "locationsVerified": null,
       "locationsSource": null,
-      "locationsAttempted": "2026-11-12",
-      "locationsNote": "Its site, https://lakecitysopranos.com/, returned HTTP 403 Forbidden on fetch and a wayback-machine fallback is unavailable in this environment, so the official page could not be read. A search turned up third-party listings placing Lake City at 11754 15th Ave NE 98125 and describing the lead address, 7729 24th Ave NW 98117, as a separate Soprano's location in Loyal Heights, but neither is confirmed against the pizzeria's own site, so no address is reported for this entry.",
+      "locationsAttempted": "2026-12-16",
+      "locationsNote": "lakecitysopranos.com and lakecitysopranos.com/contact both returned HTTP 403 on fetch, so no address could be read from the official site. Search results suggest the lead address, 7729 24th Ave NW, Seattle, WA 98117, actually belongs to a separate Soprano's Pizza & Pasta in Loyal Heights/Ballard, not the Lake City branch, but this could not be confirmed on an official page.",
       "factors": {},
       "lastVerified": null,
       "ratingAttempted": "2026-11-12",

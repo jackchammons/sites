@@ -1,5 +1,182 @@
 {
-  "updated": "2026-12-15T00:00:00.000Z",
-  "news": [],
-  "mentions": []
+  "updated": "2026-12-16T18:00:00Z",
+  "locations": [
+    {
+      "id": "ridge-pizza",
+      "homepage": "https://www.ridgepizza.com/",
+      "source": "https://www.ridgepizza.com/",
+      "sites": [
+        {
+          "neighborhood": "Phinney Ridge",
+          "address": "7217 Greenwood Ave N, Seattle, WA 98103"
+        },
+        {
+          "neighborhood": "Northeast",
+          "address": "3338 NE 65th St, Seattle, WA 98115"
+        }
+      ]
+    },
+    {
+      "id": "pagliacci",
+      "homepage": "https://www.pagliacci.com",
+      "source": "https://www.pagliacci.com/locations",
+      "sites": [
+        {
+          "neighborhood": "Ballard - 85th Street",
+          "address": "851 NW 85th Street, Seattle, WA 98117"
+        },
+        {
+          "neighborhood": "Ballard Locks - Silsul",
+          "address": "3058 NW 54th Street, Seattle, WA 98107"
+        },
+        {
+          "neighborhood": "Capitol Hill - Miller Street",
+          "address": "2400 10th Avenue E, Seattle, WA 98102"
+        },
+        {
+          "neighborhood": "Capitol Hill - Pike Street",
+          "address": "415 E Pike Street, Seattle, WA 98122"
+        },
+        {
+          "neighborhood": "Columbia City",
+          "address": "4901 Rainier Avenue S, Seattle, WA 98118"
+        },
+        {
+          "neighborhood": "Edmonds",
+          "address": "10200 Edmonds Way, Edmonds, WA 98020"
+        },
+        {
+          "neighborhood": "Fremont - Stone Way",
+          "address": "4003 Stone Way N, Seattle, WA 98103"
+        },
+        {
+          "neighborhood": "Lake City Way",
+          "address": "8024 15th Avenue NE, Seattle, WA 98115"
+        },
+        {
+          "neighborhood": "Madison",
+          "address": "3015 E Madison Street, Seattle, WA 98112"
+        },
+        {
+          "neighborhood": "Magnolia",
+          "address": "1614 W Dravus Street, Seattle, WA 98119"
+        },
+        {
+          "neighborhood": "North Seattle - 145th Street",
+          "address": "315 N 145th Street, Seattle, WA 98133"
+        },
+        {
+          "neighborhood": "Queen Anne - Valley Street",
+          "address": "719 Aurora Avenue N, Seattle, WA 98109"
+        },
+        {
+          "neighborhood": "Sand Point",
+          "address": "6224 Sand Point Way NE, Seattle, WA 98115"
+        },
+        {
+          "neighborhood": "Shoreline - Ballinger",
+          "address": "20059 Ballinger Way NE, Shoreline, WA 98155"
+        },
+        {
+          "neighborhood": "West Seattle",
+          "address": "4449 California Avenue SW, Seattle, WA 98116"
+        },
+        {
+          "neighborhood": "Bellevue - Crossroads",
+          "address": "15238 NE Bel-Red Road, Bellevue, WA 98007"
+        },
+        {
+          "neighborhood": "Bellevue - Eastgate",
+          "address": "15210 SE 37th Street, Bellevue, WA 98006"
+        },
+        {
+          "neighborhood": "Bellevue - Main Street",
+          "address": "10600 Main St, Bellevue, WA 98004"
+        },
+        {
+          "neighborhood": "Kenmore",
+          "address": "6504 NE Bothell Way, Kenmore, WA 98028"
+        },
+        {
+          "neighborhood": "Kirkland - Bridle Trails",
+          "address": "13005 NE 70th Place, Kirkland, WA 98033"
+        },
+        {
+          "neighborhood": "Kirkland - Juanita",
+          "address": "11640 98th Avenue NE, Kirkland, WA 98034"
+        },
+        {
+          "neighborhood": "Mercer Island",
+          "address": "3077 78th Avenue SE, Mercer Island, WA 98040"
+        },
+        {
+          "neighborhood": "Redmond",
+          "address": "16311 Redmond Way, Redmond, WA 98052"
+        },
+        {
+          "neighborhood": "Sammamish",
+          "address": "22830 NE 8th Street, Sammamish, WA 98074"
+        }
+      ]
+    },
+    {
+      "id": "big-marios",
+      "homepage": "https://bigmariosnewyorkpizza.com/",
+      "source": "https://bigmariosnewyorkpizza.com/",
+      "sites": [
+        {
+          "neighborhood": "Queen Anne",
+          "address": "815 5th Ave N, Seattle, WA 98109"
+        },
+        {
+          "neighborhood": "Capitol Hill",
+          "address": "1009 E Pike St, Seattle, WA 98122"
+        },
+        {
+          "neighborhood": "Fremont",
+          "address": "4350 Leary Way NW, Seattle, WA 98107"
+        },
+        {
+          "neighborhood": "White Center",
+          "address": "9635 16th Ave SW, Seattle, WA 98106"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "big-marios",
+      "website": "https://bigmariosnewyorkpizza.com/",
+      "instagram": "https://www.instagram.com/bigmariospizza/",
+      "source": "https://bigmariosnewyorkpizza.com/"
+    }
+  ],
+  "facts": [
+    {
+      "id": "ridge-pizza",
+      "opened": 2012,
+      "source": "https://www.ridgepizza.com/welcome-1"
+    }
+  ],
+  "locationsSkipped": [
+    {
+      "id": "oskars-pizza",
+      "note": "Searched for an official Oskar's Pizza website; found none. It operates as a food truck with no fixed site, moving per Facebook/Instagram updates. Fetching the listed Instagram profile (instagram.com/oskarspizzas4) returned only Instagram's login wall, so the lead (5600 Delridge Way SW, Seattle, WA 98106) could not be confirmed. A 2018 news profile placed the truck at 28th SW & SW Roxbury St; other listings describe it as closed or relocated."
+    },
+    {
+      "id": "sopranos-pizza-pasta-lake-city",
+      "note": "lakecitysopranos.com and lakecitysopranos.com/contact both returned HTTP 403 on fetch, so no address could be read from the official site. Search results suggest the lead address, 7729 24th Ave NW, Seattle, WA 98117, actually belongs to a separate Soprano's Pizza & Pasta in Loyal Heights/Ballard, not the Lake City branch, but this could not be confirmed on an official page."
+    },
+    {
+      "id": "pagliacci",
+      "note": "Checked pagliacci.com/locations for the lead 721 Aurora Ave N, Seattle, WA 98109; not listed. The only Aurora Ave N location is 719 Aurora Avenue N (Queen Anne), one street number off, so the lead could not be confirmed as a distinct location."
+    },
+    {
+      "id": "big-marios",
+      "note": "Checked bigmariosnewyorkpizza.com for the lead 1011 E Pike St, Seattle, WA 98122; the site lists its Capitol Hill location at 1009 E Pike St, not 1011, so the lead could not be confirmed as the same address."
+    }
+  ],
+  "rejected": [
+    "links[0]: source must be https: http://ridgepizzanortheast.com/welcome"
+  ]
 }
