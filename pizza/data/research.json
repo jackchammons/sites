@@ -1,17 +1,18 @@
 {
-  "updated": "2026-12-16T00:00:00Z",
-  "directory": [
+  "updated": "2026-12-17T00:00:00Z",
+  "facts": [
     {
-      "name": "Delfino's Chicago Style Pizza",
-      "neighborhood": "University Village",
-      "style": "Chicago deep-dish",
-      "status": "open",
-      "note": "Long-running independent Chicago-style deep-dish pizzeria in University Village, baking in a 1947 Faulds oven, operating under this name for nearly 25 years.",
-      "source": "https://uvillage.com/directory/delfinos-chicago-style-pizza/",
-      "address": "2623 NE University Village St, Seattle, WA 98105"
+      "id": "delfinos-chicago-style-pizza",
+      "opened": 1993,
+      "source": "https://www.spokesman.com/stories/2022/apr/12/deep-dish-pizza-italian-beefs-and-hot-dogs-no-ketc"
+    },
+    {
+      "id": "delfinos-chicago-style-pizza",
+      "priceIndex": 2,
+      "style": "Chicago-style deep dish and stuffed pizza",
+      "styleGroup": "Chicago pan",
+      "signature": "Chicago Firehouse Stuffed Pizza: sausage, bacon, sautéed onions, jalapeño, mozzarella, tomato sauce",
+      "source": "https://foodgressing.com/?p=20571"
     }
-  ],
-  "rejected": [
-    "servesPizza[0]: \"Watershed Pub & Kitchen\" is already known: the candidates queue holds it as \"Watershed Pub & Kitchen\""
   ]
 }
