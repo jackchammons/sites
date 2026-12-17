@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:32:23.719Z",
+  "updated": "2026-12-17T18:06:46.958Z",
   "sources": 3,
   "items": [
     {
@@ -104,6 +104,14 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQemNkWEdVMGZVREZPUjZ6WXZpR0puV2Y0V1hBU0k1ODBENEdWaHZZLTh4VFBQd1d2WFNhUU5EM0t6Z3BFcTNad3RZZVlfYkd4MTNGdUltNTlWZENrOU5MYmFUV0o2RGFuY3IwSlg3VjN1R1NLX18tTEYzYWk1TlN4M21HOFBWdzFtVHJxVGlCVURTakc3MFh0ckF0aHhDWXVndFF6M3hlWXBNTTVV?oc=5",
       "source": "Seattle Met",
       "published": "2026-11-15T21:49:48.000Z",
+      "kind": "mention",
+      "mentions": []
+    },
+    {
+      "title": "Justin Bieber stiffs Seattle pizza joint on a tip, annoys bar owner",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT1VqNXI1MWp3dEhmSTlQRUZBeTR6eTlsd2FVOHhZa3I2d2FMSWtHVUloUHllS1QwMHoyWS1WUndjdXJOLUJzbzhWUjNObmNTaUtBR2M3VnhQdUFkNzVfbXlqUV9LYjdMXzl3ZmtFM0lMUkIyM1AyNXdtWHYtSVMyT3lwRkdiNTlRUjBJbkthSFlvSEo5?oc=5",
+      "source": "Vancouver Sun",
+      "published": "2026-11-15T08:00:00.000Z",
       "kind": "mention",
       "mentions": []
     },
@@ -385,14 +393,6 @@
       "mentions": [
         "stevies-famous"
       ]
-    },
-    {
-      "title": "Seattle Was Recently Named The Country’s Top Pizza City, But Is This Really True?",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGeC1WM1RLalc4eVVXUk9GU093QlNLbzNJUW8yN2xPVF91aWdtVDN4RkFhSjM3aDBoUV9WWjVfbjRPakFMZnVNR01yVjk3aU5UNElxWXo3Q0RtNTRuaHpVYXUtNkFDaE13Zlh0bWhOLWp4Z2RLNHZ2YnhfalByblE?oc=5",
-      "source": "Only In Your State",
-      "published": "2026-08-19T06:15:04.000Z",
-      "kind": "mention",
-      "mentions": []
     }
   ]
 }
