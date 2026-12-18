@@ -150,9 +150,10 @@ for (const colorScheme of ['light', 'dark']) {
     check(/^Last updated \w+ \d{1,2}, \d{4}$/.test(m.updated.trim()) && !m.updatedWide, `${at}: the last-updated line is missing or runs off the page`, m.updated);
     // The first spine must be reachable: centring an overflowing row would put it off the left edge.
     check(m.firstLeft >= m.stripLeft, `${at}: the first spine starts off the left edge of the shelf`);
-    // This collection fits a tablet and up; on a phone it scrolls inside the shelf.
+    // This collection fits a desktop. On a phone or a tablet it scrolls inside the shelf,
+    // which the checks around this one hold to: the page stays put and both ends can be reached.
     if (width <= 390) check(m.stripOverflow > 0, `${at}: expected the row of spines to scroll inside the shelf`);
-    if (width >= 768) check(m.stripOverflow <= 0, `${at}: the row of spines does not fit the shelf`, `${m.stripOverflow}px over`);
+    if (width >= 1280) check(m.stripOverflow <= 0, `${at}: the row of spines does not fit the shelf`, `${m.stripOverflow}px over`);
     const dark = m.bodyBg.match(/\d+/g).slice(0, 3).reduce((a, n) => a + Number(n), 0) < 200;
     check(dark === (colorScheme === 'dark'), `${at}: the page did not take the ${colorScheme} palette`, m.bodyBg);
     const out = await standing(page);

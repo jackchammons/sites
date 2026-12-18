@@ -3,7 +3,7 @@
   "eyebrow": "Blu-ray Shelf",
   "tagline": "The Blu-rays and 4K discs on the shelf right now: every title with its year, director, format and edition, drawn as the row of spines it is.",
   "heading": "What's on the shelf",
-  "updated": "2026-11-20",
+  "updated": "2026-12-18",
   "discs": [
     {
       "id": "fellowship-of-the-ring",
@@ -49,6 +49,52 @@
       "label": "Warner Bros.",
       "notes": ["Trilogy box set"],
       "look": { "bg": "#0c0c0e", "ink": "#b3956a", "width": 2.2, "height": 1, "face": "serif" }
+    },
+    {
+      "id": "lawrence-of-arabia",
+      "title": "Lawrence of Arabia",
+      "year": 1962,
+      "director": "David Lean",
+      "format": "4K UHD",
+      "label": "Columbia Pictures",
+      "look": { "bg": "#e8c417", "ink": "#1d1a10", "cap": "#111113", "width": 1, "height": 0.9, "face": "serif" }
+    },
+    {
+      "id": "casablanca",
+      "title": "Casablanca",
+      "year": 1942,
+      "director": "Michael Curtiz",
+      "format": "4K UHD",
+      "label": "Warner Bros.",
+      "look": { "bg": "#141518", "ink": "#6fb4ea", "cap": "#26262b", "width": 0.95, "height": 0.9, "face": "sans" }
+    },
+    {
+      "id": "godfather",
+      "title": "The Godfather",
+      "year": 1972,
+      "director": "Francis Ford Coppola",
+      "format": "4K UHD",
+      "label": "Paramount",
+      "look": { "bg": "#151310", "ink": "#e8b93c", "width": 1.05, "height": 0.91, "face": "serif" }
+    },
+    {
+      "id": "to-kill-a-mockingbird",
+      "title": "To Kill a Mockingbird",
+      "year": 1962,
+      "director": "Robert Mulligan",
+      "format": "4K UHD",
+      "label": "Universal",
+      "notes": ["60th Anniversary Edition"],
+      "look": { "bg": "#dcd9d6", "ink": "#4f4a46", "cap": "#111113", "width": 1, "height": 0.9, "face": "serif" }
+    },
+    {
+      "id": "star-wars-a-new-hope",
+      "title": "Star Wars: A New Hope",
+      "year": 1977,
+      "director": "George Lucas",
+      "format": "4K UHD",
+      "label": "Lucasfilm",
+      "look": { "bg": "#121214", "ink": "#e6e6ea", "cap": "#26262b", "width": 1, "height": 0.9, "face": "sans" }
     },
     {
       "id": "deer-hunter",
