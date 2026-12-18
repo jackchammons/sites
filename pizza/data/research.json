@@ -1,18 +1,19 @@
 {
-  "updated": "2026-12-17T00:00:00Z",
-  "facts": [
+  "updated": "2026-12-18T00:00:00Z",
+  "factorRatings": [
     {
       "id": "delfinos-chicago-style-pizza",
-      "opened": 1993,
-      "source": "https://www.spokesman.com/stories/2022/apr/12/deep-dish-pizza-italian-beefs-and-hot-dogs-no-ketc"
-    },
-    {
-      "id": "delfinos-chicago-style-pizza",
+      "craft": 6.0,
+      "distinctiveness": 7.0,
+      "criticScore": 5.5,
       "priceIndex": 2,
-      "style": "Chicago-style deep dish and stuffed pizza",
       "styleGroup": "Chicago pan",
-      "signature": "Chicago Firehouse Stuffed Pizza: sausage, bacon, sautéed onions, jalapeño, mozzarella, tomato sauce",
-      "source": "https://foodgressing.com/?p=20571"
+      "sources": [
+        "https://www.seattleweekly.com/?p=80662",
+        "https://foodgressing.com/?p=20571"
+      ],
+      "note": "A 2017 food-blog visit (foodgressing.com) praised the heavily-loaded Chicago Firehouse stuffed pizza as a crunchy-outside, chewy-inside standout but called the Perfect Pesto deep dish bland, landing the meal at 3.5/5; a 2008 Seattle Weekly piece on Seattle lacking good Chicago-style pizza recounted a visit to Delfino's marred by an hour-long wait and indifferent service, concluding the city still needed a better option."
     }
-  ]
+  ],
+  "ratingSkipped": []
 }

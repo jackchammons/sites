@@ -8757,9 +8757,43 @@
       "locationsSource": null,
       "locationsAttempted": null,
       "locationsNote": null,
-      "factors": {},
-      "lastVerified": null,
-      "ratingAttempted": null,
+      "factors": {
+        "craft": {
+          "value": 6,
+          "setBy": "agent",
+          "source": "https://www.seattleweekly.com/?p=80662",
+          "sources": [
+            "https://www.seattleweekly.com/?p=80662",
+            "https://foodgressing.com/?p=20571"
+          ],
+          "note": "A 2017 food-blog visit (foodgressing.com) praised the heavily-loaded Chicago Firehouse stuffed pizza as a crunchy-outside, chewy-inside standout but called the Perfect Pesto deep dish bland, landing the meal at 3.5/5; a 2008 Seattle Weekly piece on Seattle lacking good Chicago-style pizza recounted a visit to Delfino's marred by an hour-long wait and indifferent service, concluding the city still needed a better option.",
+          "date": "2026-12-18"
+        },
+        "distinctiveness": {
+          "value": 7,
+          "setBy": "agent",
+          "source": "https://www.seattleweekly.com/?p=80662",
+          "sources": [
+            "https://www.seattleweekly.com/?p=80662",
+            "https://foodgressing.com/?p=20571"
+          ],
+          "note": "A 2017 food-blog visit (foodgressing.com) praised the heavily-loaded Chicago Firehouse stuffed pizza as a crunchy-outside, chewy-inside standout but called the Perfect Pesto deep dish bland, landing the meal at 3.5/5; a 2008 Seattle Weekly piece on Seattle lacking good Chicago-style pizza recounted a visit to Delfino's marred by an hour-long wait and indifferent service, concluding the city still needed a better option.",
+          "date": "2026-12-18"
+        },
+        "critical": {
+          "value": 5.5,
+          "setBy": "agent",
+          "source": "https://www.seattleweekly.com/?p=80662",
+          "sources": [
+            "https://www.seattleweekly.com/?p=80662",
+            "https://foodgressing.com/?p=20571"
+          ],
+          "note": "A 2017 food-blog visit (foodgressing.com) praised the heavily-loaded Chicago Firehouse stuffed pizza as a crunchy-outside, chewy-inside standout but called the Perfect Pesto deep dish bland, landing the meal at 3.5/5; a 2008 Seattle Weekly piece on Seattle lacking good Chicago-style pizza recounted a visit to Delfino's marred by an hour-long wait and indifferent service, concluding the city still needed a better option.",
+          "date": "2026-12-18"
+        }
+      },
+      "lastVerified": "2026-12-18",
+      "ratingAttempted": "2026-12-18",
       "ratingNote": null,
       "mentions": [],
       "coverageAttempted": null,
