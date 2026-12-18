@@ -8892,7 +8892,7 @@
     },
     {
       "weekKey": "2026-W51",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "week": 51,
       "algorithm": "SLICE v2.3",
       "ranks": {
@@ -8927,8 +8927,8 @@
         "oxbow": 29,
         "world-pizza": 30,
         "pizzeria-pulcinella": 31,
-        "zeeks-pizza": 32,
-        "dantini-pizza": 33,
+        "dantini-pizza": 32,
+        "zeeks-pizza": 33,
         "ananas-pizzeria": 34,
         "razzis-pizzeria": 35,
         "ballard-pizza-co": 36,
@@ -8950,12 +8950,12 @@
         "belltown-pizza": 52,
         "pegasus-pizza": 53,
         "pizza-ritual": 54,
-        "pazzos-on-eastlake": 55,
-        "capitale-pizzeria": 56,
-        "g-h-pasta-pizza": 57,
-        "managers-pizza": 58,
-        "hot-mamas-pizza": 59,
-        "coltiva-pizzeria-e-barra": 60,
+        "capitale-pizzeria": 55,
+        "pazzos-on-eastlake": 56,
+        "hot-mamas-pizza": 57,
+        "g-h-pasta-pizza": 58,
+        "coltiva-pizzeria-e-barra": 59,
+        "managers-pizza": 60,
         "varlamos-pizzeria": 61,
         "pudge-bros-pizza": 62,
         "eymans-pizza": 63,
@@ -9007,38 +9007,38 @@
         "pagliacci": 74.6,
         "un-po-tipsy": 73.9,
         "via-tribunali": 73.4,
-        "oxbow": 73.3,
+        "oxbow": 73.2,
         "world-pizza": 72.9,
         "pizzeria-pulcinella": 72.8,
-        "zeeks-pizza": 72.3,
         "dantini-pizza": 72.2,
+        "zeeks-pizza": 72.2,
         "ananas-pizzeria": 71.9,
         "razzis-pizzeria": 71.6,
         "ballard-pizza-co": 71.1,
-        "good-luck-bread": 70.1,
+        "good-luck-bread": 70,
         "ridge-pizza": 69.9,
         "roccos": 69.2,
         "alibi-room": 69,
         "sunny-hill": 68.5,
         "pizzeria-la-rocca": 68.4,
         "elemental-pizza": 68.4,
-        "south-town-pie": 68.1,
+        "south-town-pie": 68,
         "big-marios": 68,
         "supreme": 67.7,
         "roma-roma": 67.4,
         "talaricos": 66.9,
         "in-pizza-we-crust": 66.1,
-        "oskars-pizza": 65.9,
+        "oskars-pizza": 65.8,
         "sopranos-antico": 65.5,
         "belltown-pizza": 65.5,
         "pegasus-pizza": 65.4,
         "pizza-ritual": 65.1,
-        "pazzos-on-eastlake": 64.7,
         "capitale-pizzeria": 64.6,
-        "g-h-pasta-pizza": 63.1,
-        "managers-pizza": 63.1,
+        "pazzos-on-eastlake": 64.6,
         "hot-mamas-pizza": 63.1,
+        "g-h-pasta-pizza": 63,
         "coltiva-pizzeria-e-barra": 63,
+        "managers-pizza": 63,
         "varlamos-pizzeria": 61.8,
         "pudge-bros-pizza": 61.3,
         "eymans-pizza": 61.3,
@@ -9048,7 +9048,7 @@
         "jet-city-pizza": 59.1,
         "johnny-mos-pizzeria": 57.9,
         "slices": 56,
-        "olympia-pizza-spaghetti-house-ii": 55.6,
+        "olympia-pizza-spaghetti-house-ii": 55.5,
         "seward-park-pizza": 54.8,
         "georgetown-pizza-arcade": 54.8,
         "sinners-pizza": 52.7,
@@ -9310,20 +9310,20 @@
           "value": 6.9,
           "penalty": 0
         },
-        "zeeks-pizza": {
-          "reputation": 10,
-          "critical": 6.5,
-          "craft": 6.5,
-          "distinctiveness": 6,
-          "value": 6.8,
-          "penalty": 0
-        },
         "dantini-pizza": {
           "reputation": 0,
           "critical": 7.5,
           "craft": 7.5,
           "distinctiveness": 6.5,
           "value": 7.5,
+          "penalty": 0
+        },
+        "zeeks-pizza": {
+          "reputation": 10,
+          "critical": 6.5,
+          "craft": 6.5,
+          "distinctiveness": 6,
+          "value": 6.8,
           "penalty": 0
         },
         "ananas-pizzeria": {
@@ -9494,14 +9494,6 @@
           "value": 6.6,
           "penalty": 0
         },
-        "pazzos-on-eastlake": {
-          "reputation": 10,
-          "critical": 6,
-          "craft": 6,
-          "distinctiveness": 3.5,
-          "value": 6,
-          "penalty": 0
-        },
         "capitale-pizzeria": {
           "reputation": 4,
           "critical": 6,
@@ -9510,20 +9502,12 @@
           "value": 6.3,
           "penalty": 0
         },
-        "g-h-pasta-pizza": {
-          "reputation": 1.7,
-          "critical": 6.6,
-          "craft": 6.5,
-          "distinctiveness": 5.5,
-          "value": 6.9,
-          "penalty": 0
-        },
-        "managers-pizza": {
-          "reputation": 2.5,
+        "pazzos-on-eastlake": {
+          "reputation": 10,
           "critical": 6,
           "craft": 6,
-          "distinctiveness": 6.5,
-          "value": 7.2,
+          "distinctiveness": 3.5,
+          "value": 6,
           "penalty": 0
         },
         "hot-mamas-pizza": {
@@ -9534,12 +9518,28 @@
           "value": 6.4,
           "penalty": 0.4
         },
+        "g-h-pasta-pizza": {
+          "reputation": 1.7,
+          "critical": 6.6,
+          "craft": 6.5,
+          "distinctiveness": 5.5,
+          "value": 6.9,
+          "penalty": 0
+        },
         "coltiva-pizzeria-e-barra": {
           "reputation": 7.9,
           "critical": 6,
           "craft": 6,
           "distinctiveness": 6,
           "value": 5.4,
+          "penalty": 0
+        },
+        "managers-pizza": {
+          "reputation": 2.5,
+          "critical": 6,
+          "craft": 6,
+          "distinctiveness": 6.5,
+          "value": 7.2,
           "penalty": 0
         },
         "varlamos-pizzeria": {
