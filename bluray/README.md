@@ -96,8 +96,8 @@ below); nothing else may hang off it.
 - **The shelf fits when it can and scrolls when it cannot.** A case is as wide as lets
   the whole row fit the shelf, between 36 and 46px (the build passes the number of spines
   and their total width as `--n` and `--units`). Below 36px the row scrolls sideways
-  *inside* the shelf; the page itself never scrolls sideways. That is a phone today, and
-  will be a desktop once the collection outgrows one row.
+  *inside* the shelf; the page itself never scrolls sideways. With twenty cases that is
+  a phone and a tablet; a desktop has room for about three more before it scrolls too.
 - **Lettering is sized to its spine.** The font size comes from the spine's height and
   the length of its title, so a long title shrinks instead of being cut off. A long title
   on a box 1.6 cases wide or more is set in two lines. If one is still clipped, give the

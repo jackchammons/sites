@@ -38,7 +38,7 @@ body {
   line-height: 1.5;
 }
 .wrap {
-  max-width: 940px;
+  max-width: 1080px;   /* wide enough for twenty-odd cases at a comfortable width */
   margin: 0 auto;
   padding-block: 3rem 3rem;
   padding-left: max(16px, env(safe-area-inset-left, 0px));
