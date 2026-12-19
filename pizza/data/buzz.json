@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:06:46.958Z",
+  "updated": "2026-12-19T17:21:21.935Z",
   "sources": 3,
   "items": [
     {
@@ -375,24 +375,6 @@
       "published": "2026-08-31T07:00:00.000Z",
       "kind": "mention",
       "mentions": []
-    },
-    {
-      "title": "Restaurant Roundup: Pizza Pals and Paella on the Patio",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZWlRV0xFZ1NNRS1BSnNkQ3Fkd1BTNlM1SEx5M0FFNjNPYno2TkkwZzExZG5ZQXJ0SE92ZzExRDFfTlBzMzlwUmtPelF1c1Znc3pqNlV2aExMdllWQVg1a3dxNmxzWFE3eldxRXJxUmFfbHEwTDFaV0lKSW1LdjMtTi1CVXI1YlFJMG1JY281ME1zZw?oc=5",
-      "source": "Seattle magazine",
-      "published": "2026-08-21T11:01:51.000Z",
-      "kind": "mention",
-      "mentions": []
-    },
-    {
-      "title": "Stevie's Famous Opens Phinney Ridge Pizzeria in Seattle",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbENvOC1iTFRGbUlDbkFXc1RnSnRycDVOZDh4d2l6dnluaGs3WGRFbjI1S0czSm1uUXl1aE5BMEhqeWlSWThaU3RpV1hXVjRhbV9ENnFrdWV0RDNQSmtJSUttamJJdmQyY1lYVHAwbGd4Qkh1T29GcHNnWlVySExscE9MREh5UDRlYVg3N0dNNlNQZGZQdENiXzhKYXEzQ01HTHh2TW9oUk9INnM?oc=5",
-      "source": "Hoodline",
-      "published": "2026-08-21T07:00:00.000Z",
-      "kind": "opening",
-      "mentions": [
-        "stevies-famous"
-      ]
     }
   ]
 }
