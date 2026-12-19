@@ -462,7 +462,7 @@
       "statusSource": null,
       "statusDate": null,
       "statusDetected": null,
-      "statusChecked": "2026-09-06",
+      "statusChecked": "2026-12-19",
       "locations": [
         {
           "neighborhood": "Downtown",
@@ -5631,7 +5631,7 @@
       "statusSource": "https://nextdoor.com/pages/managers-pizza-seattle-wa/",
       "statusDate": null,
       "statusDetected": "2026-08-31",
-      "statusChecked": "2026-09-06",
+      "statusChecked": "2026-12-19",
       "locations": [
         {
           "neighborhood": "U-District",
@@ -5801,7 +5801,7 @@
       "statusSource": "https://www.yellowpages.com/seattle-wa/mip/olympic-pizza-pasta-8569826",
       "statusDate": null,
       "statusDetected": "2026-09-04",
-      "statusChecked": "2026-09-04",
+      "statusChecked": "2026-12-19",
       "locations": [
         {
           "neighborhood": "Roosevelt",
@@ -5913,7 +5913,7 @@
       "statusSource": "https://hotslicepizzasea.com/",
       "statusDate": null,
       "statusDetected": "2026-09-09",
-      "statusChecked": "2026-09-09",
+      "statusChecked": "2026-12-19",
       "locations": [
         {
           "neighborhood": "Interbay",
@@ -6043,7 +6043,7 @@
       "statusSource": "https://www.mypalermopizza.com/",
       "statusDate": null,
       "statusDetected": "2026-09-09",
-      "statusChecked": "2026-09-09",
+      "statusChecked": "2026-12-19",
       "locations": [
         {
           "neighborhood": "Capitol Hill",
@@ -6097,7 +6097,7 @@
       "statusSource": "https://streetfoodfinder.com/PizzaPaesano",
       "statusDate": null,
       "statusDetected": "2026-09-09",
-      "statusChecked": "2026-09-09",
+      "statusChecked": "2026-12-19",
       "locations": [
         {
           "neighborhood": "Ballard",
