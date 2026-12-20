@@ -1,41 +1,25 @@
 {
-  "updated": "2026-12-19T00:00:00Z",
-  "status": [
+  "updated": "2026-12-20T12:00:00Z",
+  "news": [
     {
-      "id": "olympic-pizza-pasta",
-      "status": "open",
-      "note": "No closure reports found; its official site now routes directly to an active Otter ordering page showing the full menu and current address, and review/listing sites show continued recent activity.",
-      "source": "https://order.tryotter.com/s/olympic-pizza-and-pasta/6413-roosevelt-way-northeast-seattle/ef6f012b-c21d-4d91-998d-80567218a76d"
-    },
-    {
-      "id": "serious-pie",
-      "status": "open",
-      "note": "The Downtown location's own page lists standing regular hours (Sun-Thu 11:30am-9pm, Fri-Sat 11:30am-10pm) with no closure notice other than a scheduled Christmas Day closure.",
-      "source": "https://www.seriouspieseattle.com/location/serious-pie-downtown-"
-    },
-    {
-      "id": "managers-pizza",
-      "status": "open",
-      "note": "The pizzeria's own site currently shows an \"Open Now\" status, daily 10am-11pm hours, and an active holiday promotion, with no closure notice.",
-      "source": "https://managerspizza.online/"
-    },
-    {
-      "id": "hot-slice-pizza",
-      "status": "open",
-      "note": "No closure reports or news were found for this Dravus Street slice shop; its listing information remains active with no closure indicated.",
-      "source": "https://hotslicepizzasea.com/"
-    },
+      "title": "Capitol Hill restaurant owner hopes for public safety changes with new Seattle city budget",
+      "url": "https://komonews.com/news/local/capitol-hill-restaurant-owner-hopes-for-public-safety-changes-with-new-seattle-city-budget-palermo-pizza-pasta",
+      "source": "KOMO News",
+      "published": "2026-11-21",
+      "kind": "mention",
+      "mentions": [
+        "palermo-pizza-pasta"
+      ]
+    }
+  ],
+  "mentions": [
     {
       "id": "palermo-pizza-pasta",
-      "status": "open",
-      "note": "No closure report or announcement was found; its own ordering site remains live with delivery/pickup options, though no current hours are posted there.",
-      "source": "https://www.mypalermopizza.com/"
-    },
-    {
-      "id": "pizza-paesano",
-      "status": "open",
-      "note": "No closure report, news coverage, or announcement was found for this Seattle pizzeria under its own name.",
-      "source": "https://www.instagram.com/pizza_paesano_seattle/"
+      "title": "Capitol Hill restaurant owner hopes for public safety changes with new Seattle city budget",
+      "url": "https://komonews.com/news/local/capitol-hill-restaurant-owner-hopes-for-public-safety-changes-with-new-seattle-city-budget-palermo-pizza-pasta",
+      "source": "KOMO News",
+      "date": "2026-11-21",
+      "kind": "mention"
     }
   ]
 }

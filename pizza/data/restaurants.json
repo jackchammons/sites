@@ -6060,7 +6060,15 @@
       "lastVerified": null,
       "ratingAttempted": "2026-11-12",
       "ratingNote": "Searched for reviews/roundups of Palermo Pizza & Pasta (350 15th Ave E, Capitol Hill) by name across Seattle Met, The Stranger, Capitol Hill Seattle Blog and general web search. Found only directory/aggregator listings (OpenTable with no reviews, Sluurpy/Yelp mirror, Slice, MapQuest) and no professional review, roundup entry, or news story specific to this pizzeria. Skipping for lack of published criticism.",
-      "mentions": [],
+      "mentions": [
+        {
+          "url": "https://komonews.com/news/local/capitol-hill-restaurant-owner-hopes-for-public-safety-changes-with-new-seattle-city-budget-palermo-pizza-pasta",
+          "title": "Capitol Hill restaurant owner hopes for public safety changes with new Seattle city budget",
+          "source": "KOMO News",
+          "date": "2026-11-21",
+          "kind": "mention"
+        }
+      ],
       "coverageAttempted": "2026-11-12",
       "coverageNote": "Searched 'Palermo Pizza Capitol Hill Seattle review' and 'Palermo Pizza Pasta Capitol Hill Seattle Blog'. Found only OpenTable/Sluurpy/MapQuest/Slice directory listings and a 2017 Seattle Met 'best new Italian' piece that does not name this restaurant. No qualifying story found.",
       "factsAttempted": "2026-11-12",
