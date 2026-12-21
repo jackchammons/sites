@@ -1,25 +1,60 @@
 {
-  "updated": "2026-12-20T12:00:00Z",
-  "news": [
+  "updated": "2026-12-21T12:00:00Z",
+  "locations": [
     {
-      "title": "Capitol Hill restaurant owner hopes for public safety changes with new Seattle city budget",
-      "url": "https://komonews.com/news/local/capitol-hill-restaurant-owner-hopes-for-public-safety-changes-with-new-seattle-city-budget-palermo-pizza-pasta",
-      "source": "KOMO News",
-      "published": "2026-11-21",
-      "kind": "mention",
-      "mentions": [
-        "palermo-pizza-pasta"
+      "id": "olympia-pizza-spaghetti-house-ii",
+      "homepage": "https://olympiapizzaii.com/",
+      "source": "https://olympiapizzaii.com/locations",
+      "sites": [
+        {
+          "neighborhood": "Wallingford",
+          "address": "4501 Interlake Ave N, Seattle, WA 98103"
+        }
+      ]
+    },
+    {
+      "id": "veraci-pizza",
+      "homepage": "https://www.veracipizza.com/",
+      "source": "https://www.veracipizza.com/",
+      "sites": [
+        {
+          "neighborhood": "Ballard",
+          "address": "500 NW Market Street, Seattle, WA 98107"
+        },
+        {
+          "neighborhood": "Wedgwood",
+          "address": "7320 NE 35th Street, Seattle, WA 98115"
+        }
       ]
     }
   ],
-  "mentions": [
+  "locationsSkipped": [
     {
-      "id": "palermo-pizza-pasta",
-      "title": "Capitol Hill restaurant owner hopes for public safety changes with new Seattle city budget",
-      "url": "https://komonews.com/news/local/capitol-hill-restaurant-owner-hopes-for-public-safety-changes-with-new-seattle-city-budget-palermo-pizza-pasta",
-      "source": "KOMO News",
-      "date": "2026-11-21",
-      "kind": "mention"
+      "id": "razzis-pizzeria",
+      "note": "Searched for an official site across 3 queries; only directories/aggregators turned up (HappyCow, MapQuest, Frommers, UberEats, Postmates, Airbnb, OpenTable, spinach.guide). A candidate domain, razzispizza.com, surfaced via a third-party menu link but failed TLS certificate verification on fetch and could not be confirmed as the pizzeria's legitimate site. Could not confirm the 1314 Howell St lead from an official source."
+    },
+    {
+      "id": "ananas-pizzeria",
+      "note": "Fetched https://www.ananaspizzeria.com (renders no body content, JS app shell only) and https://www.ananaspizzeria.com/locations (404). Could not confirm the on-file First Hill / 1106 8th Ave lead from the pizzeria's own site in 2 attempts. Third-party coverage (The Infatuation, Curiocity, Capitol Hill Seattle) agrees on 1106 8th Ave, First Hill, but those sources aren't eligible to confirm a location."
+    },
+    {
+      "id": "pizza-by-ruffin",
+      "note": "Fetched https://pizzabyruffin.com and https://pizzabyruffin.com/menu; both returned only a page title with no renderable body (JS-heavy site), so neither the existing location nor the lead (527 Eastlake Avenue E, Unit 302) could be confirmed or ruled out from the site itself. Third-party coverage instead places the restaurant at 400 Fairview Ave N Suite 107 in Fairview Market Hall, South Lake Union -- not Eastlake -- but that is unconfirmed by the pizzeria's own site."
+    },
+    {
+      "id": "olympia-pizza-spaghetti-house-ii",
+      "note": "Lead 516 15th Ave E, Seattle, WA 98112 does not appear on olympiapizzaii.com; the site lists only its single Interlake Ave N location. Could not confirm this lead."
+    },
+    {
+      "id": "veraci-pizza",
+      "note": "Lead 4260 23rd Ave W, Seattle, WA 98199 (Magnolia) does not appear on veracipizza.com; the site lists only the Ballard and Wedgwood locations. Could not confirm this lead."
+    }
+  ],
+  "facts": [
+    {
+      "id": "veraci-pizza",
+      "opened": 2004,
+      "source": "https://www.veracipizza.com/"
     }
   ]
 }

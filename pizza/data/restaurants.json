@@ -3103,8 +3103,8 @@
       ],
       "locationsVerified": "2026-11-12",
       "locationsSource": "https://pizzabyruffin.com",
-      "locationsAttempted": "2026-11-12",
-      "locationsNote": "Lead address 527 Eastlake Avenue E, Unit 302, Seattle, WA 98109 does not appear on pizzabyruffin.com, which lists only the Fairview Market Hall location (400 Fairview Ave N Suite 107). Web search for the business plus Eastlake Avenue turned up no connection; the lead could not be confirmed as a Pizza By Ruffin branch.",
+      "locationsAttempted": "2026-12-21",
+      "locationsNote": "Fetched https://pizzabyruffin.com and https://pizzabyruffin.com/menu; both returned only a page title with no renderable body (JS-heavy site), so neither the existing location nor the lead (527 Eastlake Avenue E, Unit 302) could be confirmed or ruled out from the site itself. Third-party coverage instead places the restaurant at 400 Fairview Ave N Suite 107 in Fairview Market Hall, South Lake Union -- not Eastlake -- but that is unconfirmed by the pizzeria's own site.",
       "factors": {
         "craft": {
           "value": 7.5,
@@ -3280,8 +3280,8 @@
       ],
       "locationsVerified": null,
       "locationsSource": null,
-      "locationsAttempted": "2026-11-12",
-      "locationsNote": "Searched for Razzi's Pizzeria's official website (plain search and site: queries); found no confirmed official domain. Third-party listings disagree between razzis.com and razzispizza.com with no way to verify which, if either, is genuine, so the 1314 Howell St lead could not be checked against an official source.",
+      "locationsAttempted": "2026-12-21",
+      "locationsNote": "Searched for an official site across 3 queries; only directories/aggregators turned up (HappyCow, MapQuest, Frommers, UberEats, Postmates, Airbnb, OpenTable, spinach.guide). A candidate domain, razzispizza.com, surfaced via a third-party menu link but failed TLS certificate verification on fetch and could not be confirmed as the pizzeria's legitimate site. Could not confirm the 1314 Howell St lead from an official source.",
       "factors": {
         "craft": {
           "value": 6,
@@ -3581,10 +3581,10 @@
           "lon": -122.27995
         }
       ],
-      "locationsVerified": "2026-11-12",
+      "locationsVerified": "2026-12-21",
       "locationsSource": "https://www.veracipizza.com/",
-      "locationsAttempted": "2026-11-12",
-      "locationsNote": "Lead address 4260 23rd Ave W, Seattle, WA 98199 does not appear on veracipizza.com, which lists only Ballard (500 NW Market St) and Wedgwood (7320 NE 35th St) as retail locations. Web search found no Veraci Pizza listing at that address either; the lead could not be confirmed as a current retail branch.",
+      "locationsAttempted": "2026-12-21",
+      "locationsNote": "Lead 4260 23rd Ave W, Seattle, WA 98199 (Magnolia) does not appear on veracipizza.com; the site lists only the Ballard and Wedgwood locations. Could not confirm this lead.",
       "factors": {
         "craft": {
           "value": 7.5,
@@ -7298,8 +7298,8 @@
       "locations": [],
       "locationsVerified": null,
       "locationsSource": null,
-      "locationsAttempted": "2026-11-12",
-      "locationsNote": "Its site, https://www.ananaspizzeria.com, is a JavaScript-rendered page: fetches of the homepage, /contact, /menu, /visit, and /location all returned either a bare page title with no body text or HTTP 404, so no address, neighborhood, or Instagram link could be read from the pizzeria's own site. The lead, 1106 8th Ave, Seattle, WA 98101, matches third-party coverage (Seattle Met, Curiocity) describing a First Hill location, but those are not the pizzeria's own site and so do not satisfy confirmation; the lead is not reported as a site.",
+      "locationsAttempted": "2026-12-21",
+      "locationsNote": "Fetched https://www.ananaspizzeria.com (renders no body content, JS app shell only) and https://www.ananaspizzeria.com/locations (404). Could not confirm the on-file First Hill / 1106 8th Ave lead from the pizzeria's own site in 2 attempts. Third-party coverage (The Infatuation, Curiocity, Capitol Hill Seattle) agrees on 1106 8th Ave, First Hill, but those sources aren't eligible to confirm a location.",
       "factors": {
         "craft": {
           "value": 6,
@@ -7785,10 +7785,10 @@
           "lon": -122.34089
         }
       ],
-      "locationsVerified": "2026-11-12",
-      "locationsSource": "https://olympiapizzaii.com/",
-      "locationsAttempted": "2026-11-12",
-      "locationsNote": "The lead, 516 15th Ave E, Seattle, WA 98112 (Capitol Hill), does not appear anywhere on the official site https://olympiapizzaii.com/, which lists only one address, 4501 Interlake Ave N, Seattle, WA 98103 (Wallingford). Third-party delivery listings describe a 516 15th Ave E address under the name 'Olympia Pizza and Spaghetti House III', suggesting the lead belongs to a different, separate business, not this entry. Lead not added.",
+      "locationsVerified": "2026-12-21",
+      "locationsSource": "https://olympiapizzaii.com/locations",
+      "locationsAttempted": "2026-12-21",
+      "locationsNote": "Lead 516 15th Ave E, Seattle, WA 98112 does not appear on olympiapizzaii.com; the site lists only its single Interlake Ave N location. Could not confirm this lead.",
       "factors": {
         "craft": {
           "value": 6,
