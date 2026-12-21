@@ -93,13 +93,6 @@ const chipsHtml = SHOWS.filter(s => s.id === 'all' || sum.shows[s.id] > 0).map(s
 
 const sortsHtml = SORTS.map(s => `<option value="${s.id}">${esc(s.label)}</option>`).join('');
 
-const span = sum.total
-  ? `, from ${esc(sum.oldest.title)} (${sum.oldest.year}) to ${esc(sum.newest.title)} (${sum.newest.yearEnd ?? sum.newest.year})` : '';
-const lede = `The shelf holds ${plural(sum.total, 'title')}${span}: `
-  + `${sum.shows['4k']} in 4K Ultra HD and ${sum.shows.bluray} on Blu-ray`
-  + (sum.shows.criterion ? `, ${sum.shows.criterion} of them from the Criterion Collection` : '')
-  + '. Pick a spine to find it in the list.';
-
 // Only what arrange() reads goes to the browser.
 const inline = JSON.stringify(discs.map(({ id, title, year, yearEnd, format, label }) =>
   ({ id, title, year, yearEnd, format, label }))).replace(/</g, '\\u003c');
@@ -124,7 +117,6 @@ const html = `<!doctype html>
   <header>
     <div class="eyebrow">${esc(data.eyebrow)}</div>
     <h1>${esc(data.heading)}</h1>
-    <p class="lede">${lede}</p>
     <p class="updated">Last updated <time datetime="${esc(data.updated)}">${MONTHS[day[2] - 1]} ${Number(day[3])}, ${day[1]}</time></p>
   </header>
 

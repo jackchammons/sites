@@ -117,19 +117,11 @@ test('every format has exactly one chip, so the format chips add up to the whole
   assert.equal(s.shows['4k'] + s.shows.bluray, s.total);
 });
 
-test('summarize counts each chip and finds the oldest and newest', () => {
+test('summarize counts the entries and how many each chip shows', () => {
   const s = summarize(shelf);
   assert.equal(s.total, 6);
   assert.deepEqual(s.shows, { all: 6, '4k': 2, bluray: 4, criterion: 1 });
-  assert.equal(s.oldest.id, 'thing');
-  assert.equal(s.newest.id, 'an-education');
-});
-
-test('summarize takes the first on the shelf when years tie, and a box set by its last year', () => {
-  const s = summarize([disc('a', 'A', 1990), disc('b', 'B', 1990), disc('set', 'Set', 1980, { yearEnd: 1990 })]);
-  assert.equal(s.oldest.id, 'set');
-  assert.equal(s.newest.id, 'a');
-  assert.deepEqual(summarize([]), { total: 0, shows: { all: 0, '4k': 0, bluray: 0, criterion: 0 }, oldest: null, newest: null });
+  assert.deepEqual(summarize([]), { total: 0, shows: { all: 0, '4k': 0, bluray: 0, criterion: 0 } });
 });
 
 test('years gives one year, or a span for a box set', () => {

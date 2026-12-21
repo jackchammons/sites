@@ -76,17 +76,12 @@ export function scramble(list, random = Math.random) {
   return out;
 }
 
-/* The figures the page quotes: how many entries each chip shows, and the
-   oldest and newest entry (the first on the shelf when years tie). */
+/* The figures the page quotes: how many entries there are, and how many each
+   chip shows. */
 export function summarize(discs) {
   const shows = {};
   for (const s of SHOWS) shows[s.id] = discs.filter(s.test).length;
-  let oldest = null, newest = null;
-  for (const d of discs) {
-    if (!oldest || d.year < oldest.year) oldest = d;
-    if (!newest || lastYear(d) > lastYear(newest)) newest = d;
-  }
-  return { total: discs.length, shows, oldest, newest };
+  return { total: discs.length, shows };
 }
 
 /* "1979", or "2001–2003" for an entry that spans several years. */
