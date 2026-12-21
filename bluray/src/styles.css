@@ -64,8 +64,7 @@ h1 {
   margin: 0 0 1rem;
   text-wrap: balance;
 }
-.lede { color: var(--ink-2); max-width: 62ch; margin: 0; text-wrap: pretty; }
-.updated { margin: .9rem 0 0; font: .76rem/1.2 var(--mono); color: var(--ink-3); }
+.updated { margin: 0; font: .76rem/1.2 var(--mono); color: var(--ink-3); }
 
 /* ---- the shelf ---- */
 .shelf {

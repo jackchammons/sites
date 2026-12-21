@@ -15,8 +15,11 @@ was last updated.
 
 The collection is `discs` in `data/data.json`, **in shelf order, left to right**. Add an
 entry where the case stands, or delete the one that left, set `updated` to today, and
-rebuild. Every count, the opening sentence and the chips follow from the list; nothing
-else needs editing.
+rebuild. The chips and their counts follow from the list; nothing else needs editing.
+
+The page's name is in the same file: `heading` is the large heading and `title` is the
+browser tab. Both read "Jack's 4K UHD Blu-ray Collection". There is no introductory
+sentence under the heading, by the owner's choice; don't add one back.
 
 `updated` is the "Last updated" date under the heading, and nothing sets it for you. It
 is the day the collection last changed, not the day the site was built: the deploy

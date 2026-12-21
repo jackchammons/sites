@@ -39,6 +39,10 @@ const unesc = s => s.replace(/&(amp|lt|gt|quot|#39);/g, (_, e) =>
   ({ amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'" }[e]));
 
 check(/<title>[^<]+<\/title>/.test(html), 'missing <title>');
+const tabTitle = /<title>([^<]*)<\/title>/.exec(html);
+const heading = /<h1>([^<]*)<\/h1>/.exec(html);
+check(tabTitle && unesc(tabTitle[1]) === data.title, `the tab title is not the title in the data ("${data.title}")`);
+check(heading && unesc(heading[1]) === data.heading, `the heading is not the heading in the data ("${data.heading}")`);
 /* Visible text only: the inline JSON may hold any word, and a title is free
    to contain one of these too, so a leak is only reported when the data has
    no entry that says it. */
@@ -124,8 +128,6 @@ check(sorts.join() === shelf.SORTS.map(s => s.id).join(), 'the order menu does n
 for (const id of sorts) {
   check(shelf.arrange(inline, { sort: id }).length === inline.length, `ordering by "${id}" loses entries`);
 }
-const sum = shelf.summarize(inline);
-check(text.includes(`The shelf holds ${sum.total} title`), 'the opening line does not state the size of the collection');
 
 report();
 console.log(`Build verified (${data.discs.length} discs, ${chips.length} chips, ${sorts.length} orders).`);
