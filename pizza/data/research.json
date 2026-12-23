@@ -1,4 +1,41 @@
 {
-  "updated": "2026-12-22T00:00:00Z",
-  "directory": []
+  "updated": "2026-12-23T00:00:00Z",
+  "status": [
+    {
+      "id": "pudge-bros-pizza",
+      "status": "open",
+      "note": "No closure reports found; delivery listings (DoorDash 4.7 from 3,000+ reviews, Uber Eats 4.8) remain active for the NE 45th St shop.",
+      "source": "https://menupages.com/pudge-bros-pizza/269-ne-45th-st-seattle"
+    },
+    {
+      "id": "ridge-pizza",
+      "status": "open",
+      "note": "Official site is live and still lists both the Phinney Ridge and Northeast locations with working location links.",
+      "source": "https://www.ridgepizza.com/"
+    },
+    {
+      "id": "good-luck-bread",
+      "status": "open",
+      "note": "Official ordering site is live with a working cart/checkout and still promotes Saturday pickup at the SoDo kitchen.",
+      "source": "https://pizza.goodluckbread.com/"
+    },
+    {
+      "id": "modena-pizza-pasta",
+      "status": "open",
+      "note": "The modenapizzanpasta.com domain no longer resolves, but its Toast ordering page at 8014 Lake City Way NE is still live with an active menu and reviews as recent as July 2026; no closure announcement found.",
+      "source": "https://www.toasttab.com/local/order/modena-8014-lake-city-way-ne"
+    },
+    {
+      "id": "oskars-pizza",
+      "status": "open",
+      "note": "Instagram could not be loaded (rate-limited), but the food truck's aggregator listing is still active and a review placed it operating at Postdoc in Kenmore around October 2025; no closure reports found.",
+      "source": "https://phoenix.aws.mapquest.com/us/washington/oskars-pizza-422827152"
+    },
+    {
+      "id": "downtown-romios-pizza-pasta",
+      "status": "open",
+      "note": "Delivery listing for the Pike St/downtown location remains active with a customer review from November 2025; no closure reports found.",
+      "source": "https://www.doordash.com/en/store/romios-pizza-&-pasta-seattle-643600/"
+    }
+  ]
 }

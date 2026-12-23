@@ -5857,7 +5857,7 @@
       "statusSource": "https://www.yelp.com/biz/modena-pizza-and-pasta-seattle",
       "statusDate": null,
       "statusDetected": "2026-09-09",
-      "statusChecked": "2026-09-11",
+      "statusChecked": "2026-12-23",
       "locations": [
         {
           "neighborhood": "Lake City",
@@ -5968,7 +5968,7 @@
       "statusSource": "https://www.seattlefoodtruck.com/food-trucks/oskar-s-pizza",
       "statusDate": null,
       "statusDetected": "2026-09-09",
-      "statusChecked": "2026-09-11",
+      "statusChecked": "2026-12-23",
       "locations": [
         {
           "neighborhood": "Delridge / West Seattle",
@@ -6161,7 +6161,7 @@
       "statusSource": "https://www.yelp.com/biz/pudge-bros-pizza-seattle",
       "statusDate": null,
       "statusDetected": "2026-09-09",
-      "statusChecked": "2026-09-09",
+      "statusChecked": "2026-12-23",
       "locations": [
         {
           "neighborhood": "University District",
@@ -6246,7 +6246,7 @@
       "statusSource": "https://www.ridgepizza.com/",
       "statusDate": null,
       "statusDetected": "2026-09-09",
-      "statusChecked": "2026-09-09",
+      "statusChecked": "2026-12-23",
       "locations": [
         {
           "neighborhood": "Phinney Ridge",
@@ -6339,7 +6339,7 @@
       "statusSource": "https://www.seattlemet.com/eat-and-drink/2024/07/good-luck-bread-frozen-pizza-dough",
       "statusDate": null,
       "statusDetected": "2026-09-09",
-      "statusChecked": "2026-09-09",
+      "statusChecked": "2026-12-23",
       "locations": [],
       "locationsVerified": null,
       "locationsSource": null,
@@ -6407,7 +6407,7 @@
       "statusSource": "https://www.facebook.com/downtownromios/",
       "statusDate": null,
       "statusDetected": "2026-09-12",
-      "statusChecked": "2026-09-12",
+      "statusChecked": "2026-12-23",
       "locations": [
         {
           "neighborhood": "Downtown (Pike St)",
