@@ -874,15 +874,13 @@
         },
         {
           "neighborhood": "Issaquah",
-          "address": "715 Northwest Gilman Boulevard, Issaquah, WA 98027",
-          "lat": 47.54338,
-          "lon": -122.04784
+          "address": "715 NW Gilman Blvd, Issaquah, WA 98027"
         }
       ],
-      "locationsVerified": "2026-11-21",
+      "locationsVerified": "2026-12-25",
       "locationsSource": "https://tuttabella.com",
-      "locationsAttempted": null,
-      "locationsNote": null,
+      "locationsAttempted": "2026-12-25",
+      "locationsNote": "Lead 4918 Rainier Ave S, Seattle, WA 98118 (Columbia City) does not match any current Tutta Bella location. The official site's navigation lists only three active locations - Wallingford, Bellevue, and Issaquah - with no Columbia City page, so this lead appears to be a closed/former location and was not confirmed.",
       "factors": {
         "craft": {
           "value": 7,
@@ -3352,7 +3350,7 @@
           "lon": -122.3551
         }
       ],
-      "locationsVerified": "2026-08-31",
+      "locationsVerified": "2026-12-25",
       "locationsSource": "https://www.pizzalarocca.com/",
       "locationsAttempted": null,
       "locationsNote": null,
@@ -4574,36 +4572,12 @@
           "address": "800 Seneca St, Seattle, WA 98101",
           "lat": 47.60961,
           "lon": -122.32958
-        },
-        {
-          "neighborhood": "Downtown",
-          "address": "925 Stewart St, Seattle, WA 98101",
-          "lat": 47.61607,
-          "lon": -122.33354
-        },
-        {
-          "neighborhood": "Capitol Hill",
-          "address": "1433 11th Ave, Seattle, WA 98122",
-          "lat": 47.61379,
-          "lon": -122.31836
-        },
-        {
-          "neighborhood": "South Lake Union",
-          "address": "711 Westlake Ave N, Seattle, WA 98109",
-          "lat": 47.62606,
-          "lon": -122.33911
-        },
-        {
-          "neighborhood": "University District",
-          "address": "5240 University Way NE, Seattle, WA 98105",
-          "lat": 47.66777,
-          "lon": -122.31269
         }
       ],
-      "locationsVerified": "2026-11-12",
+      "locationsVerified": "2026-12-25",
       "locationsSource": "https://www.apizzamartfirsthill.com/",
-      "locationsAttempted": null,
-      "locationsNote": null,
+      "locationsAttempted": "2026-12-25",
+      "locationsNote": "Leads 9452 35th Ave SW (West Seattle) and 1823 Terry Ave #102 (South Lake Union) are not mentioned on apizzamartfirsthill.com, which lists only the First Hill shop at 800 Seneca St and does not link to other branches. Searched for dedicated West Seattle/SLU A Pizza Mart sites; found only aggregator/delivery listings (Slice, MapQuest, DoorDash, Uber Eats), no official site, so neither lead could be confirmed.",
       "factors": {
         "craft": {
           "value": 5.5,
@@ -5021,8 +4995,8 @@
       ],
       "locationsVerified": null,
       "locationsSource": null,
-      "locationsAttempted": "2026-11-12",
-      "locationsNote": "elementalpizza.com returned HTTP 403 Forbidden on both the homepage and /locations, so no official page could be read. The 701 5th Ave, Ste 300 lead and a separate University Village address appear only on aggregators (Toast, MapQuest, NAICS listings), which are excluded as sources; could not confirm.",
+      "locationsAttempted": "2026-12-25",
+      "locationsNote": "elementalpizza.com and elementalpizza.com/locations both returned HTTP 403 Forbidden on repeated fetches, so the official site could not be read. Aggregator listings (Toast, MenuPix, MapQuest) suggest a Columbia Tower location near 701 5th Ave Suite 300, 98104 (matching the lead) and a University Village location, but these are not valid sources, so neither the on-file address nor the lead could be confirmed.",
       "factors": {
         "craft": {
           "value": 6,
@@ -8744,8 +8718,8 @@
       "priceIndex": 2,
       "priceSource": "https://foodgressing.com/?p=20571",
       "attributes": {},
-      "url": null,
-      "instagram": null,
+      "url": "https://delfinospizza.com",
+      "instagram": "https://www.instagram.com/delfinospizza/",
       "status": "open",
       "statusPrev": null,
       "statusNote": null,
@@ -8756,13 +8730,11 @@
       "locations": [
         {
           "neighborhood": "University Village",
-          "address": "2623 NE University Village St, Seattle, WA 98105",
-          "lat": 47.66267,
-          "lon": -122.29911
+          "address": "2631 NE University Village St, Seattle, WA 98105"
         }
       ],
-      "locationsVerified": null,
-      "locationsSource": null,
+      "locationsVerified": "2026-12-25",
+      "locationsSource": "https://delfinospizza.com",
       "locationsAttempted": null,
       "locationsNote": null,
       "factors": {

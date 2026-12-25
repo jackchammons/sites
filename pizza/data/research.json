@@ -1,5 +1,103 @@
 {
-  "updated": "2026-12-24T00:00:00.000Z",
-  "news": [],
-  "mentions": []
+  "updated": "2026-12-25T00:00:00.000Z",
+  "locations": [
+    {
+      "id": "a-pizza-mart-first-hill",
+      "homepage": "https://www.apizzamartfirsthill.com/",
+      "source": "https://www.apizzamartfirsthill.com/",
+      "sites": [
+        {
+          "neighborhood": "First Hill",
+          "address": "800 Seneca St, Seattle, WA 98101"
+        }
+      ]
+    },
+    {
+      "id": "tutta-bella",
+      "homepage": "https://tuttabella.com",
+      "source": "https://tuttabella.com",
+      "sites": [
+        {
+          "neighborhood": "Wallingford",
+          "address": "4411 Stone Way North, Seattle, WA 98103"
+        },
+        {
+          "neighborhood": "Bellevue",
+          "address": "15600 NE 8th St, Suite J1, Bellevue, WA 98008"
+        },
+        {
+          "neighborhood": "Issaquah",
+          "address": "715 NW Gilman Blvd, Issaquah, WA 98027"
+        }
+      ]
+    },
+    {
+      "id": "delfinos-chicago-style-pizza",
+      "homepage": "https://delfinospizza.com",
+      "source": "https://delfinospizza.com",
+      "sites": [
+        {
+          "neighborhood": "University Village",
+          "address": "2631 NE University Village St, Seattle, WA 98105"
+        }
+      ]
+    },
+    {
+      "id": "pizzeria-la-rocca",
+      "homepage": "https://www.pizzalarocca.com/",
+      "source": "https://www.pizzalarocca.com/",
+      "sites": [
+        {
+          "neighborhood": "Greenwood",
+          "address": "8404 Greenwood Ave N, Seattle, WA 98103"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "tutta-bella",
+      "website": "https://tuttabella.com",
+      "instagram": "https://www.instagram.com/tuttabella/",
+      "source": "https://tuttabella.com"
+    },
+    {
+      "id": "delfinos-chicago-style-pizza",
+      "website": "https://delfinospizza.com",
+      "instagram": "https://www.instagram.com/delfinospizza/",
+      "source": "https://delfinospizza.com"
+    },
+    {
+      "id": "pizzeria-la-rocca",
+      "website": "https://www.pizzalarocca.com/",
+      "instagram": "https://www.instagram.com/pizzerialaroccaseattle/",
+      "source": "https://www.pizzalarocca.com/"
+    }
+  ],
+  "facts": [
+    {
+      "id": "a-pizza-mart-first-hill",
+      "priceIndex": 2,
+      "source": "https://www.apizzamartfirsthill.com/"
+    },
+    {
+      "id": "tutta-bella",
+      "priceIndex": 3,
+      "source": "https://www.tuttabella.com/location/tutta-bella-wallingford/"
+    }
+  ],
+  "locationsSkipped": [
+    {
+      "id": "a-pizza-mart-first-hill",
+      "note": "Leads 9452 35th Ave SW (West Seattle) and 1823 Terry Ave #102 (South Lake Union) are not mentioned on apizzamartfirsthill.com, which lists only the First Hill shop at 800 Seneca St and does not link to other branches. Searched for dedicated West Seattle/SLU A Pizza Mart sites; found only aggregator/delivery listings (Slice, MapQuest, DoorDash, Uber Eats), no official site, so neither lead could be confirmed."
+    },
+    {
+      "id": "elemental-pizza",
+      "note": "elementalpizza.com and elementalpizza.com/locations both returned HTTP 403 Forbidden on repeated fetches, so the official site could not be read. Aggregator listings (Toast, MenuPix, MapQuest) suggest a Columbia Tower location near 701 5th Ave Suite 300, 98104 (matching the lead) and a University Village location, but these are not valid sources, so neither the on-file address nor the lead could be confirmed."
+    },
+    {
+      "id": "tutta-bella",
+      "note": "Lead 4918 Rainier Ave S, Seattle, WA 98118 (Columbia City) does not match any current Tutta Bella location. The official site's navigation lists only three active locations - Wallingford, Bellevue, and Issaquah - with no Columbia City page, so this lead appears to be a closed/former location and was not confirmed."
+    }
+  ]
 }
