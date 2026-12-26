@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:35:44.514Z",
+  "updated": "2026-12-26T17:53:49.570Z",
   "sources": 3,
   "items": [
     {
@@ -249,6 +249,14 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR0JQc1VhbTI1X3MwTm1ScVptWHVMX0VnRGVNQW93MVhQTTdCNFp0S1pNVk5WcHYyU1JjWEF4VTlLV1h6ZHZvZVdEQXQwTUZyaGhuN0tENG1PYWlNYk8wOXlGM0RTZ05YU1U1cWkwb3E3RnI2TzR4RlVzcVBoTmRLa3U4dTFScFBWdlhjc2RKMlhhWHF1a1JoX1NMcDN5TDNvVWt4cVhuOTZJN21mMzk5NGFpRjZlaGUy?oc=5",
       "source": "The Seattle Times",
       "published": "2026-10-29T17:00:00.000Z",
+      "kind": "closing",
+      "mentions": []
+    },
+    {
+      "title": "Beloved Seattle pizzeria closes after 16 years as owner retires",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLUNNd2xIUnNwNzdEcWZseHhkVlhzb0xFYWlFNjBJYTRvUVBFTFhPUDgtVU5QUlRzZURTVk5tekJTRUI3SkczQ2E1bDJMNEwwUGotLVBfWGlNR0lFd1dzb25OcTdqNkM2QzhMSjM4N2NFM1N1dTZzVFBycC1vM0FNLV9BNnZsa0ktX1VGZjhxYU9HWXhCSzQxTWhoVDF3SEQ2YnE1bThRZEc4MllCVGtYSHZGWTJuWnpYTUlXVVd3MTVBbVpJLTd3cWx3?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-10-27T07:00:00.000Z",
       "kind": "closing",
       "mentions": []
     },
