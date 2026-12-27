@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-26T18:00:00Z",
-  "rejected": [
-    "servesPizza[0]: \"Watershed Pub & Kitchen\" is already known: the candidates queue holds it as \"Watershed Pub & Kitchen\""
+  "updated": "2026-12-27T00:00:00Z",
+  "status": [
+    {
+      "id": "seattle-pizza-bar",
+      "status": "open",
+      "note": "Official site lists regular weekly hours for both its locations, with ordering and delivery links and no closure notice.",
+      "source": "https://www.seattlepizzaandbar.com/"
+    },
+    {
+      "id": "smoking-monkey-pizza",
+      "status": "open",
+      "note": "Parent company TB Enterprises LLC filed Chapter 11 bankruptcy in May 2026 and closed its Spokane store, but news coverage reports the Renton location remains open.",
+      "source": "https://m.washingtontimes.com/news/2026/may/15/smoking-monkey-pizza-files-chapter-11-bankruptcy-amid-wave-pizza/"
+    },
+    {
+      "id": "sopranos-pizza-pasta-lake-city",
+      "status": "open",
+      "note": "Delivery aggregators (Slice, MenuPages, MapQuest) label this location closed and the official site did not load, but no news report or owner announcement confirms a closure, so status is left unchanged.",
+      "source": "https://menupages.com/sopranos-pizza-lake-city/11754-15th-ave-ne-seattle"
+    },
+    {
+      "id": "veras-pizza-and-bar",
+      "status": "open",
+      "note": "Official site lists current weekly hours, phone ordering, and delivery links with no closure notice.",
+      "source": "https://www.verasballard.com/"
+    },
+    {
+      "id": "dinos-tomato-pie",
+      "status": "open",
+      "note": "Official site still lists active menu, reservation, and ordering links with no closure announcement, consistent with a November 2025 customer review of a recent visit.",
+      "source": "https://www.dinostomatopie.com"
+    },
+    {
+      "id": "lupo",
+      "status": "open",
+      "note": "Official site is live with current menus and a reservations link; a banner noting takeout is no longer offered reflects a service change, not a closure.",
+      "source": "https://www.lupofremont.com/"
+    }
   ]
 }

@@ -561,7 +561,7 @@
       "statusSource": null,
       "statusDate": null,
       "statusDetected": null,
-      "statusChecked": "2026-09-16",
+      "statusChecked": "2026-12-27",
       "locations": [
         {
           "neighborhood": "Capitol Hill",
@@ -649,7 +649,7 @@
       "statusSource": null,
       "statusDate": null,
       "statusDetected": null,
-      "statusChecked": "2026-09-16",
+      "statusChecked": "2026-12-27",
       "locations": [
         {
           "neighborhood": "Fremont",
@@ -6437,7 +6437,7 @@
       "statusSource": "https://www.seattlepizzaandbar.com/",
       "statusDate": null,
       "statusDetected": "2026-09-12",
-      "statusChecked": "2026-09-12",
+      "statusChecked": "2026-12-27",
       "locations": [
         {
           "neighborhood": "Belltown/Waterfront",
@@ -6499,7 +6499,7 @@
       "statusSource": "https://www.smokingmonkeypizza.com/",
       "statusDate": null,
       "statusDetected": "2026-09-12",
-      "statusChecked": "2026-09-12",
+      "statusChecked": "2026-12-27",
       "locations": [
         {
           "neighborhood": "Renton",
@@ -6576,7 +6576,7 @@
       "statusSource": "https://www.facebook.com/p/Sopranos-Pizza-Pasta-Lake-City-100064063243882/",
       "statusDate": null,
       "statusDetected": "2026-09-12",
-      "statusChecked": "2026-09-12",
+      "statusChecked": "2026-12-27",
       "locations": [
         {
           "neighborhood": "Lake City",
@@ -6633,7 +6633,7 @@
       "statusSource": "https://www.myballard.com/2019/09/18/veras-pizza-bar-now-open/",
       "statusDate": null,
       "statusDetected": "2026-09-12",
-      "statusChecked": "2026-09-12",
+      "statusChecked": "2026-12-27",
       "locations": [
         {
           "neighborhood": "Ballard",
