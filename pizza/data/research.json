@@ -1,41 +1,22 @@
 {
-  "updated": "2026-12-27T00:00:00Z",
-  "status": [
+  "updated": "2026-12-28T12:00:00Z",
+  "news": [],
+  "mentions": [
     {
-      "id": "seattle-pizza-bar",
-      "status": "open",
-      "note": "Official site lists regular weekly hours for both its locations, with ordering and delivery links and no closure notice.",
-      "source": "https://www.seattlepizzaandbar.com/"
+      "id": "stevies-famous",
+      "title": "Stevie's Famous to Open Third Seattle Location in Phinney Ridge",
+      "url": "https://whatnow.com/seattle/restaurants/stevies-famous-to-open-third-seattle-location-in-phinney-ridge/",
+      "source": "WhatNow Seattle",
+      "date": "2025-11-10",
+      "kind": "opening"
     },
     {
-      "id": "smoking-monkey-pizza",
-      "status": "open",
-      "note": "Parent company TB Enterprises LLC filed Chapter 11 bankruptcy in May 2026 and closed its Spokane store, but news coverage reports the Renton location remains open.",
-      "source": "https://m.washingtontimes.com/news/2026/may/15/smoking-monkey-pizza-files-chapter-11-bankruptcy-amid-wave-pizza/"
-    },
-    {
-      "id": "sopranos-pizza-pasta-lake-city",
-      "status": "open",
-      "note": "Delivery aggregators (Slice, MenuPages, MapQuest) label this location closed and the official site did not load, but no news report or owner announcement confirms a closure, so status is left unchanged.",
-      "source": "https://menupages.com/sopranos-pizza-lake-city/11754-15th-ave-ne-seattle"
-    },
-    {
-      "id": "veras-pizza-and-bar",
-      "status": "open",
-      "note": "Official site lists current weekly hours, phone ordering, and delivery links with no closure notice.",
-      "source": "https://www.verasballard.com/"
-    },
-    {
-      "id": "dinos-tomato-pie",
-      "status": "open",
-      "note": "Official site still lists active menu, reservation, and ordering links with no closure announcement, consistent with a November 2025 customer review of a recent visit.",
-      "source": "https://www.dinostomatopie.com"
-    },
-    {
-      "id": "lupo",
-      "status": "open",
-      "note": "Official site is live with current menus and a reservations link; a banner noting takeout is no longer offered reflects a service change, not a closure.",
-      "source": "https://www.lupofremont.com/"
+      "id": "sacro-bosco-pizza-wine",
+      "title": "Goodbye Sacro Bosco, Hello Stacked, and More Restaurant News",
+      "url": "https://www.seattlemet.com/articles/sacro-bosco-stacked-bush-garden-news",
+      "source": "Seattle Met",
+      "date": "2026-05-15",
+      "kind": "closing"
     }
   ]
 }

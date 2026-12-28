@@ -2868,6 +2868,13 @@
           "source": "Seattle Magazine",
           "date": "2024-11-14",
           "kind": "ranking"
+        },
+        {
+          "url": "https://whatnow.com/seattle/restaurants/stevies-famous-to-open-third-seattle-location-in-phinney-ridge/",
+          "title": "Stevie's Famous to Open Third Seattle Location in Phinney Ridge",
+          "source": "WhatNow Seattle",
+          "date": "2025-11-10",
+          "kind": "opening"
         }
       ],
       "coverageAttempted": "2026-11-12",
@@ -4371,6 +4378,13 @@
         {
           "url": "https://www.seattlemet.com/eat-and-drink/2026/05/sacro-bosco-stacked-bush-garden-news",
           "title": "Friday Feed",
+          "source": "Seattle Met",
+          "date": "2026-05-15",
+          "kind": "closing"
+        },
+        {
+          "url": "https://www.seattlemet.com/articles/sacro-bosco-stacked-bush-garden-news",
+          "title": "Goodbye Sacro Bosco, Hello Stacked, and More Restaurant News",
           "source": "Seattle Met",
           "date": "2026-05-15",
           "kind": "closing"
