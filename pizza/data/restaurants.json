@@ -3507,15 +3507,21 @@
         },
         {
           "neighborhood": "Ravenna",
-          "address": "3426 NE 55th St, Seattle, WA 98105"
+          "address": "3426 NE 55th St, Seattle, WA 98105",
+          "lat": 47.66864,
+          "lon": -122.29046
         },
         {
           "neighborhood": "Admiral",
-          "address": "2139 California Ave SW, Seattle, WA 98116"
+          "address": "2139 California Ave SW, Seattle, WA 98116",
+          "lat": 47.58418,
+          "lon": -122.38661
         },
         {
           "neighborhood": "Eastlake",
-          "address": "2501 Eastlake Ave E, Seattle, WA 98102"
+          "address": "2501 Eastlake Ave E, Seattle, WA 98102",
+          "lat": 47.64229,
+          "lon": -122.32611
         },
         {
           "neighborhood": "Mercer Island",
