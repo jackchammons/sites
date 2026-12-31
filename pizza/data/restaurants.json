@@ -858,7 +858,7 @@
       "statusSource": null,
       "statusDate": null,
       "statusDetected": null,
-      "statusChecked": "2026-10-01",
+      "statusChecked": "2026-12-31",
       "locations": [
         {
           "neighborhood": "Wallingford",
@@ -979,7 +979,7 @@
       "statusSource": null,
       "statusDate": null,
       "statusDetected": null,
-      "statusChecked": "2026-10-06",
+      "statusChecked": "2026-12-31",
       "locations": [
         {
           "neighborhood": "Ballard - 85th Street",
@@ -6878,7 +6878,7 @@
       "statusSource": "https://pioneersquare.org/businesses/deleo-bros-pizza/",
       "statusDate": null,
       "statusDetected": "2026-09-29",
-      "statusChecked": "2026-09-29",
+      "statusChecked": "2026-12-31",
       "locations": [
         {
           "neighborhood": "Pioneer Square",
@@ -6934,7 +6934,7 @@
       "statusSource": "https://www.theinfatuation.com/seattle/reviews/ak-pizza",
       "statusDate": null,
       "statusDetected": "2026-10-09",
-      "statusChecked": "2026-10-09",
+      "statusChecked": "2026-12-31",
       "locations": [
         {
           "neighborhood": "Othello (Rainier Valley)",
@@ -7026,7 +7026,7 @@
       "statusSource": "https://www.coltivasea.com/",
       "statusDate": null,
       "statusDetected": "2026-10-09",
-      "statusChecked": "2026-10-09",
+      "statusChecked": "2026-12-31",
       "locations": [
         {
           "neighborhood": "Lower Queen Anne",
@@ -7101,7 +7101,7 @@
       "statusSource": "https://westofchicagopizzacompany.com/",
       "statusDate": null,
       "statusDetected": "2026-10-09",
-      "statusChecked": "2026-10-09",
+      "statusChecked": "2026-12-31",
       "locations": [
         {
           "neighborhood": "West Seattle",
