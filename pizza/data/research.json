@@ -1,41 +1,5 @@
 {
-  "updated": "2026-12-31T12:00:00Z",
-  "status": [
-    {
-      "id": "deleo-bros-pizza",
-      "status": "open",
-      "note": "Official site is live, showing the Pioneer Square location and ordering links with no closure notice; no news reports of a closure were found.",
-      "source": "https://deleobrotherspizza.com/"
-    },
-    {
-      "id": "tutta-bella",
-      "status": "open",
-      "note": "Tutta Bella's Wallingford, Bellevue, and Issaquah restaurants remain open after the chain closed its original Columbia City and flagship downtown Seattle locations (plus earlier QFC kiosk spots) on October 2, 2026; the official site still lists Wallingford, Bellevue, and Issaquah as current locations.",
-      "source": "https://www.kiro7.com/news/local/tutta-bella-announces-closure-2-seattle-restaurants/U6GRKWFOQNDRFG7DUZGI2LBMFA/"
-    },
-    {
-      "id": "pagliacci",
-      "status": "open",
-      "note": "Official site is active and currently promoting winter seasonal pizzas running December 31 to January 26, with no closure notice.",
-      "source": "https://www.pagliacci.com"
-    },
-    {
-      "id": "a-k-pizza",
-      "status": "open",
-      "note": "Official site is live, and 2026 local coverage describes it as an actively operating, in-demand preorder-only takeout pizzeria in Othello/Rainier Valley with no indication of closure.",
-      "source": "https://ak-pizza.com"
-    },
-    {
-      "id": "coltiva-pizzeria-e-barra",
-      "status": "open",
-      "note": "Official site is live with current weekly hours, address, and ordering links, and no closure notice; no news reports of a closure were found.",
-      "source": "https://www.coltivasea.com/"
-    },
-    {
-      "id": "west-of-chicago-pizza-company",
-      "status": "open",
-      "note": "Official site is live with current hours, menu, and address, and a directory listing updated June 2026 still lists it as active with no closure notice.",
-      "source": "https://westofchicagopizzacompany.com/"
-    }
-  ]
+  "updated": "2027-01-01T00:00:00.000Z",
+  "news": [],
+  "mentions": []
 }
